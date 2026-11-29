@@ -150,8 +150,14 @@ What a click does depends on the kind of schematic.
   [Binding objects]({{ '/en/dev/displays/' | relative_url }}#binding).
 * **Vidicon schematics** (`.vds`) — opened from the same **Display** menu. A
   click on a shape bound to an object selects that object — its commands are
-  in the **Item** menu — and adds it to the "Measurements" panel. A
-  double-click does nothing: acknowledge events in the event panel. The
+  in the **Item** menu, and the Inspector shows its value. A click with
+  *Ctrl* held (*Cmd* ⌘ on macOS) adds the shape to the selection; the
+  Inspector then lists the selected objects with their values. A
+  double-click does nothing: acknowledge events in the event panel. To have
+  the event panel show only the schematic's objects' events, choose *This
+  view's events* in it. From Client 2.6.12 there are no "Measurements" and
+  "Recent events" panels under the schematic: the Inspector and that event
+  panel choice replace them. The
   shapes show live values on the schematic itself — see
   [Live values on a Vidicon schematic](#live-values-vidicon). Above a
   Vidicon schematic are the zoom buttons ("-", "+", "Fit", "100%") and an

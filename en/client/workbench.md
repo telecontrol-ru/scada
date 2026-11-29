@@ -537,14 +537,15 @@ Table changes take effect without restarting the client.
 ![]({{ '/img/substation-display.png' | relative_url }})
 
 A Vidicon display window (`.vds` files) carries a toolbar (a connection pill,
-zoom / fit / 100% / export) and two bay strips below it: "Measurements" — the
-values of the signals whose shapes the operator has clicked, with their update
-times — and "Recent events" — the unacknowledged events of **this display's
-objects**, up to the 50 latest, with their severity, time, object and message.
-Events of the rest of the system are in the event panel. If the installed
-display module is older than the client and does not report the display's
-objects, the strip lists the events of the whole system. The diagram geometry is unchanged. Modus
-schematics (`.sde`, `.xsde`) have no such toolbar or strips; see
+zoom / fit / 100% / export); the schematic takes the rest of the window. The
+Inspector shows the selected shape's value, and a list for several shapes
+selected with *Ctrl*-click (*Cmd* ⌘ on macOS). The events of **this display's
+objects** are in the event panel's *This view's events* choice. Before Client
+2.6.12 two panels sat under the schematic, "Measurements" and "Recent events".
+If the installed display module is older than the client and does not report
+the display's objects, *This view's events* is empty for it. The diagram
+geometry is unchanged. Modus schematics (`.sde`, `.xsde`) have no such
+toolbar; see
 [Display]({{ '/en/client/display/' | relative_url }}).
 
 The connection pill follows the connection to the Server: it reads "Live"
