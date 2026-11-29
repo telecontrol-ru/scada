@@ -426,7 +426,7 @@ alarm panel:
   and printouts — it is display chrome, not part of the record.
 - **Named severity** — the "Severity" column names the alarm band next to the
   number ("Critical 800", "Warning 600").
-- **Areas sidebar** — to the left of the journal, "All areas" and the
+- **Area** — a choice in the filter bar, after the period: "All areas" and the
   top-level object areas; an area with unacknowledged events carries their
   count. Selecting an area filters the journal to it; the other areas keep
   their counts meanwhile.

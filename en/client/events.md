@@ -174,9 +174,10 @@ The chosen period is kept with the window.
 * **Min. severity** — show only events at or above a severity (0 to 1000;
   0 means *All*). The context menu's *Severity -> Custom...* sets the same.
 * **Unacknowledged Only** — hide acknowledged events.
-* **The area list** on the left — *All areas* and the top-level object
-  groups, each with its count of unacknowledged events. Choosing a group keeps
-  the events of that group and everything inside it.
+* **Area** in the filter bar, after the period — *All areas* and the
+  top-level object groups, each with its count of unacknowledged events.
+  Choosing a group keeps the events of that group and everything inside it.
+  Before Client 2.6.12 the areas were a list to the left of the table.
 * **Objects** — a journal opened for selected objects shows only their events.
 * **Search messages** — the *Search…* box at the right of the filter bar
   (Client 2.6.11 and later). It keeps the events whose message contains the text you typed,
