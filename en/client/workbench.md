@@ -327,10 +327,13 @@ naming it appears below the fields.
 ![]({{ '/img/workbench-overview.png' | relative_url }})
 
 A fresh profile (no saved pages) opens on the Overview page — the
-operator's working screen: the sidebar with the object tree on the left, a
-dominant trend on top (about two thirds of the screen) with the
-active-alarm table under it (the event journal in current mode,
-unacknowledged events only), and the Inspector on the right.
+operator's working screen: the sidebar with the object tree on the left, the
+trend filling the workspace with the active-alarm table as the tab beside it
+(the event journal in current mode, unacknowledged events only), the
+Inspector on the right, and the Events pane at the bottom with the same
+active alarms. Before Client 2.6.12 the workspace was split, the trend above
+the alarm table. You can still split it with *Window -> Split Horizontally*
+or *Split Vertically*, or by dragging a tab to an edge of the workspace.
 
 The sidebar carries the "Objects" mode's panes: "Objects" (the object tree
 with its filter and quality dots) and "Portfolio". The tabs along the bottom
