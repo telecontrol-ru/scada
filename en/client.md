@@ -902,8 +902,20 @@ The live event panel ("Current Events") shows the Server's current
 unacknowledged events and the client's own messages. Events below the
 [severity threshold]({{ '/en/client/alarms/' | relative_url }}#threshold) are
 not shown in it.
-Operators can acknowledge an event by double-clicking it or with *Acknowledge*
-in the context menu. Several events can be acknowledged together by selecting
+A list above the events chooses which to show. *All events* (the default)
+shows every object's events. *This view's events* keeps only the events of the
+objects the active workspace window shows — the rows of an open table, say, or
+the lines of a graph — and follows the active tab as it changes. While this
+view's events are shown the panel's title reads «События: это окно» (Events:
+this view). The
+status strip's alarm counts cover every event whichever toggle is chosen. If
+the active window shows no objects (a schematic display, in this version), the
+list is empty. The choice is saved with the page. It arrived in Client 2.6.12.
+
+Double-clicking an event opens it in the
+[Inspector]({{ '/en/client/workbench/' | relative_url }}#inspector) and does
+not acknowledge it. Operators acknowledge with *Acknowledge* in the context
+menu, or the Inspector's *Acknowledge* button. Several events can be acknowledged together by selecting
 them with `Shift` (a range) or `Ctrl` (single rows). There is no keyboard
 shortcut for acknowledgement.
 
