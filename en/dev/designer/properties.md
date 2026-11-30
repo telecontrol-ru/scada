@@ -299,6 +299,31 @@ several shapes selected the table is disabled.
 set the prompt, value, type and format, make a row invisible. *OK* applies all
 the changes in one undo step.
 
+### Tag addresses built from properties {#tag-address-templates}
+
+A symbol drawn once can serve many devices: its tags' addresses are built from
+its custom properties. On the symbol, give the device a property, say `Device`,
+and for each tag that should follow it add an invisible property labelled
+`Address.` plus the tag's name, whose value is a formula producing the
+address as text:
+
+| Label | Value |
+|---|---|
+| `Device` | `PumpA` |
+| `Address.State` | `CONCAT("{OPC1\", Prop.Device, ".State}")` |
+
+When you change `Device` — in the table or in *Define Properties* — the
+Designer recalculates every `Address.` property of the shape and of the
+shapes inside it, and writes the result into the matching tag's address:
+here `{OPC1\PumpA.State}`. A shape inside the symbol takes `Prop.Device` from
+the nearest shape around it that has one. The change, addresses included, is
+undone in one step.
+
+An address you typed into a tag by hand is kept: the Designer replaces only
+an address it produced itself. A template naming a property the shape does not
+have leaves the address unchanged. The schematic stores ordinary addresses,
+so it opens and runs as any other.
+
 ## The Navigator {#navigator}
 
 ![The Navigator panel]({{ '/img/designer-navigator-en.png' | relative_url }}){: width="262"}
