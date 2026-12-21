@@ -330,7 +330,9 @@ You need not write the template by hand. Select a tag of the shape in the
 *Tags* section of the *Data* tab and click *Make template...*. The window shows
 the tag's address and suggests a property and the part of the address it
 stands for: an existing property whose value occurs in the address, otherwise
-`Device` with the object's name — for `{OPC1\PumpA.State}`, `PumpA`. Change
+`Device` with the object's name — for `{OPC1\PumpA.State}`, `PumpA`. If the
+shape already has a `Device` holding something else, the window offers
+`Device2` (then `Device3`, and so on) instead. Change
 either if needed and click *OK*: the Designer adds the property if the shape
 does not have it, and the hidden `Address.` property with the formula. The
 address itself does not change until the property does. Make a template for
