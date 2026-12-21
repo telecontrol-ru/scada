@@ -132,7 +132,9 @@ the table: onto a row to replace its reference, or below the rows to add one.
 While the Designer is connected to the Server, the *Object* column shows
 what the reference points at, e.g. `Substation / Breaker Q1`; if the Server
 has no such alias or id, it reads *Not on the Server* — the Client will not
-be able to show that tag.
+be able to show that tag. *Make template...* builds the selected tag's
+address from a custom property ([Tag addresses built from
+properties](#tag-address-templates)).
 
 **Bound cells**{: #bound-values} — every cell of the shape set by a formula,
 with the formula: what on the shape is computed, and from what. Clicking an
@@ -323,6 +325,20 @@ An address you typed into a tag by hand is kept: the Designer replaces only
 an address it produced itself. A template naming a property the shape does not
 have leaves the address unchanged. The schematic stores ordinary addresses,
 so it opens and runs as any other.
+
+You need not write the template by hand. Select a tag of the shape in the
+*Tags* section of the *Data* tab and click *Make template...*. The window shows
+the tag's address and suggests a property and the part of the address it
+stands for: an existing property whose value occurs in the address, otherwise
+`Device` with the object's name — for `{OPC1\PumpA.State}`, `PumpA`. Change
+either if needed and click *OK*: the Designer adds the property if the shape
+does not have it, and the hidden `Address.` property with the formula. The
+address itself does not change until the property does. Make a template for
+each tag that should follow the property; the second and later tags reuse it.
+
+The *Faceplates* library, which opens with every new schematic, has an
+example: the *Насос* (pump) symbol, whose *State* tag is built from the
+`Device` property. Place it and set `Device` to the pump's object name.
 
 ## The Navigator {#navigator}
 
