@@ -342,6 +342,11 @@ The *Faceplates* library, which opens with every new schematic, has an
 example: the *Насос* (pump) symbol, whose *State* tag is built from the
 `Device` property. Place it and set `Device` to the pump's object name.
 
+The Client shows such a schematic as an object's faceplate: publish it into
+the `Faceplates` folder under the object type's name, and the Client sets
+`Device` from the selected object itself (see
+[Faceplate]({{ '/en/client/workbench/' | relative_url }}#inspector-faceplate)).
+
 ## The Navigator {#navigator}
 
 ![The Navigator panel]({{ '/img/designer-navigator-en.png' | relative_url }}){: width="262"}

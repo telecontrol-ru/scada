@@ -654,6 +654,43 @@ The section belongs to the selection, not to the panel: it disappears with the
 selection, so another object's card is never shown carrying the previous
 view's series.
 
+### Faceplate {#inspector-faceplate}
+
+![]({{ '/img/inspector-faceplate.png' | relative_url }})
+
+When a faceplate has been prepared for the selected object's type — a small
+Designer schematic drawn for an object of that type — a **Faceplate**
+section appears below the object card. It shows that schematic for the
+selected object and keeps it updated from the object's current values:
+select another pump and the same faceplate shows that pump's state. The
+faceplate is drawn straight onto the Inspector's background, with no white
+page (Client 2.6.12 and later).
+
+The section appears only when a single object is selected and its type has a
+faceplate. It is absent for several selected objects, for an object without
+a faceplate, and when the display module is not installed.
+
+To prepare a faceplate (for the project developer):
+
+1. Draw a schematic in the Designer from symbols whose tag addresses are
+   built from the `Device` property — for example the *Насос* (pump) symbol
+   of the *Faceplates* library (see [Custom
+   properties]({{ '/en/dev/designer/properties/' | relative_url }}#custom-properties)).
+2. Publish it to the Server ([*File — Publish to
+   Server...*]({{ '/en/dev/designer/' | relative_url }}#files)) into the
+   `Faceplates` folder, named after the object type with the `.vds`
+   extension. The type's name is its name in the address space
+   (BrowseName), as in the "Types" branch of the [Nodes](#nodes) mode, not
+   its display name.
+
+The Client sets each symbol's `Device` property to the object's alias, or
+to its node identifier when it has none, so the tag addresses point at the
+selected object.
+
+The schematic is drawn with no white page, so draw it to read on both the
+light and the dark appearance: a thin black outline nearly disappears on a
+dark background, while a fill colour stays visible.
+
 ## Administration {#administration}
 
 The activity bar carries an **Administration** mode — a fifth one after
