@@ -610,6 +610,10 @@ Clicking a shape with no object behind it, or empty space on the schematic,
 clears the selection; see
 [Working with a schematic]({{ '/en/client/display/' | relative_url }}#working).
 
+The Inspector closes from the button in its header. Bring it back with
+*Window › Inspector* or **Ctrl+I** (**⌘I** on macOS); the same keys close an
+open Inspector (Client 2.6.12 and later).
+
 ![]({{ '/img/inspector-event.png' | relative_url }})
 
 Selecting a row in the [event journal]({{ '/en/client/events/' | relative_url }})
