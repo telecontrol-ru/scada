@@ -232,6 +232,56 @@ gateway's objects become invalid in the Client, and `License
 expired` appears in the process log. The values come back by themselves a few
 seconds after the new file is installed.
 
+## Third-party OPC UA servers {#third-party-opcua}
+
+Another OPC UA server of the customer's — for example, the OPC UA server of
+a different control system — can be connected to the Server. We set the
+connection up at your request. From then on the Client and the web
+interface work with that server through the Server, with no connection of
+their own to it:
+
+* the third-party server's objects appear in the "Objects" folder beside the
+  project's objects, with their values updated live;
+* its alarms appear in the event list together with the project's alarms,
+  with their state (active, acknowledged);
+* an alarm already active before the user signed in is shown right after
+  sign-in;
+* acknowledging such an alarm is passed to the server the alarm belongs to,
+  and the third-party server records it as acknowledged.
+
+The third-party server's own service nodes (its Server object, status,
+diagnostics) are not shown: the Server has one such object, its own.
+
+If the third-party server does not support refreshing alarm state on request
+(the ConditionRefresh2 and ConditionRefresh methods), alarms already active
+appear in the list only when they next change.
+
+### What we need from you {#third-party-request}
+
+* **The server's address**, in the form `opc.tcp://<address>:<port>`.
+* **An account** for the Server to sign in to the third-party server with.
+  Create a separate account for it with the rights the work needs: reading,
+  and acknowledging if operators are to acknowledge its alarms.
+* **The security mode and security policy** the third-party server supports.
+  Choose "Sign and encrypt".
+* **Trust in the Server's certificate.** We send you the certificate the
+  Server connects to the third-party server with; add it to the trusted
+  certificates on the third-party server.
+
+**Open the third-party server's port to our cloud's address only.** Unlike
+the [site gateway](#gateway), here the cloud opens the connection: the
+third-party server must accept incoming connections on its OPC UA port.
+Allow them from our cloud's address only, which we send you, and do not
+expose the port to the internet at large.
+
+### Web interface {#third-party-web}
+
+If the web interface is part of your service, we send its address together
+with the Server's address for Clients. Sign in to the web interface with the
+same named account as to the Client. The third-party server's objects open
+there as the project's do — in the "Objects" tree and in a table — and its
+alarms appear in the event list, where they can be acknowledged.
+
 ## Unavailable features {#unavailable}
 
 Features that need a Windows Server are not available with the hosted Server:
