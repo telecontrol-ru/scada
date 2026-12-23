@@ -49,9 +49,16 @@ Data window and the event journal they mean:
 | *Day* | From midnight **today** until now |
 | *Week* | From Monday of the **current** week |
 | *Month* | From the 1st of the **current** month — not the previous month |
+| *Previous day* | The whole of yesterday, midnight to midnight |
+| *Previous week* | The whole of last week, Monday to Sunday |
+| *Previous month* | The whole of last calendar month |
 | *Custom...* | The bounds set in the *Time Range* dialog |
 
-Summary, Data and the Event journal keep the chosen period with the window.
+The *Previous…* commands are in Client 2.6.12 and later.
+
+Summary, Data and the Event journal keep the chosen period with the window. They
+keep the period itself, not its dates: a window saved with *Previous month*
+shows the last finished month whenever it is opened.
 
 In the *Time Range* dialog *OK* is disabled while *Start* is not before
 *End*. With times set, the start must be strictly before the end; with dates
@@ -60,16 +67,19 @@ date — the period then covers that whole day.
 
 ### A report for last month {#last-month}
 
-*Month* shows the current, unfinished month. To report on last month:
+*Month* shows the current, unfinished month. To report on last month, choose
+*Previous month*, and in the summary choose the *1-Day* interval — one row per
+day. Rows are exactly 24 hours long, so in a month when the clocks change the
+rows after the change start an hour off midnight. For yesterday or last week choose *Previous day* or *Previous week*.
+
+For any other finished period, or in a Client before 2.6.12:
 
 1. Choose *Custom...*.
 2. In the *Time Range* dialog, clear the check box of the *Time* group — only
    dates are then set, and the last day is included in full.
-3. In the *Date* group set *Start* to the 1st of last month and *End* to the
-   last day of last month, and press *OK*.
-4. In the summary choose the *1-Day* interval — one row per day.
-
-Yesterday, or any other finished period, is set the same way.
+3. In the *Date* group set *Start* to the first day of the period and *End* to
+   its last day (for last month, the 1st and the last day of that month), and
+   press *OK*.
 
 {: .note }
 > In the version 2.5 Client, reopening the *Time Range* dialog with the
@@ -192,6 +202,30 @@ computer, and when the Client closes it also saves the profile on the Server,
 from where it loads it at login on another computer (see
 [Where portfolios are kept]({{ '/en/client/portfolio/' | relative_url }}#storage)).
 
+## Report templates {#templates}
+
+A summary that is set up once can be saved and opened again as a ready report:
+
+1. Open a summary of the objects you need and choose the period, interval and
+   function, and a comparison if you want one. For a regular report choose
+   *Previous day*, *Previous week* or *Previous month* — then the dates do not
+   have to be changed each time.
+2. Choose *Window → Add to Favourites*, enter the report's name and, if you
+   like, a folder such as "Reports" (see
+   [Favorites]({{ '/en/client/' | relative_url }}#favorites)).
+3. Next time, open the report from the *Favourites* panel, wait for the data to
+   load, and print or export it.
+
+The saved report keeps the objects, column widths, period, interval, function
+and comparison. Changes made in the open window do not change the saved report:
+to replace it, add the window to Favourites again and delete the old entry.
+
+An event journal is saved the same way. Besides the events of the period it
+always lists the alarms still unacknowledged now and the events that arrive
+while it is open. A graph saved to Favourites does not
+keep a *Previous…* period: it reopens on the dates it showed when it was saved.
+Favourites are personal and are kept in the user profile, like portfolios.
+
 ## Events over a period
 
 In the [Event journal]({{ '/en/client/events/' | relative_url }}), set the
@@ -228,10 +262,74 @@ In Client 2.6.8 the consumption per interval is taken as the difference of the
 *Last* values of neighbouring rows; an empty cell then means that the counter
 did not change in that interval — use the last non-empty value above it.
 
+## Scheduled reports {#scheduled}
+
+The Server can build a report by itself every day, week or month, even while no
+Client is running. This needs Server and Client 2.6.12 or newer.
+
+Reports are shared: every user who may read the archive sees the list and the
+results. Creating, changing and deleting reports needs the *Configure* right.
+
+### Creating a report {#scheduled-create}
+
+1. Set up a summary: its objects, period, interval, function and, if needed, a
+   comparison. Wait for the data and check that it is what you want.
+2. In the summary's context menu choose *Save as Report...*. Columns with
+   formulas are left out: a report reads the archive of objects.
+3. The *Reports* window (*More — Reports*) opens. Give the report a clear name
+   and check its settings.
+
+![The Reports window]({{ '/img/reports.png' | relative_url }})
+
+| Setting | Meaning |
+|---|---|
+| *Objects* | Object identifiers separated by semicolons, one column each |
+| *Period* | The previous day, week or month |
+| *Interval, min* | The length of a row. 1440 gives a row per calendar day |
+| *Function*, *Comparison* | As in the [summary]({{ '/en/client/summary/' | relative_url }}#function) |
+| *Time zone* | The zone's name, such as `Europe/Moscow`; both the period and the run time follow its clock |
+| *Repeats* | Daily, weekly or monthly |
+| *Run day* | For a week, 1 (Monday) to 7; for a month, the date. In a month without that date the report runs on the last day |
+| *Run time* | For example `00:30`. Leave some time after midnight for the last values to reach the archive |
+| *Results to keep* | How many recent results the Server keeps, normally 24 |
+| *Enabled* | Clear it to pause the report |
+
+A new or changed report runs from its next time on, never for the past. To get a
+result at once, select the report and choose *Run Now*: it is built for
+the last finished period. A large report may take minutes: the Client says it is
+still being built, and the result appears in the list later.
+
+### Viewing results {#scheduled-results}
+
+Select a report in the *Reports* window and choose *Show Results*. A
+summary opens with the latest result; earlier ones are in the *Period* list above
+the table. These are stored numbers: they do not change even if the archive is
+filled in later, so their period, interval and function cannot be changed.
+When there is too much to load, only the latest results are loaded, and a notice
+above the table says so.
+Printing and exporting work as in an ordinary summary.
+
+![A report result in the summary]({{ '/img/report-result.png' | relative_url }})
+
+If a report could not be built, the *Status* column says why, and a
+warning appears in the event journal. If the archive process was not running at
+the report's time, it builds one missed report after it starts, the latest.
+A report with a mistake in its settings runs from its next time on once you
+correct it.
+
+The size of one result is limited to 1000 objects, 10,000 rows and 2 MB. If a
+report is too large, use a longer interval or split the objects between several
+reports.
+
+{: .warning }
+> Deleting a report deletes all its results. Export the ones you need to CSV
+> first.
+
 ## What the Client does not have {#not-available}
 
-So that you do not look for them, the Client has no report templates or
-scheduled reports — a summary is opened and set up by hand each time (the
-window keeps its period, interval, function and comparison). If a report is
-built regularly from the same objects, collect them in a portfolio — see
-[A standing set of objects](#portfolio).
+* The Server does not e-mail reports or put them in a network folder: results
+  are opened in the Client.
+* Results are stored only as a table. The Server makes no PDF or Excel file;
+  print or export the result from the Client.
+* The *Reports* list is in the desktop Client; the web client does not have it
+  yet.

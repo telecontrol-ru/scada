@@ -76,7 +76,7 @@ see [What is always visible]({{ '/en/client/alarms/' | relative_url }}#always-vi
 
 Opened with `More -> Event Journal`; each use opens a new window. By default
 the journal shows the current day's events; the window title names the period
-("Event Journal for Day", "… for Week", "… for Month"), with "(Filter)"
+("Event Journal for Day", "… for Week", "… for Previous Month"), with "(Filter)"
 appended when a filter is set.
 
 A journal can also be opened for chosen objects: select them and choose
@@ -159,11 +159,14 @@ acknowledges every event collapsed into it.
 ## Period {#period}
 
 The period is set in the filter bar above the journal (*Period*: *15 min*,
-*Hour*, *Day*, *Week*, *Month*) or from **Item → Period** in the main menu
+*Hour*, *Day*, *Week*, *Month*, and in Client 2.6.12 and later *Previous day*,
+*Previous week*, *Previous month*) or from **Item → Period** in the main menu
 while the journal window is active, which adds *Custom...* — a dialog with an
 exact start and end date and time.
 
 * *Day* starts at midnight, *Week* on Monday, *Month* on the 1st.
+* *Previous day*, *Previous week* and *Previous month* are the last finished
+  day, week (Monday to Sunday) and calendar month.
 * *15 min* and *Hour* start at the beginning of the current 15-minute interval
   or hour — not "the last 15 minutes" or "the last hour".
 

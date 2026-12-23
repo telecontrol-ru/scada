@@ -51,10 +51,13 @@ see [Printing and export](#print-export).
 
 The period is set with the commands of the *Period* submenu in the **Item**
 menu: *15 min*,
-*Hour*, *Day*, *Week*, *Month* and *Custom...* — see
+*Hour*, *Day*, *Week*, *Month*, *Previous day*, *Previous week*, *Previous
+month* and *Custom...* — see
 [Choosing a period]({{ '/en/client/reports/' | relative_url }}#period). A new
 summary starts with the period *Day*, a 1-hour interval and the *Last*
-function. The period, interval and function are saved with the window.
+function. The period, interval and function are saved with the window, so a
+summary can be kept as a
+[report template]({{ '/en/client/reports/' | relative_url }}#templates).
 
 ## Rows and empty cells {#rows}
 
