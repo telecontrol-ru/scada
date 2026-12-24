@@ -296,8 +296,9 @@ results. Creating, changing and deleting reports needs the *Configure* right.
 
 A new or changed report runs from its next time on, never for the past. To get a
 result at once, select the report and choose *Run Now*: it is built for
-the last finished period. A large report may take minutes: the Client says it is
-still being built, and the result appears in the list later.
+the last finished period, and the result opens as soon as it is ready. A large
+report may take minutes: its *Status* reads *Being built* meanwhile, and you can go
+on working. If the report cannot be built, the Client says why.
 
 ### Viewing results {#scheduled-results}
 
