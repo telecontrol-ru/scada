@@ -108,6 +108,8 @@ The 2.6 Server runs as a service that Telecontrol hosts and maintains; no Server
 
 1. When no value of an object's Control condition has arrived yet (right after start-up, for example, or after an alias in the condition was renamed), the Server waits up to 2 seconds for one and decides on it rather than refusing the first command. See [Data items]({{ '/en/dev/data-items/' | relative_url }}).
 
+1. An object whose formula refers to the object itself no longer keeps the Server busy recalculating it: its value changes at most 100 times a second. A formula that is too large is treated as invalid. See [Formulas]({{ '/en/formulas/' | relative_url }}#self-reference).
+
 ### Client
 
 1. `Roles...` on a user in the Users window assigns and removes an account's roles; only roles grant rights at sign-in. The Permissions property (0–3), which granted nothing, is no longer in the property window. `Enable Account` and `Disable Account` allow and stop sign-in, and the server does not let the Client delete, rename, disable or otherwise change the `svc` service account. See [Assigning roles]({{ '/en/dev/users/#assign-roles' | relative_url }}).

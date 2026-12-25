@@ -178,6 +178,45 @@ value either.
 `TIT.637`, `TIT.638` and `TIT.639` are the designations the Server assigned
 to these TIT objects when they were created.
 
+## A formula that refers to its own object {#self-reference}
+
+An object's formula may refer to the object itself, directly or through the
+formulas of other objects. This is how an object holds its state. For example,
+the formula of the object `TS.3`
+
+`if(TS.1, 1, if(TS.2, 0, TS.3))`
+
+sets it to 1 when `TS.1` is true, resets it to 0 when `TS.2` is true, and keeps
+the previous value the rest of the time.
+
+* **Give it an initial value.** While the object has no value, the formula has
+  none either, so it does not start by itself. Enter a value once with
+  [Manual input]({{ '/en/client/' | relative_url }}#manual-input), without the
+  lock.
+* **After unreliable data, repeat the manual input.** When the value of one of
+  the formula's objects becomes unreliable, for example because the connection to
+  a device is lost, so does the result. The result is part of its own formula, so
+  it stays unreliable after the connection returns, until a manual input.
+* **Do not build counters or smoothing this way.** The formula `TIT.1 + 1` on the
+  object `TIT.1` itself never comes to a constant value: it grows for as long as
+  the Server runs. How fast it is recalculated depends on the Server, not on time.
+
+If an object calculated from itself is recalculated too often, the Server slows
+it down: its value changes at most 100 times a second. Other objects are not
+affected.
+
+## Limits {#limits}
+
+A formula that is too large is treated as invalid:
+
+* parentheses, functions and the signs `-` and `!` may be nested inside one
+  another to about 200 levels;
+* one chain of operators, such as `a + b + c + …`, or the parameter list of one
+  function may have about 1000 elements.
+
+Split a long formula into several objects and refer to them. The Client checks
+these limits from version 2.6.12.
+
 ## Errors
 
 If a formula in a table is invalid, the Client reports "Invalid
