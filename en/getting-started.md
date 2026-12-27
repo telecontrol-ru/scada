@@ -184,9 +184,9 @@ objects, emulated signals, two archives, demo schematics in the server files,
 and the users "Клиент 1" … "Клиент 10" and `guest`, **with no passwords
 set**.
 
-**WARNING:** the hosted Server is reachable over the network, and anyone who
-knows its address can sign in as a demo user without a password. Right after
-the first sign-in, set passwords for those users or delete them (see
+Signing in without a password is not possible, so nobody can sign in as these
+users until an administrator sets their passwords. Set passwords for the users
+you need and delete the rest (see
 [User configuration]({{ '/en/dev/users/' | relative_url }})). The `root` user
 in the demo project's user list can never sign in; do not change or delete
 it.

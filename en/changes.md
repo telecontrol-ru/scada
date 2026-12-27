@@ -54,6 +54,8 @@ The 2.6 Server runs as a service that Telecontrol hosts and maintains; no Server
 
 1. `scada-setup start`, like `stop`, acts only on the services installed on this computer: processes named in `--tiers` or in the license that are not installed here are skipped with a message.
 
+1. An empty password is no longer accepted: an account cannot be given one, and nobody can sign in with one. An account whose stored password is empty cannot sign in until an administrator sets its password with `Set Password...` (*Задать пароль…*); the Server lists such accounts in its log when it starts. See [Users and roles]({{ '/en/dev/users/' | relative_url }}).
+
 1. The `svc` and `root` passwords are changed with the `scada-setup set-password` command, run on every Server computer starting with the central one.
 
 1. The `svc` and `root` passwords are stored in an encrypted file that only the Server's services and the computer's administrators can open, not in plain text in the registry; the first `apply` or `set-password` moves them out of the registry.
@@ -95,8 +97,6 @@ The 2.6 Server runs as a service that Telecontrol hosts and maintains; no Server
 1. IEC 60870-5: ASDU types 7 and 33 (32-bit bitstring) are accepted, and normalized values are scaled to −1…+1. If the project divided a normalized value by 32768 with a formula or a conversion, remove that rescaling. See [IEC 60870-5]({{ '/en/protocols/' | relative_url }}#iec-60870).
 
 1. With two-stage control, an operator declining to execute releases the selection on an IEC 60870-5 or IEC 61850 device instead of leaving it until the device's timeout. See [Two-stage control]({{ '/en/dev/data-items/' | relative_url }}).
-
-1. A user's «Множество сессий» (Multiple sessions) property applies to every account, not only to those migrated from version 2.5. See [Users]({{ '/en/dev/users/' | relative_url }}).
 
 1. Fixed: an IEC 61850 device refusing a command is reported as "IEC 61850 protocol error", not as an IEC 60870 error.
 
