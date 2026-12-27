@@ -38,7 +38,7 @@ The 2.6 Server runs as a service that Telecontrol hosts and maintains; no Server
 
 1. Retransmission to a DC of objects whose values another Server process receives — computed and simulated objects, and objects of another protocol's devices: the retransmitting process reads them through `scada-proxy`, and passes the DC's commands on them (select, execute, write, release of selection) through it to the process that receives the object's value. See [Retransmission to a dispatch centre]({{ '/en/dev/devices/' | relative_url }}#retransmission).
 
-1. Each object's value is held by one Server process: device objects by the protocol process serving the device, computed and simulated objects by `scada-config`.
+1. Each object's value is held by one Server process: device objects by the protocol process serving the device, computed and simulated objects by `scada-config` by default.
 
 1. The Server processes connect to each other signed and encrypted (the OPC UA security policy Basic256Sha256), each accepting only computers whose certificate the site's own certificate authority issued: `scada-setup apply` creates the authority on the central computer, and the other computers join with `--central-fingerprint`. `--insecure-links` allows unencrypted links.
 
@@ -53,8 +53,6 @@ The 2.6 Server runs as a service that Telecontrol hosts and maintains; no Server
 1. The password of the built-in `root` account is set with the `--root-password` option of `scada-setup apply`, and is required on a computer running `scada-config` or `scada-filesystem`.
 
 1. `scada-setup start`, like `stop`, acts only on the services installed on this computer: processes named in `--tiers` or in the license that are not installed here are skipped with a message.
-
-1. An empty password is no longer accepted: an account cannot be given one, and nobody can sign in with one. An account whose stored password is empty cannot sign in until an administrator sets its password with `Set Password...` (*Задать пароль…*); the Server lists such accounts in its log when it starts. See [Users and roles]({{ '/en/dev/users/' | relative_url }}).
 
 1. The `svc` and `root` passwords are changed with the `scada-setup set-password` command, run on every Server computer starting with the central one.
 
