@@ -96,6 +96,8 @@ The 2.6 Server runs as a service that Telecontrol hosts and maintains; no Server
 
 1. With two-stage control, an operator declining to execute releases the selection on an IEC 60870-5 or IEC 61850 device instead of leaving it until the device's timeout. See [Two-stage control]({{ '/en/dev/data-items/' | relative_url }}).
 
+1. IEC 61850: with two-stage control, a selection belongs to the operator who made it. Another operator cannot execute or release it, and an abandoned selection ends on a timeout. See [IEC 61850]({{ '/en/protocols/' | relative_url }}#iec-61850).
+
 1. Fixed: an IEC 61850 device refusing a command is reported as "IEC 61850 protocol error", not as an IEC 60870 error.
 
 1. IEC 61850: analogue setpoints (class APC) and step control (class BSC) are supported, including select-before-operate and releasing the selection. See [IEC 61850]({{ '/en/protocols/' | relative_url }}#iec-61850).
