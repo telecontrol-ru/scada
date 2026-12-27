@@ -262,13 +262,7 @@ command value type from the device:
   [Two-stage control]({{ '/en/dev/data-items/' | relative_url }}) enabled
   on the object (the default is Yes) — without the select stage the device
   rejects the command. If the operator declines to execute, the Server
-  releases the selection with the control model's Cancel service.
-  A selection belongs to the operator who made it: while it is in force, the
-  Server refuses another operator's execute or release of the selected object
-  and another operator's select of any object of the same device. A selection
-  not followed by an execute ends by itself after the object's `sboTimeout`
-  (at most 5 minutes), or after 30 seconds if the device does not report
-  `sboTimeout`;
+  releases the selection with the control model's Cancel service;
 * for direct control (`direct-with-normal-security`,
   `direct-with-enhanced-security`) only a one-stage command works: the
   Server refuses a select without sending anything to the device, so set
