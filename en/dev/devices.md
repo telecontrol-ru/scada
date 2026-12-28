@@ -210,7 +210,9 @@ request is retried. Default: 1000.</dd>
 longer, an event about the delay is logged and the device's tags are marked
 stale. Once polling is restored, a second event gives the start and the duration
 of the delay. The time when the device does not answer or is suspended does not
-count. If a complete poll of the line takes longer by itself, raise the value.
+count. If a complete poll of the line takes longer by itself, raise the value:
+otherwise its tags stay stale, and an output condition that uses them refuses
+commands.
 0 turns the check off. Default: 10000.</dd>
 
 <dt>Event archive</dt>
