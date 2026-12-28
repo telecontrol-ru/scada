@@ -16,6 +16,13 @@ axis represents time, the vertical axis represents values, and the main
 area shows a trend line built from incoming samples. Invalid values are
 rendered with a dashed segment that starts at the corresponding point.
 
+The line shows what was happening to the device:
+
+* a solid line: the value was being read, even if it did not change;
+* a break after a hollow dot: there was no connection to the device;
+* a dashed line: the value may be outdated, for example because the Server
+  did not poll the device for a long time.
+
 ## Current value
 
 For each trend line the [legend](#legend) shows the object's current value, and the minimum, maximum and average over the visible part of the graph. When a cursor is placed on the time scale, the value at its position is shown in a separate `@ cursor` column.
