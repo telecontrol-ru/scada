@@ -143,7 +143,10 @@ events panel.
 
 A selection belongs to the operator who made it: while it is in force, the
 Server refuses another operator's select, execute or release of that object and
-sends nothing to the device. Other objects of the same device stay available. If
+sends nothing to the device. Other objects of the same device stay available. Each
+DC whose commands the Server retransmits is an owner of its own in the same way:
+neither an operator nor another DC can execute or release its selection. DCs are
+told apart by the device the retransmission goes through. If
 no execute follows, the Server releases the selection itself after 30 seconds
 with the same deactivation: the protocol does not report the device's own select
 timeout.
@@ -272,7 +275,8 @@ command value type from the device:
   releases the selection with the control model's Cancel service.
   A selection belongs to the operator who made it: while it is in force, the
   Server refuses another operator's execute or release of the selected object
-  and another operator's select of any object of the same device. A selection
+  and another operator's select of any object of the same device. A DC whose
+  commands the Server retransmits is an owner of its own in the same way. A selection
   not followed by an execute ends by itself after the object's `sboTimeout`
   (at most 5 minutes), or after 30 seconds if the device does not report
   `sboTimeout`;
