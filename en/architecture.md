@@ -234,9 +234,10 @@ interface language:
 | `У` | Stale value |
 | `В` | Limit violation |
 
-When communication with an IEC 60870-5 or IEC 61850 device is restored, the
-earlier value of an object keeps the `С` flag until it is confirmed: until a new
-value arrives or, for IEC 60870-5, a general interrogation completes.
+After a loss of communication with an IEC 60870-5 or IEC 61850 device, a restart
+of the Server, or enabling the device, the earlier value of an object keeps the
+`С` flag until the device confirms it: until a new value arrives or, for
+IEC 60870-5, a general interrogation completes.
 
 ### Manual input and blocking {#manual-write}
 

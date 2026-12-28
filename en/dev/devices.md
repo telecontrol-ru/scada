@@ -559,14 +559,13 @@ window shows it.</dd>
 
 <dt>General interrogation on startup</dt>
 <dd>Whether <code>C_IC_NA_1</code> is sent after the connection is established
-(Yes). After a loss of communication one general interrogation runs even with
-No: it confirms the values received before the loss. If the device does not
-answer it, the connection is kept.</dd>
+(Yes). With No, one general interrogation still runs each time the connection is
+established: it confirms the earlier values of the objects. But if the device
+does not answer it, the connection is kept; with Yes it is dropped.</dd>
 
 <dt>General interrogation period, s</dt>
 <dd>How often the general interrogation is repeated (0). 0 means no periodic
-interrogation; only the startup one, if enabled, and the one after a loss of
-communication run.</dd>
+interrogation; only the one after the connection is established runs.</dd>
 
 <dt>Group 1 poll period, s … Group 16 poll period, s</dt>
 <dd>Per-group interrogation periods (0 — the group is not
