@@ -84,7 +84,8 @@ sets a new one with `Set Password...`.
 
 * **The `svc` user is the service account** the Server processes connect to
   each other with. The server does not let the Client change it: it cannot
-  be deleted, renamed or disabled, nor its password or roles changed, and
+  be deleted, renamed or disabled, nor its password or roles changed, nor its
+  «Множество сессий» (Multiple sessions) turned off, and
   `Delete` is not offered for it. Telecontrol changes its password; the
   `svc` password for the site gateway comes with the gateway's parameters
   (see [Site gateway]({{ '/en/server/' | relative_url }}#gateway)).
