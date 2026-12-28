@@ -84,8 +84,7 @@ sets a new one with `Set Password...`.
 
 * **The `svc` user is the service account** the Server processes connect to
   each other with. The server does not let the Client change it: it cannot
-  be deleted, renamed or disabled, nor its password or roles changed, nor its
-  «Множество сессий» (Multiple sessions) turned off, and
+  be deleted, renamed or disabled, nor its password or roles changed, and
   `Delete` is not offered for it. Telecontrol changes its password; the
   `svc` password for the site gateway comes with the gateway's parameters
   (see [Site gateway]({{ '/en/server/' | relative_url }}#gateway)).
@@ -99,11 +98,11 @@ sets a new one with `Set Password...`.
   window.** The Server refuses a root password change made from the Client,
   and the Client reports the refusal in the event journal. On the hosted
   Server the root password is set and kept by Telecontrol.
-* **An account allows one session at a time unless its «Множество сессий»
-  (Multiple sessions) property is on.** The property is off for a new user;
-  accounts migrated from version 2.5 keep their value. A new value takes
-  effect at the next sign-in. The built-in `root` always allows one session
-  only. When the same name signs in a second time, from another workstation
+* **Every account created in version 2.6, and the built-in `root`, allows
+  one session at a time.** Several sessions at once are allowed only to
+  accounts migrated from version 2.5 with that permission; a user's
+  «Множество сессий» (Multiple sessions) property has no effect in version
+  2.6. When the same name signs in a second time, from another workstation
   for example, the Client says the user name is already in use and offers to
   disconnect the open session; answering yes disconnects the first session.
   «Нет» (No) is the default button in that question, so *Enter* leaves the

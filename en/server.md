@@ -280,7 +280,9 @@ If the web interface is part of your service, we send its address together
 with the Server's address for Clients. Sign in to the web interface with the
 same named account as to the Client. The third-party server's objects open
 there as the project's do — in the "Objects" tree and in a table — and its
-alarms appear in the event list, where they can be acknowledged.
+alarms appear in the event list, where they can be acknowledged. What the
+web interface can do, and what it cannot do yet, is on the
+[Web client]({{ '/en/client/web/' | relative_url }}) page.
 
 ## Unavailable features {#unavailable}
 

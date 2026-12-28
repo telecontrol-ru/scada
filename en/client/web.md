@@ -1,0 +1,150 @@
+---
+title: Web client
+nav_order: 17
+parent: Client
+permalink: /en/client/web/
+---
+
+# Web client
+{:.no_toc}
+
+* TOC
+{:toc}
+
+The web client is a workstation that opens in a browser and needs no
+installation. It works with the same Server, the same accounts and the same
+rights as the desktop Client (below, the Client).
+
+Not every service includes the web client. If yours does, we send its address
+together with the Server's address; you can ask about it at
+mail@telecontrol.ru.
+
+{: .warning }
+> **The web client cannot yet do everything the Client can.** Before using it at
+> an operator's workstation, read [Limitations](#limits). In particular, a
+> minimised browser window or a background tab draws no attention to a new alarm
+> other than by sound, and there is no manual input of values.
+
+## Signing in {#sign-in}
+
+1. Open the address you were given in a browser.
+2. Leave "Telecontrol cloud server" selected as the server. The demo emulator
+   shows sample data and does not connect to your site.
+3. Enter the user name and password of the account you use in the Client, and
+   sign in.
+
+Do not turn on automatic sign-in on a computer that several people use: anyone
+who opens that browser will be signed in to your account with your rights.
+
+When you finish, press "Sign out" in the status bar at the bottom.
+
+## The workspace {#workspace}
+
+* **The activity bar** on the left switches the side pane: "Objects", "Devices",
+  "Files" and, for an administrator, "Nodes" and "Administration". Your pages are
+  below them, and "Settings" is at the bottom.
+* **The top line** shows the open page and window, the command search
+  (*Ctrl+K*, or *⌘K* on macOS) and the number of unacknowledged alarms by
+  severity.
+* **In the centre** are tabs with windows: graph, table, display and others.
+* **"Inspector"** on the right shows the selected object's properties and the
+  "Control…" and "Limits…" commands.
+* **The events pane** is below the windows.
+
+To open an object, select it in the tree and right-click for the menu: "Graph",
+"Table", "Data", "Summary". Two more commands add the object to the graph or
+table that is already open.
+
+## Alarms and events {#alarms}
+
+"Acknowledge" in a row of the events pane acknowledges one event; "Acknowledge
+all" acknowledges all of them, after asking. The event is acknowledged on the
+Server, for every workstation.
+
+The tone sounds while there are unacknowledged critical alarms. It is a setting
+in "Settings", shared with the Client: a tone turned off for this account in one
+is off in the other.
+
+{: .warning }
+> **After opening or reloading the page, click it once.** A browser plays no
+> sound until the user has done something on the page. A normal sign-in with the
+> button is enough; after an automatic sign-in without a click the tone may stay
+> silent.
+
+For past events, use the event journal: its history mode, the period, the
+severity, the source and search. "CSV" saves what is shown.
+
+## Control {#control}
+
+1. Select the object and press "Control…" in "Inspector". If it cannot be
+   controlled, the reason is given there.
+2. Enter the new value. For a discrete object choose `true` (1) or `false` (0):
+   the names of the states, such as "On", are not shown in this list yet.
+3. Review the command: the object's full path, the current value, the command,
+   the operator, the time and the stage. The command is sent to physical
+   equipment and cannot be undone remotely.
+
+With **one-stage control**, "Review" opens the review, and "Confirm write" sends
+the command to the device.
+
+With [**two-stage control**]({{ '/en/client/' | relative_url }}#two-stage),
+"Select" first has the device reserve the output circuit without switching
+anything. The review appears only after the device has accepted the selection,
+and "Send command" sends the command.
+
+* "Cancel", *Esc*, signing out and closing the page release the selection. If it
+  could not be released, the web client says so where it can: the device may stay
+  selected until its own timeout expires.
+* If the message says there was no answer to the command, it may have been
+  executed. Check the state of the object before sending it again.
+* If the object has a control condition, the window shows it with the present
+  values it depends on. While the condition is not satisfied, or its data is not
+  valid, the command cannot be sent. If the web client cannot check the condition
+  itself, it says so, and the Server decides.
+
+## What else is available {#features}
+
+* Graphs, tables, sheets, summaries and archived data, with export to CSV.
+* Vidicon and Modus displays with live values; they need no separate display
+  module.
+* The hardware tree with connection states, and device watch with decoding of
+  IEC 60870-5-104 frames.
+* Changing limits, object parameters and retransmission rules, given the rights.
+* For an administrator: viewing users, roles and the password policy, setting a
+  user's password, the audit log, and configuration export and import.
+
+## Limitations {#limits}
+
+This work still needs the Client:
+
+**Operator**
+
+* Manual input of a value, locking an object at the entered value, and unlocking
+  it.
+* Drawing attention to an alarm while the browser window is minimised or another
+  tab is open: the tab title does not flash and there is no notification. Keep
+  the web client's tab open and visible.
+* Acknowledging from a display, from a table, from the journal, or several
+  selected events at once.
+* The alarm's state in words ("active", "acknowledged"), and grouping of repeats
+  in an alarm flood.
+* Two displays at once, zooming Vidicon and Modus displays, and following links
+  between displays.
+* Interrogating a device and synchronising its clock.
+
+**Manager**
+
+* The [reports]({{ '/en/client/reports/' | relative_url }}) list, and comparison
+  with a past period.
+* Export to Excel, and printing a graph or a summary with a preview.
+* One request reads at most 10,000 archived values, and the rest of the period is
+  dropped **without a warning**. For a long period choose shorter intervals or
+  use the Client.
+
+**Engineer and administrator**
+
+* Creating discrete objects, communication links and IEC 61850 devices; choosing
+  the input and control channel; setting up the transport.
+* Copying, pasting, moving and deleting objects in the tree.
+* Enabling and disabling accounts, and [assigning
+  roles]({{ '/en/dev/users/' | relative_url }}#assign-roles).
