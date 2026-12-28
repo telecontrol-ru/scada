@@ -192,6 +192,15 @@ window shows them.</dd>
 <dt>Address</dt>
 <dd>The device (slave) address in MODBUS requests: 1 to 247. Default: 1.</dd>
 
+<dt>Max addresses per read request</dt>
+<dd>How many registers or bits in a row one request reads. The larger the
+value, the fewer requests a polling cycle takes; but not every device gives as
+many as the protocol allows (125 registers, 2000 bits). Default: 32.</dd>
+
+<dt>Max unused addresses in a row per read request</dt>
+<dd>Unused addresses between the needed ones can be read along with them, to
+save a separate request. Default: 4.</dd>
+
 <dt>Suspend duration, ms</dt>
 <dd>If several devices are polled cyclically and one device stops
 responding, polling of that device can be suspended for a while so the
