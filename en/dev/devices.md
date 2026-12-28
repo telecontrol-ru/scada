@@ -205,6 +205,14 @@ respond; after that, communication loss is reported. Default: 3.</dd>
 <dd>The maximum wait for a device response, in milliseconds, before the
 request is retried. Default: 1000.</dd>
 
+<dt>Allowed polling delay, ms</dt>
+<dd>How long the device may go without a complete poll. If the Server takes
+longer, an event about the delay is logged and the device's tags are marked
+stale. Once polling is restored, a second event gives the start and the duration
+of the delay. The time when the device does not answer or is suspended does not
+count. If a complete poll of the line takes longer by itself, raise the value.
+0 turns the check off. Default: 10000.</dd>
+
 <dt>Event archive</dt>
 <dd>The archive that stores the device's events, such as loss and restoration
 of communication. Exchanged frames are not archived; the
