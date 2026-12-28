@@ -54,6 +54,8 @@ The 2.6 Server runs as a service that Telecontrol hosts and maintains; no Server
 
 1. `scada-setup start`, like `stop`, acts only on the services installed on this computer: processes named in `--tiers` or in the license that are not installed here are skipped with a message.
 
+1. An empty password is no longer accepted: an account cannot be given one, and nobody can sign in with one. An account whose stored password is empty cannot sign in until an administrator sets its password with `Set Password...` (*Задать пароль…*); the Server lists such accounts in its log when it starts. See [Users and roles]({{ '/en/dev/users/' | relative_url }}).
+
 1. The `svc` and `root` passwords are changed with the `scada-setup set-password` command, run on every Server computer starting with the central one.
 
 1. The `svc` and `root` passwords are stored in an encrypted file that only the Server's services and the computer's administrators can open, not in plain text in the registry; the first `apply` or `set-password` moves them out of the registry.
