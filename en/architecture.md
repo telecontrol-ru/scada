@@ -382,13 +382,6 @@ The Server accepts only secured connections that sign in with a user name.
 Arrange connecting an external system to the hosted Server with Telecontrol
 (see [Server]({{ '/en/server/' | relative_url }}#service)).
 
-An external system receives a value's quality in its StatusCode. A value entered
-by hand comes with `Good_LocalOverride` (0x00960000). Values from the backup
-channel, simulated values and values the device sent spontaneously come with our
-own codes of Good severity: 0x00030000, 0x00050000 and 0x00020000. Check the
-severity of the code (its two top bits) rather than equality to zero, or good
-values will be taken for bad ones.
-
 ### OPC client on Windows
 
 The `scada-opc` process connects outward to Classic OPC (OPC DA) servers.

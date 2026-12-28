@@ -23,7 +23,7 @@ mail@telecontrol.ru.
 > **The web client cannot yet do everything the Client can.** Before using it at
 > an operator's workstation, read [Limitations](#limits). In particular, a
 > minimised browser window or a background tab draws no attention to a new alarm
-> other than by sound.
+> other than by sound, and there is no manual input of values.
 
 ## Signing in {#sign-in}
 
@@ -102,28 +102,6 @@ and "Send command" sends the command.
   valid, the command cannot be sent. If the web client cannot check the condition
   itself, it says so, and the Server decides.
 
-### Manual input and locking {#manual-input}
-
-[Manual input]({{ '/en/client/' | relative_url }}#manual-input) sets the object's
-value in the system; no command is sent to the equipment. Manual input and
-unlocking need the "Control" right.
-
-1. Select the object and press "Manual input…" in "Inspector".
-2. Enter the value. For a discrete object choose `true` (1) or `false` (0).
-3. To keep values from the device from replacing it, tick "Ignore values from the
-   device (lock)". Without the lock the entered value stays until the device
-   reports the next one.
-4. Press "Write".
-
-The entered value reads "Good, entered by hand" in the quality columns and in
-"Inspector". The mark goes with the next value from the device. Displays, sheets,
-the summary and archived data do not show it.
-
-While the object is locked, "Inspector" says "The object is locked: values from
-the device are ignored." Another manual input does not release the lock. To
-release it, press "Unlock…" and confirm: the next value from the device replaces
-the entered one.
-
 ## What else is available {#features}
 
 * Graphs, tables, sheets, summaries and archived data, with export to CSV.
@@ -141,6 +119,8 @@ This work still needs the Client:
 
 **Operator**
 
+* Manual input of a value, locking an object at the entered value, and unlocking
+  it.
 * Drawing attention to an alarm while the browser window is minimised or another
   tab is open: the tab title does not flash and there is no notification. Keep
   the web client's tab open and visible.

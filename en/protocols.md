@@ -141,6 +141,16 @@ cause 9. If the device refuses to release it, the selection stays in force
 until the device's own select timeout, and the Client says so in the current
 events panel.
 
+A selection belongs to the operator who made it: while it is in force, the
+Server refuses another operator's select, execute or release of that object and
+sends nothing to the device. Other objects of the same device stay available. Each
+DC whose commands the Server retransmits is an owner of its own in the same way:
+neither an operator nor another DC can execute or release its selection. DCs are
+told apart by the device the retransmission goes through. If
+no execute follows, the Server releases the selection itself after 30 seconds
+with the same deactivation: the protocol does not report the device's own select
+timeout.
+
 In retransmission mode the Server receives the DC's commands itself. When the
 DC releases a selection (a command with cause of transmission 8 after a
 confirmed select), the Server releases the selection on the object's source
@@ -262,7 +272,14 @@ command value type from the device:
   [Two-stage control]({{ '/en/dev/data-items/' | relative_url }}) enabled
   on the object (the default is Yes) — without the select stage the device
   rejects the command. If the operator declines to execute, the Server
-  releases the selection with the control model's Cancel service;
+  releases the selection with the control model's Cancel service.
+  A selection belongs to the operator who made it: while it is in force, the
+  Server refuses another operator's execute or release of the selected object
+  and another operator's select of any object of the same device. A DC whose
+  commands the Server retransmits is an owner of its own in the same way. A selection
+  not followed by an execute ends by itself after the object's `sboTimeout`
+  (at most 5 minutes), or after 30 seconds if the device does not report
+  `sboTimeout`;
 * for direct control (`direct-with-normal-security`,
   `direct-with-enhanced-security`) only a one-stage command works: the
   Server refuses a select without sending anything to the device, so set
