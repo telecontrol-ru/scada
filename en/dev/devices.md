@@ -195,11 +195,12 @@ window shows them.</dd>
 <dt>Max addresses per read request</dt>
 <dd>How many registers or bits in a row one request reads. The larger the
 value, the fewer requests a polling cycle takes; but not every device gives as
-many as the protocol allows (125 registers, 2000 bits). Default: 32.</dd>
+many as the protocol allows (125 registers, 2000 bits). At least 1. Default: 32.</dd>
 
 <dt>Max unused addresses in a row per read request</dt>
 <dd>Unused addresses between the needed ones can be read along with them, to
-save a separate request. Default: 4.</dd>
+save a separate request. Enter 0 for a device that does not answer a request
+with addresses it does not have. Default: 4.</dd>
 
 <dt>Suspend duration, ms</dt>
 <dd>If several devices are polled cyclically and one device stops
