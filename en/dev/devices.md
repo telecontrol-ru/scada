@@ -719,7 +719,7 @@ to.
    exchange, and the DC's general interrogation returns the object values.
 
 Objects whose values another Server process receives — computed and
-simulated objects (computed by `scada-config` by default), objects of devices of another
+simulated objects (computed by `scada-config`), objects of devices of another
 protocol or on another computer — are read by the IEC 104 process through
 `scada-proxy`. So **retransmitting them needs `scada-proxy` running**: while
 it is unavailable, such objects send the DC no new values.

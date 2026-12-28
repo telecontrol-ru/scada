@@ -38,7 +38,7 @@ The 2.6 Server runs as a service that Telecontrol hosts and maintains; no Server
 
 1. Retransmission to a DC of objects whose values another Server process receives — computed and simulated objects, and objects of another protocol's devices: the retransmitting process reads them through `scada-proxy`, and passes the DC's commands on them (select, execute, write, release of selection) through it to the process that receives the object's value. See [Retransmission to a dispatch centre]({{ '/en/dev/devices/' | relative_url }}#retransmission).
 
-1. Each object's value is held by one Server process: device objects by the protocol process serving the device, computed and simulated objects by `scada-config` by default.
+1. Each object's value is held by one Server process: device objects by the protocol process serving the device, computed and simulated objects by `scada-config`.
 
 1. The Server processes connect to each other signed and encrypted (the OPC UA security policy Basic256Sha256), each accepting only computers whose certificate the site's own certificate authority issued: `scada-setup apply` creates the authority on the central computer, and the other computers join with `--central-fingerprint`. `--insecure-links` allows unencrypted links.
 
@@ -95,6 +95,8 @@ The 2.6 Server runs as a service that Telecontrol hosts and maintains; no Server
 1. IEC 60870-5: ASDU types 7 and 33 (32-bit bitstring) are accepted, and normalized values are scaled to −1…+1. If the project divided a normalized value by 32768 with a formula or a conversion, remove that rescaling. See [IEC 60870-5]({{ '/en/protocols/' | relative_url }}#iec-60870).
 
 1. With two-stage control, an operator declining to execute releases the selection on an IEC 60870-5 or IEC 61850 device instead of leaving it until the device's timeout. See [Two-stage control]({{ '/en/dev/data-items/' | relative_url }}).
+
+1. IEC 60870-5 and IEC 61850: with two-stage control, a selection belongs to the operator who made it. Another operator cannot execute or release it, and an abandoned selection ends on a timeout. See [IEC 60870-5]({{ '/en/protocols/' | relative_url }}#iec-60870) and [IEC 61850]({{ '/en/protocols/' | relative_url }}#iec-61850).
 
 1. Fixed: an IEC 61850 device refusing a command is reported as "IEC 61850 protocol error", not as an IEC 60870 error.
 
