@@ -54,6 +54,27 @@ choose `Properties`. Changed values are written only by Apply (see
 [Properties]({{ '/en/development/' | relative_url }})); in the steps below,
 "set in its properties" always means: change the fields and click Apply.
 
+### Alarm on communication loss {#communication-alarm}
+
+Devices and directions of every protocol have the property *Alarm on
+communication loss* (Russian UI: «Тревога при потере связи»). Default: No, so a
+loss shows in the state of the device but raises no alarm.
+
+With Yes, a loss starts an alarm of critical severity, "Alarm: No communication
+with the device", and the return of communication ends it, "Communication with
+the device is normal". The alarm stays in the event panel until it has both
+ended and been acknowledged.
+
+* If communication is not established within 60 seconds of the Server starting
+  or the device being enabled, the alarm is raised as well.
+* A loss shorter than one second is not an alarm.
+* A MODBUS device is polled only if objects are bound to its channels. Do not
+  turn the alarm on for a device nobody polls: there is no communication with
+  it, and the alarm would stand all the time.
+* When a direction fails, all its devices lose communication, and each of them
+  with the alarm on raises its own.
+* Disabling or deleting the device ends its alarm ("Alarm monitoring stopped").
+
 ### Fields with a list of values {#enum-lists}
 
 A direction's Protocol and Mode, a TIT object's Conversion and a simulation

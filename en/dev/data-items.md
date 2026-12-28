@@ -415,6 +415,22 @@ The available formats can be managed from <code>More -&gt; Formats</code>.</dd>
 <dt>Inversion</dt>
 <dd>Used only for discrete objects to invert the received state.</dd>
 
+<dt id="alarm-state">Alarm state (Russian UI: «Аварийное состояние»)</dt>
+<dd>Discrete objects only: the state that is an alarm, for example "Включено
+(1)" (on) for a "Pump fault" signal, or "Отключено (0)" (off) for a door
+contact that opens with the door. Default: "Нет" (none), so changes of the
+object are recorded as ordinary "State change" events and raise no alarm.
+With a state set, entering it starts an alarm ("Alarm: Signal is on" or
+"Alarm: Signal is off") and leaving it ends the alarm ("Signal is normal"); the
+alarm stays in the event panel until it has both ended and been acknowledged.
+The state is compared after inversion. An unreliable value, such as one from a
+device that lost communication, neither starts nor ends the alarm. If the
+signal is already in the alarm state when the property is set or the Server
+starts, the alarm is raised at once.
+<strong>The alarm carries the object's Severity</strong> (default 10), at which
+it is neither coloured nor audible. Give such an object Severity 800 or
+higher.</dd>
+
 <dt>Transformation</dt>
 <dd>For measured values, defines how incoming data is processed. Default:
 None.

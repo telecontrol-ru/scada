@@ -118,6 +118,10 @@ The 2.6 Server runs as a service that Telecontrol hosts and maintains; no Server
 
 1. An object whose formula refers to the object itself no longer keeps the Server busy recalculating it: its value changes at most 100 times a second. A formula that is too large is treated as invalid. See [Formulas]({{ '/en/formulas/' | relative_url }}#self-reference).
 
+1. Alarms on the state of a discrete object: the *Alarm state* property names the state that is an alarm. Off by default. See [Alarm state]({{ '/en/dev/data-items/' | relative_url }}#alarm-state).
+
+1. An alarm when communication with a device or direction is lost: the *Alarm on communication loss* property. Off by default. See [Alarm on communication loss]({{ '/en/dev/devices/' | relative_url }}#communication-alarm).
+
 ### Client
 
 1. `Roles...` on a user in the Users window assigns and removes an account's roles; only roles grant rights at sign-in. The Permissions property (0–3), which granted nothing, is no longer in the property window. `Enable Account` and `Disable Account` allow and stop sign-in, and the server does not let the Client delete, rename, disable or otherwise change the `svc` service account. See [Assigning roles]({{ '/en/dev/users/#assign-roles' | relative_url }}).

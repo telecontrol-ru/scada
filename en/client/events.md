@@ -59,9 +59,9 @@ of the latest change. The *State* column spells the state out:
 
 | State | What it means | How the row looks |
 |---|---|---|
-| "Active, unacknowledged" | The value is outside the limit and nobody has acknowledged the alarm | Severity fill, "●" mark |
-| "Active, acknowledged" | The alarm is acknowledged, but the value is still outside the limit | No fill, text in the severity colour |
-| "Returned to normal, unacknowledged" | The value returned to normal before anyone acknowledged the alarm | No fill, "●" mark |
+| "Active, unacknowledged" | The alarm stands (for a limit alarm, the value is outside the limit) and nobody has acknowledged it | Severity fill, "●" mark |
+| "Active, acknowledged" | The alarm is acknowledged but still stands | No fill, text in the severity colour |
+| "Returned to normal, unacknowledged" | The alarm ended before anyone acknowledged it | No fill, "●" mark |
 | "Event, unacknowledged" | An event with no alarm state, such as a manual input or a client message | Severity fill, "●" mark |
 
 A row leaves the panel once the alarm is both acknowledged and back to normal.
@@ -70,8 +70,11 @@ that returned to normal before it was acknowledged stays until it is
 acknowledged. An event with no alarm state leaves the panel as soon as it is
 acknowledged. Acknowledging a row acknowledges every change of that alarm.
 
-The Server reports an alarm state for limit alarms only; every other event is
-shown as "Event". A 2.5.7 Server reports no alarm states, and all its events
+The Server reports an alarm state for limit alarms, for discrete objects with an
+[alarm state]({{ '/en/dev/data-items/' | relative_url }}#alarm-state) set and for
+devices with the [alarm on communication
+loss]({{ '/en/dev/devices/' | relative_url }}#communication-alarm) turned on;
+every other event is shown as "Event". A 2.5.7 Server reports no alarm states, and all its events
 are shown as "Event". Alarms from a third-party OPC UA server are taken as
 standing until acknowledged and leave the panel once acknowledged.
 
@@ -259,6 +262,13 @@ An object's event severity is set in its properties — see
 * **State changes** of discrete (TS) objects.
 * **Limit violations** and returns to normal (see
   [Limit checks]({{ '/en/architecture/' | relative_url }}#limits)).
+* **Signal alarms** — a discrete object entered or left its
+  [alarm state]({{ '/en/dev/data-items/' | relative_url }}#alarm-state): "Alarm:
+  Signal is on", "Alarm: Signal is off", "Signal is normal".
+* **Communication with a device lost and restored**, if its
+  [alarm]({{ '/en/dev/devices/' | relative_url }}#communication-alarm) is turned
+  on: "Alarm: No communication with the device", "Communication with the device
+  is normal".
 * **Manual input** and **unblocking**.
 * **Switching to the backup or primary** data source — "Switched to backup
   source", "Switched to primary source". Server 2.6 raises these
