@@ -27,6 +27,13 @@ alarms that still stand remain in it — controlled by the
 *Show Events on Arrival* and *Hide Events on Acknowledge*
 [settings]({{ '/en/client/workbench/' | relative_url }}#settings).
 
+From Client 2.6.12, while a journal showing only unacknowledged events, with no other filter, is on
+screen (the one on the *Overview* page, for example), the panel does not open,
+and one that opened by itself hides: it would list the same events. When you go
+to another tab or page, the panel comes back if events are still unacknowledged
+and *Show Events on Arrival* is on. The client does not close a panel you
+opened yourself because of a journal.
+
 ![Event panel]({{ '/img/events.png' | relative_url }})
 
 *The event panel with unacknowledged events*
