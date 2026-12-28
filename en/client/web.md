@@ -115,6 +115,10 @@ unlocking need the "Control" right.
    reports the next one.
 4. Press "Write".
 
+The entered value reads "Good, entered by hand" in the quality columns and in
+"Inspector". The mark goes with the next value from the device. Displays, sheets,
+the summary and archived data do not show it.
+
 While the object is locked, "Inspector" says "The object is locked: values from
 the device are ignored." Another manual input does not release the lock. To
 release it, press "Unlock…" and confirm: the next value from the device replaces
@@ -137,8 +141,6 @@ This work still needs the Client:
 
 **Operator**
 
-* A mark beside a value that was entered by hand: the web client shows only that
-  the object is locked, in "Inspector".
 * Drawing attention to an alarm while the browser window is minimised or another
   tab is open: the tab title does not flash and there is no notification. Keep
   the web client's tab open and visible.
