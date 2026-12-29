@@ -23,7 +23,7 @@ mail@telecontrol.ru.
 > **The web client cannot yet do everything the Client can.** Before using it at
 > an operator's workstation, read [Limitations](#limits). In particular, a
 > minimised browser window or a background tab draws no attention to a new alarm
-> other than by sound.
+> other than by sound, and the sound [has to be turned on](#alarm-sound) first.
 
 ## Signing in {#sign-in}
 
@@ -77,9 +77,19 @@ Open a display from the "Files" side pane, under "Displays".
 all" acknowledges all of them, after asking. The event is acknowledged on the
 Server, for every workstation.
 
-The tone sounds while there are unacknowledged critical alarms. It is a setting
-in "Settings", shared with the Client: a tone turned off for this account in one
-is off in the other.
+### Alarm tone {#alarm-sound}
+
+The web client can sound a tone while there are unacknowledged critical alarms.
+**The tone is off to begin with.** "Sound Alarm on Event" in "Settings" turns it
+on. At an operator's workstation, turn it on before starting work and check the
+computer's volume.
+
+- To have the tone on from the start for everyone who has not chosen, contact
+  us: we turn it on for your Server.
+- Your own choice is stored with the account and shared with the Client: a tone
+  turned off in one is off in the other. In the Client the tone is on to begin
+  with, so after working in the Client under the same account it may sound in
+  the web client too.
 
 {: .warning }
 > **After opening or reloading the page, click it once.** A browser plays no
