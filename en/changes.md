@@ -56,7 +56,7 @@ The 2.6 Server runs as a service that Telecontrol hosts and maintains; no Server
 
 1. An empty password is no longer accepted: an account cannot be given one, and nobody can sign in with one. An account whose stored password is empty cannot sign in until an administrator sets its password with `Set Password...` (*Задать пароль…*); the Server lists such accounts in its log when it starts. See [Users and roles]({{ '/en/dev/users/' | relative_url }}).
 
-1. The Server serves over OPC UA the value of an object whose device is not connected with the quality "Bad", as the Client shows it, together with the last number received; so it does the values that a device marks as invalid and the values of misconfigured objects. External systems used to see them as "Uncertain", which now stands for a stale value alone. Update the Client before the Server or together with it: Client 2.6.11 and earlier does not know the new codes, and stops updating such a value once the device has lost its connection.
+1. The Server serves over OPC UA the value of an object whose device is not connected with the quality "Bad", as the Client shows it, together with the last number received; so it does the values that a device marks as invalid and the values of misconfigured objects. External systems used to see them as "Uncertain", which now stands for a stale value alone. Update the Client before the Server or together with it: Client 2.6.11 and earlier does not know the new codes, and stops updating a value once it has had one of these qualities (no connection, marked invalid, misconfigured); the old number stays on the screen.
 
 1. The `svc` and `root` passwords are changed with the `scada-setup set-password` command, run on every Server computer starting with the central one.
 
