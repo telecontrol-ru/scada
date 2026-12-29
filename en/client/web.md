@@ -36,7 +36,8 @@ mail@telecontrol.ru.
 Do not turn on automatic sign-in on a computer that several people use: anyone
 who opens that browser will be signed in to your account with your rights.
 
-When you finish, press "Sign out" in the status bar at the bottom.
+When you finish, press your name in the status bar at the bottom and choose
+"Sign out".
 
 ## The workspace {#workspace}
 
@@ -49,12 +50,15 @@ right, events at the bottom.*
 * **The activity bar** on the left switches the side pane: "Objects", "Devices",
   "Files" and, for an administrator, "Nodes" and "Administration". Your pages are
   below them, and "Settings" is at the bottom.
-* **The top line** shows the open page and window, the command search
+* **The top line** shows the tabs of the open windows, the command search button
   (*Ctrl+K*, or *⌘K* on macOS) and the number of unacknowledged alarms by
-  severity.
-* **In the centre** are tabs with windows: graph, table, display and others.
-* **"Inspector"** on the right shows the selected object's properties and the
-  "Control…" and "Limits…" commands.
+  severity. On a page split into parts, the tabs stand over each part, and the
+  top line names the page, the window and the selected object.
+* **In the centre** are the windows: graph, table, display and others. A page can
+  hold several graphs and tables: "New Graph" and "New Table" in the command
+  search open one more.
+* **"Inspector"** appears on the right when an object is selected: its value, its
+  alarms and the "Control…", "Manual input…" and "Limits…" commands.
 * **The events pane** is below the windows.
 
 To open an object, select it in the tree and right-click for the menu: "Graph",
@@ -94,8 +98,8 @@ severity, the source and search. "CSV" saves what is shown.
 
 1. Select the object and press "Control…" in "Inspector". If it cannot be
    controlled, the reason is given there.
-2. Enter the new value. For a discrete object choose `true` (1) or `false` (0):
-   the names of the states, such as "On", are not shown in this list yet.
+2. Enter the new value. For a discrete object choose "ON" (1) or "OFF" (0): the
+   state names set in the project are not shown in this list yet.
 3. Review the command: the object's full path, the current value, the command,
    the operator, the time and the stage. The command is sent to physical
    equipment and cannot be undone remotely.
@@ -125,7 +129,7 @@ value in the system; no command is sent to the equipment. Manual input and
 unlocking need the "Control" right.
 
 1. Select the object and press "Manual input…" in "Inspector".
-2. Enter the value. For a discrete object choose `true` (1) or `false` (0).
+2. Enter the value. For a discrete object choose "ON" (1) or "OFF" (0).
 3. To keep values from the device from replacing it, tick "Ignore values from the
    device (lock)". Without the lock the entered value stays until the device
    reports the next one.
