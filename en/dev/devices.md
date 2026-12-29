@@ -215,8 +215,15 @@ respond; after that, communication loss is reported. Default: 3.</dd>
 <dd>The maximum wait for a device response, in milliseconds, before the
 request is retried. Default: 1000.</dd>
 
+<dt>Poll period, ms</dt>
+<dd>How often all tags of the device are read, from the start of one poll to the
+start of the next. 0 (the default) polls again and again without a pause. If a
+poll takes longer than the period, the next one starts at once, and the missed
+ones are not made up for; the device's diagnostics count such polls as "Polls
+over period". Commands do not wait for the period.</dd>
+
 <dt>Allowed polling delay, ms</dt>
-<dd>How long the device may go without a complete poll. If the Server takes
+<dd>How long, over the poll period, the device may go without a complete poll. If the Server takes
 longer, an event about the delay is logged and the device's tags are marked
 stale. Once polling is restored, a second event gives the start and the duration
 of the delay. The time when the device does not answer or is suspended does not
