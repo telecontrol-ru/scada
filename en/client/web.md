@@ -40,6 +40,12 @@ When you finish, press "Sign out" in the status bar at the bottom.
 
 ## The workspace {#workspace}
 
+![]({{ '/img/web-client-workspace-en.png' | relative_url }})
+
+*The workspace with sample data: the object tree on the left, a graph of three
+feeder currents with a limit line and a table in the centre, "Inspector" on the
+right, events at the bottom.*
+
 * **The activity bar** on the left switches the side pane: "Objects", "Devices",
   "Files" and, for an administrator, "Nodes" and "Administration". Your pages are
   below them, and "Settings" is at the bottom.
@@ -54,6 +60,12 @@ When you finish, press "Sign out" in the status bar at the bottom.
 To open an object, select it in the tree and right-click for the menu: "Graph",
 "Table", "Data", "Summary". Two more commands add the object to the graph or
 table that is already open.
+
+Open a display from the "Files" side pane, under "Displays".
+
+![]({{ '/img/web-client-display-en.png' | relative_url }})
+
+*A substation display with current values.*
 
 ## Alarms and events {#alarms}
 
@@ -73,6 +85,10 @@ is off in the other.
 
 For past events, use the event journal: its history mode, the period, the
 severity, the source and search. "CSV" saves what is shown.
+
+![]({{ '/img/web-client-events-en.png' | relative_url }})
+
+*The event journal: severity is shown by row colour and in words.*
 
 ## Control {#control}
 
