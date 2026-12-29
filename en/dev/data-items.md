@@ -69,7 +69,9 @@ Single objects or object series are created through the `Create` menu:
 ### Bulk create {#bulk-create}
 
 The `Multiple Create…` command opens a wizard that creates a whole set of
-objects from one pattern. It has three steps.
+objects from one pattern. It has three steps. If the same equipment has several
+tags and will change later, [object types]({{ '/en/client/web/' | relative_url }}#object-types) in the web client
+suit it better.
 
 <dl>
 

@@ -153,7 +153,52 @@ the entered one.
   IEC 60870-5-104 frames.
 * Changing limits, object parameters and retransmission rules, given the rights.
 * For an administrator: viewing users, roles and the password policy, setting a
-  user's password, the audit log, and configuration export and import.
+  user's password, the audit log, configuration export and import, and object
+  types.
+
+### Object types {#object-types}
+
+If your site has many pieces of the same equipment, such as pumps or machines,
+describe it once as a type and create as many objects from it as you need. Each
+object is an ordinary group with ordinary tags: they have history, alarms and
+access rights like any others. An administrator opens the window with *Ctrl+K*,
+then “Object types…”.
+
+1. Press “New type” and name it, for example “Pump”.
+2. Press “Add tag” and set its name, its kind (analog or discrete) and its
+   settings: the device channel, limits, engineering units and others. Add
+   every tag of the type this way.
+3. Press “Create objects” and give the name pattern, the count, the device, the
+   first address and the address step.
+
+The name and the settings of a tag may hold placeholders. Each object gets its
+own value for them:
+
+| Placeholder | What replaces it |
+|---|---|
+| `{name}` | the object's name when it was created |
+| `{device}` | the object's device |
+| `{address}`, `{address+2}` | the object's first address; the same plus 2 |
+
+For example, the channel {% raw %}`{{device}!HOLDREG:INT16:{address+2}}`{% endraw %} of an object
+whose first address is 100 reads register 102.
+
+When a type changes, its objects change with it:
+
+* A setting you changed by hand on an object's tag stays as it is. Before you
+  apply the change, the window shows which settings stay.
+* A tag added to the type appears in all of its objects. A tag removed from the
+  type stays in the objects as an ordinary tag, with its history.
+* “Return to type” sets everything the type names on the object's tags again and
+  recreates deleted tags. Changes made to those settings by hand are lost.
+* After a type is deleted, its objects stay as ordinary groups with ordinary
+  tags.
+
+The Server checks every change first. Press “Check”, read how much will be
+created, changed and deleted, and only then press “Apply”.
+
+You cannot yet put one type inside another, make a type from an existing group,
+or move an object to another type.
 
 ## Limitations {#limits}
 
