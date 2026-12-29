@@ -196,6 +196,8 @@ When a type changes, its objects change with it:
 
 The Server checks every change first. Press “Check”, read how much will be
 created, changed and deleted, and only then press “Apply”.
+If somebody else changes the type in the meantime, the window reads the lists
+again and asks you to repeat your change.
 
 You cannot yet put one type inside another, make a type from an existing group,
 or move an object to another type.
