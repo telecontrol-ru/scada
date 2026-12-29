@@ -196,7 +196,7 @@ only alarm-related text in the status bar is "Panel filter: severity ≥ N"
 («Фильтр панели: важность ≥ N»), shown while the event panel has a
 [severity threshold](#threshold) set.
 
-![Severity tiles]({{ '/img/severity-tiles.png' | relative_url }})
+![Severity tiles]({{ '/img/severity-tiles-en.png' | relative_url }})
 
 *Severity tiles in the context strip*
 

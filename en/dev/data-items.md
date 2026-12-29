@@ -31,11 +31,11 @@ condition is true, the Server carries out control commands to the object and
 "Execute" is enabled in the Client's Control window (see the Control
 condition property below for details and limitations):
 
-![]({{ '/img/ti-remote-control-enabled.png' | relative_url }})
+![]({{ '/img/ti-remote-control-enabled-en.png' | relative_url }})
 
 Otherwise, control is blocked:
 
-![]({{ '/img/ti-remote-control-disabled.png' | relative_url }})
+![]({{ '/img/ti-remote-control-disabled-en.png' | relative_url }})
 
 ## Transformations and formulas
 
@@ -51,7 +51,7 @@ changed values are written only by Apply; closing the window, switching the page
 or signing out with unapplied changes asks whether to apply them since Client 2.6.8, while Clients 2.6.0–2.6.4
 discarded them without asking (see [Properties]({{ '/en/development/' | relative_url }})).
 
-![]({{ '/img/menu-parameters.png' | relative_url }})
+![]({{ '/img/menu-parameters-en.png' | relative_url }})
 
 ## Creating objects
 
@@ -64,7 +64,7 @@ object tree, All objects («Все объекты»): select it and choose
 
 Single objects or object series are created through the `Create` menu:
 
-![]({{ '/img/menu-create-object.png' | relative_url }})
+![]({{ '/img/menu-create-object-en.png' | relative_url }})
 
 ### Bulk create {#bulk-create}
 
@@ -175,7 +175,7 @@ For index 1 the template `1{nn}` gives `101`, for index 5 it gives `105`.
 
 The Pattern step, with its live preview:
 
-![]({{ '/img/bulk-create.png' | relative_url }})
+![]({{ '/img/bulk-create-en.png' | relative_url }})
 
 Once created, the objects' parameters can be edited in the usual way.
 
@@ -196,7 +196,7 @@ is created in the group, and that device variable is written into its
 Channel field. A Boolean variable becomes a TS object, the others TIT objects
 (with a display format without a fractional part).
 
-![]({{ '/img/menu-create-object-service.png' | relative_url }})
+![]({{ '/img/menu-create-object-service-en.png' | relative_url }})
 
 The Client gets the list of variables from the Server. In version 2.6 every
 device and direction has Связь (Communication), Включено (Enabled), Принято
@@ -218,11 +218,11 @@ Channel field's list offers its variables.
 
 Objects and groups can be deleted through the `Delete` menu:
 
-![]({{ '/img/menu-delete-object.png' | relative_url }})
+![]({{ '/img/menu-delete-object-en.png' | relative_url }})
 
 Copying is available through the `Copy` commands:
 
-![]({{ '/img/menu-copy-object.png' | relative_url }})
+![]({{ '/img/menu-copy-object-en.png' | relative_url }})
 
 Objects and groups can also be dragged inside the object tree.
 
@@ -231,7 +231,7 @@ Objects and groups can also be dragged inside the object tree.
 Measured-object properties are configured in the object Properties
 window:
 
-![]({{ '/img/ti-parameters.png' | relative_url }})
+![]({{ '/img/ti-parameters-en.png' | relative_url }})
 
 {: .note }
 > The Properties window is split into tabs in Russian alphabetical order (on

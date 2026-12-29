@@ -47,7 +47,7 @@ The graphical client is the main operator application. It provides access to dia
 
 Main client window:
 
-![]({{ '/img/workbench-window.png' | relative_url }})
+![]({{ '/img/workbench-window-en.png' | relative_url }})
 
 The main window contains the title bar, the main menu and a status bar.
 Operators work with multiple views inside pages and
@@ -437,7 +437,7 @@ You can also:
 > the prompt, and remember to enable it again. No is the default button in the
 > prompt, so *Enter* does not disable the device.
 
-![A confirmation prompt]({{ '/img/message-box.png' | relative_url }})
+![A confirmation prompt]({{ '/img/message-box-en.png' | relative_url }})
 
 *A Client confirmation prompt. The default button has a frame around it, and
 that is the one the Enter key presses, so check which button it is first.*
@@ -453,7 +453,7 @@ selecting objects in the object tree; the addresses of the retransmitted
 objects are then set in it. See
 [Transmission rules]({{ '/en/client/workbench/#transmission' | relative_url }}):
 
-![]({{ '/img/client-retransmission.png' | relative_url }})
+![]({{ '/img/client-retransmission-en.png' | relative_url }})
 
 ### Common commands {#common-commands}
 
@@ -727,7 +727,7 @@ journal records a "Lock removed" event («Блокировка снята»).
 
 Setting limits («Уставки»):
 
-![]({{ '/img/limits.png' | relative_url }})
+![]({{ '/img/limits-en.png' | relative_url }})
 
 The minimum/maximum range of the warning limits must not extend beyond the
 minimum/maximum range of the alarm limits.
@@ -755,7 +755,7 @@ Groups show the communication state of the device assigned to that
 group. The device is assigned in the group's parameters, in administration
 mode:
 
-![]({{ '/img/devices.png' | relative_url }})
+![]({{ '/img/devices-en.png' | relative_url }})
 
 The toggle at the left side of each object or group controls whether the
 object is included in the current view. Clicking a group's toggle includes
@@ -869,13 +869,13 @@ disc for "Disabled", and a ring with "?" inside for "Offline". Hover over the
 device's name to see the state in a tooltip. While a device's state is unknown,
 it has no mark:
 
-![]({{ '/img/hardware-tree.png' | relative_url }})
+![]({{ '/img/hardware-tree-en.png' | relative_url }})
 
 To see service information about a device's communication channel, select the
 device, right-click it and choose *Metrics* («Метрики»); see
 [Device metrics]({{ '/en/client/device-metrics/' | relative_url }}):
 
-![]({{ '/img/device-metrics.png' | relative_url }})
+![]({{ '/img/device-metrics-en.png' | relative_url }})
 
 ### Watch
 
@@ -940,7 +940,7 @@ device commands as well.
 The files panel provides access to Modus schematic files stored on the
 Server:
 
-![]({{ '/img/files.png' | relative_url }})
+![]({{ '/img/files-en.png' | relative_url }})
 
 Files can be organized into folders. The context menu supports creating
 folders, uploading files, deleting entries, and renaming files or
@@ -978,11 +978,11 @@ existing folders, and the one you pick fills the field.
 With «Группа» empty the window is added without a folder; a new folder name
 creates the folder.
 
-![The Add to Favourites window]({{ '/img/add-favourites.png' | relative_url }})
+![The Add to Favourites window]({{ '/img/add-favourites-en.png' | relative_url }})
 
 *The Add to Favourites window.*
 
-![]({{ '/img/favorites.png' | relative_url }})
+![]({{ '/img/favorites-en.png' | relative_url }})
 
 ## Device watch {#device-watch}
 

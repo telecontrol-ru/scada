@@ -21,7 +21,7 @@ object as a table with the following columns:
 | Quality | Value quality flag |
 | Server Timestamp | Time when the Server received the value |
 
-![Data window]({{ '/img/data.png' | relative_url }})
+![Data window]({{ '/img/data-en.png' | relative_url }})
 
 *The Data window: the archived value changes of one object.*
 

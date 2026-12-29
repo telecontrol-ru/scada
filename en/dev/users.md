@@ -21,7 +21,7 @@ Telecontrol supplies the first such account with the service (see
 [What we do]({{ '/en/server/' | relative_url }}#service)); create the other
 users and assign their roles under it.
 
-![]({{ '/img/users.png' | relative_url }})
+![]({{ '/img/users-en.png' | relative_url }})
 
 Double-clicking a user row starts editing its properties: the name and the
 description. A user's rights come from roles — see
@@ -60,7 +60,7 @@ menu or in the command palette (*Ctrl+K*), whatever their rights; the window
 asks for the current password (see
 [Changing a password]({{ '/en/client/workbench/#set-password' | relative_url }})).
 
-![The Change Password window: the current password, the server's password-policy rules, one rule not met]({{ '/img/change-password.png' | relative_url }})
+![The Change Password window: the current password, the server's password-policy rules, one rule not met]({{ '/img/change-password-en.png' | relative_url }})
 
 *Changing your own password: the current password, the new password and its repeat. The upper-case rule is not met, so OK is unavailable. When an administrator resets another user's password, the Current field is not shown.*
 
@@ -71,7 +71,7 @@ right. Your own account requires the current password; someone else's (an
 administrator reset) does not. The server sets what a password must satisfy —
 see [Password policy]({{ '/en/client/workbench/#password-policy' | relative_url }}).
 
-![Password policy window]({{ '/img/password-policy.png' | relative_url }})
+![Password policy window]({{ '/img/password-policy-en.png' | relative_url }})
 
 *The Password policy window: this installation allows 8 to 64 characters, requires an upper-case letter, a lower-case letter and a digit, and adds its own rule in words.*
 
@@ -156,7 +156,7 @@ holds checked; check the ones needed (for example `Operator` and
 `ConfigureAdmin` for level 3), clear the rest and press OK. The server
 records every change in the [audit log]({{ '/en/client/workbench/#audit-log' | relative_url }}).
 
-![Account roles window]({{ '/img/account-roles.png' | relative_url }})
+![Account roles window]({{ '/img/account-roles-en.png' | relative_url }})
 
 *The window opened by `Roles...`: both roles are checked for the user «Администратор» (Administrator).*
 
@@ -200,7 +200,7 @@ the roles that the
 Inspector's Access rights section show; the section derives from them what the
 account may view, control and configure.
 
-![Access rights panel]({{ '/img/users-rbac.png' | relative_url }})
+![Access rights panel]({{ '/img/users-rbac-en.png' | relative_url }})
 
 *The Access rights panel for the user «Администратор» (Administrator): the roles held and the permissions derived from them.*
 
@@ -208,7 +208,7 @@ The [Roles]({{ '/en/client/workbench/#roles' | relative_url }}) window shows
 role membership; it is changed with `Roles...` on a user (see
 [Assigning roles](#assign-roles)).
 
-![Roles window]({{ '/img/roles.png' | relative_url }})
+![Roles window]({{ '/img/roles-en.png' | relative_url }})
 
 *The Roles window: the members of each role.*
 
@@ -216,6 +216,6 @@ Sign-ins and every action on accounts, passwords and role membership —
 successful or refused — are recorded in the
 [audit log]({{ '/en/client/workbench/#audit-log' | relative_url }}).
 
-![Audit log window]({{ '/img/audit-log.png' | relative_url }})
+![Audit log window]({{ '/img/audit-log-en.png' | relative_url }})
 
 *The Audit log window: sign-ins and account actions; a refused action is marked in the "Result" column.*

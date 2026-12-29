@@ -34,7 +34,7 @@ to another tab or page, the panel comes back if events are still unacknowledged
 and *Show Events on Arrival* is on. The client does not close a panel you
 opened yourself because of a journal.
 
-![Event panel]({{ '/img/events.png' | relative_url }})
+![Event panel]({{ '/img/events-en.png' | relative_url }})
 
 *The event panel with unacknowledged events*
 
@@ -98,7 +98,7 @@ event journal opened with [*Unacknowledged Only*](#filters) already set.
 New events appear in the journal at once; past events are loaded from the
 Server when the window opens and whenever the period changes.
 
-![Event journal]({{ '/img/events-alarm-surface.png' | relative_url }})
+![Event journal]({{ '/img/events-alarm-surface-en.png' | relative_url }})
 
 *The event journal for a day: unacknowledged events carry a dot in the first column, and the foot shows a summary and the Acknowledge All button.*
 
@@ -206,7 +206,7 @@ and the column layout are kept with the window; the minimum severity and
 The **Statistics…** button at the right of the filter bar (Client 2.6.11 and
 later) opens *Event Statistics* — how many events the journal shows:
 
-![Event Statistics]({{ '/img/event-statistics.png' | relative_url }})
+![Event Statistics]({{ '/img/event-statistics-en.png' | relative_url }})
 
 * by severity — *Critical*, *Warning*, *Routine* and *Total*;
 * by object — the objects with the most events first.

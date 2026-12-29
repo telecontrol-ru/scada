@@ -17,7 +17,7 @@ columns are labeled with letters (`A`, `B`, `C`, and so on), and rows are
 labeled with numbers (`1`, `2`, `3`, and so on); while viewing, the row and
 column headers are hidden.
 
-![User table]({{ '/img/sheet.png' | relative_url }})
+![User table]({{ '/img/sheet-en.png' | relative_url }})
 
 *A user table while viewing: labels next to cells bound to live object values.*
 

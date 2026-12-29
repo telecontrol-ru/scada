@@ -39,7 +39,7 @@ an object with data is selected.</dd>
 
 ## The Debugger window
 
-![Debugger window]({{ '/img/debugger.png' | relative_url }})
+![Debugger window]({{ '/img/debugger-en.png' | relative_url }})
 
 *The Debugger window, Requests tab*
 

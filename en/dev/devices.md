@@ -14,7 +14,7 @@ permalink: /en/dev/devices/
 The equipment window can be opened from the main menu with
 `More -> Hardware`.
 
-![]({{ '/img/hardware-tree.png' | relative_url }})
+![]({{ '/img/hardware-tree-en.png' | relative_url }})
 
 ## Create devices
 
@@ -28,7 +28,7 @@ right-click an empty part of the window, with nothing selected, and choose
 * `Modbus direction`;
 * `IEC 61850 device`.
 
-![]({{ '/img/devices-create.png' | relative_url }})
+![]({{ '/img/devices-create-en.png' | relative_url }})
 
 An IEC 60870-5 device is added from the direction's context menu with
 `Create -> IEC 60870 device`, a Modbus device with
@@ -39,7 +39,7 @@ Link"; rename it in its properties. A -104 direction is created as a TCP
 client to `localhost`, port 2404, a -101 direction on serial port COM1.
 Set its Transport to match your site.
 
-![Transport window]({{ '/img/transport.png' | relative_url }})
+![Transport window]({{ '/img/transport-en.png' | relative_url }})
 
 *The Transport window: a TCP client direction with the device's Host and Port.*
 
@@ -108,7 +108,7 @@ watch window uses the same map. In Clients 2.6.0–2.6.4 the map held the
 retransmission rules only, so a polled device had no tab and its frames'
 addresses were not decoded.
 
-![Address map tab]({{ '/img/config-address-map.png' | relative_url }})
+![Address map tab]({{ '/img/config-address-map-en.png' | relative_url }})
 
 *The Address map tab in a device's Properties window.*
 
@@ -457,9 +457,9 @@ Examples:
 The two parameter screenshots below show where these MODBUS channel
 definitions are entered for discrete and measured objects:
 
-![]({{ '/img/ts-channel.png' | relative_url }})
+![]({{ '/img/ts-channel-en.png' | relative_url }})
 
-![]({{ '/img/ti-channel.png' | relative_url }})
+![]({{ '/img/ti-channel-en.png' | relative_url }})
 
 ## IEC 60870-5 devices {#iecDevice}
 
@@ -494,7 +494,7 @@ window: Type ("TCP client", "TCP server", "UDP client", "UDP server",
 "Serial port"),
 Host and Port for a network, or the serial-port settings.</dd>
 
-![]({{ '/img/iec-60870-5-transport.png' | relative_url }})
+![]({{ '/img/iec-60870-5-transport-en.png' | relative_url }})
 
 <dt>Event archive</dt>
 <dd>The archive that stores the direction's events, such as loss and

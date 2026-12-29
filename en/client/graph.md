@@ -73,7 +73,7 @@ and the line's current display modes — "Own pane", "Show dots" and "Stepped".
 The colour is set by clicking a palette swatch; the display modes are shown
 there but toggled from the graph's context menu, described above.
 
-![Inspector with the Series section]({{ '/img/series-inspector.png' | relative_url }})
+![Inspector with the Series section]({{ '/img/series-inspector-en.png' | relative_url }})
 
 *The inspector with a trend line selected: the element card, the limits and the Series section.*
 
@@ -149,7 +149,7 @@ The exact time boundaries can also be set with the *Custom...* command of
 the *Period* submenu of the **Item** menu, which opens the *Time Range*
 dialog (see [Choosing a period]({{ '/en/client/reports/' | relative_url }}#period)).
 
-![Time Range dialog]({{ '/img/time-range.png' | relative_url }})
+![Time Range dialog]({{ '/img/time-range-en.png' | relative_url }})
 
 *The Time Range dialog: start and end dates, and times when the Time box is checked.*
 
@@ -171,7 +171,7 @@ area:
 The scale shows a labeled cursor handle with the value to which the
 cursor is attached.
 
-![]({{ '/img/graph-cursor.png' | relative_url }})
+![]({{ '/img/graph-cursor-en.png' | relative_url }})
 
 After a cursor is created, it follows the mouse pointer until it is
 placed with another click. The legend's `@ cursor` column then shows the

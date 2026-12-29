@@ -214,7 +214,7 @@ macOS *Telecontrol SCADA Client* from *Applications*. The desktop and Start
 menu shortcuts are created only by the Client package
 `telecontrol-scada-<version>.msi`, which is not published for version 2.6 yet. The login dialog asks for SCADA credentials to connect to the Server:
 
-![]({{ '/img/client-login.png' | relative_url }})
+![]({{ '/img/client-login-en.png' | relative_url }})
 
 The `Server` row has two fields. On the left is the list of server types
 (shown only when the Client supports more than one type; otherwise a

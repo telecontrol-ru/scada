@@ -279,7 +279,7 @@ results. Creating, changing and deleting reports needs the *Configure* right.
 3. The *Reports* window (*More — Reports*) opens. Give the report a clear name
    and check its settings.
 
-![The Reports window]({{ '/img/reports.png' | relative_url }})
+![The Reports window]({{ '/img/reports-en.png' | relative_url }})
 
 | Setting | Meaning |
 |---|---|
@@ -310,7 +310,7 @@ When there is too much to load, only the latest results are loaded, and a notice
 above the table says so.
 Printing and exporting work as in an ordinary summary.
 
-![A report result in the summary]({{ '/img/report-result.png' | relative_url }})
+![A report result in the summary]({{ '/img/report-result-en.png' | relative_url }})
 
 If a report could not be built, the *Status* column says why, and a
 warning appears in the event journal. If the archive process was not running at

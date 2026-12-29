@@ -17,7 +17,7 @@ by the chosen [aggregation function](#function). A summary is built from
 the Server's archive (see
 [Reports and analysis]({{ '/en/client/reports/' | relative_url }})).
 
-![Summary]({{ '/img/summary.png' | relative_url }})
+![Summary]({{ '/img/summary-en.png' | relative_url }})
 
 The top-left corner of the table, above the time column, names the chosen
 aggregation function — "Last" or "Average", say — so it is clear what the
@@ -110,7 +110,7 @@ midnight.
 The function is chosen in the *Function* submenu — in the summary's context
 menu or in the **Item** menu:
 
-![]({{ '/img/menu-summary.png' | relative_url }})
+![]({{ '/img/menu-summary-en.png' | relative_url }})
 
 The Server (its archive process) computes the functions from the **changes
 recorded in the archive** within the interval. **Invalid values are left

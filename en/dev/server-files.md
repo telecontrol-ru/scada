@@ -14,7 +14,7 @@ automatically.
 The server-files window can be opened with the `Files` command from the
 Client's `More` menu:
 
-![]({{ '/img/files.png' | relative_url }})
+![]({{ '/img/files-en.png' | relative_url }})
 
 In the `Files` window, server-side schematic files can be organized into
 multiple nested folders (see below for creating one). Double-clicking a

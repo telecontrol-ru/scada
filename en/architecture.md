@@ -263,7 +263,7 @@ pair need not be set together: one bound may be set alone.
 
 Pre-alarm limits, if set, must lie inside the alarm limits.
 
-![]({{ '/img/limits.png' | relative_url }})
+![]({{ '/img/limits-en.png' | relative_url }})
 
 When a discrete object changes state, the real-time subsystem logs a
 system event. For measured objects, entering or leaving a limit range
@@ -295,7 +295,7 @@ When a measured object with configured limits is displayed in a
 [Graph]({{ '/en/client/graph/' | relative_url }}), the limits are shown
 as dashed lines:
 
-![]({{ '/img/limits-chart.png' | relative_url }})
+![]({{ '/img/limits-chart-en.png' | relative_url }})
 
 ## Calculations and filtering
 

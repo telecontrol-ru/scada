@@ -11,7 +11,7 @@ The server's configuration can be exported to a file, edited or archived,
 and imported back. Accounts holding the Configure right find the commands in the Client's `More`
 menu:
 
-![]({{ '/img/menu-excel.png' | relative_url }})
+![]({{ '/img/menu-excel-en.png' | relative_url }})
 
 - `Export Configuration...` saves the configuration to a file;
 - `Import Configuration...` loads a file back into the server.

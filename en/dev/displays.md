@@ -16,12 +16,12 @@ permalink: /en/dev/displays/
 The `Element Properties` command is opened from the context menu for a
 selected object group:
 
-![]({{ '/img/menu-parameters-elements.png' | relative_url }})
+![]({{ '/img/menu-parameters-elements-en.png' | relative_url }})
 
 The table-based editing mode simplifies work with many objects. Objects
 appear in rows and their parameters appear in columns:
 
-![]({{ '/img/menu-parameters-elements-copy.png' | relative_url }})
+![]({{ '/img/menu-parameters-elements-copy-en.png' | relative_url }})
 
 Cells can be filled by dragging the selection from the lower-right
 corner, similarly to Microsoft Excel. If a cell value ends in a number,
@@ -164,7 +164,7 @@ names the operator will recognise in that case too.
 
 An example of the Мнемосхема (Schematic) menu:
 
-![]({{ '/img/menu-scheme.png' | relative_url }})
+![]({{ '/img/menu-scheme-en.png' | relative_url }})
 
 ## Vidicon displays {#vidicon}
 

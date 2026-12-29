@@ -16,7 +16,7 @@ the left, the context strip along the top, workspace tabs in the middle, the
 selection-driven panels on the right and the status strip at the foot. All of
 those regions are described below.
 
-![]({{ '/img/workbench-window.png' | relative_url }})
+![]({{ '/img/workbench-window-en.png' | relative_url }})
 
 The workbench regions:
 
@@ -95,7 +95,7 @@ change, period selection, object creation, About — follow the same theme.
 A narrow strip down the left edge of the window, in three zones. It **never
 opens a workspace tab** — each zone answers a different level of navigation.
 
-![]({{ '/img/workbench-activity-rail.png' | relative_url }})
+![]({{ '/img/workbench-activity-rail-en.png' | relative_url }})
 
 <dl>
 
@@ -175,7 +175,7 @@ view, the path ends at the view; when the view is named after its object, the
 object's name is not repeated. No object is named for a multiple selection. A
 long path is shortened to fit the strip.
 
-![The path in the context strip]({{ '/img/breadcrumb.png' | relative_url }})
+![The path in the context strip]({{ '/img/breadcrumb-en.png' | relative_url }})
 
 *The path "page / view / object": the page and the object in bold.*
 
@@ -185,7 +185,7 @@ long path is shortened to fit the strip.
 foot of the [section rail](#activity-bar) opens the same thing — one command
 behind both, so the settings live in exactly one place.
 
-![]({{ '/img/settings.png' | relative_url }})
+![]({{ '/img/settings-en.png' | relative_url }})
 
 The settings screen opens over the main window: a search field along the top,
 the categories down the left with the number of settings in each, and scope
@@ -292,7 +292,7 @@ example) are not listed in the menu at all; for a selected object the
 
 ## Signing in {#login}
 
-![]({{ '/img/workbench-login.png' | relative_url }})
+![]({{ '/img/workbench-login-en.png' | relative_url }})
 
 The sign-in window has a "Server:" row (the server type and the address), a
 user name, a password and a "Sign in automatically next time" box. The user
@@ -324,7 +324,7 @@ naming it appears below the fields.
 
 ## The Overview landing page {#overview}
 
-![]({{ '/img/workbench-overview.png' | relative_url }})
+![]({{ '/img/workbench-overview-en.png' | relative_url }})
 
 A fresh profile (no saved pages) opens on the Overview page — the
 operator's working screen: the sidebar with the object tree on the left, the
@@ -346,7 +346,7 @@ regular page.
 
 ## Command palette {#palette}
 
-![]({{ '/img/command-palette.png' | relative_url }})
+![]({{ '/img/command-palette-en.png' | relative_url }})
 
 *Ctrl+K* (or clicking the search field in the context strip) opens the command
 palette: an input line filtering as you type, every registered command and
@@ -360,7 +360,7 @@ To the right of a signal is the folder it lives in, so same-named signals of
 different objects ("Frequency") can be told apart. Before, signals were mixed
 in with the commands and marked only with the word "tag".
 
-![The search field in the context strip]({{ '/img/command-field.png' | relative_url }})
+![The search field in the context strip]({{ '/img/command-field-en.png' | relative_url }})
 
 *The search field in the context strip. On the right is the shortcut hint: ⌘K
 on macOS, Ctrl+K on Windows.*
@@ -372,14 +372,14 @@ the Client: version, build, runtime, server address, connection state and the
 account that is signed in. The «Скопировать сведения» (Copy details) button
 puts those details on the clipboard, ready to paste into a support request.
 
-![The About window]({{ '/img/about.png' | relative_url }})
+![The About window]({{ '/img/about-en.png' | relative_url }})
 
 *The About window. The values in the screenshot are an example: the version,
 build and server address depend on the installation.*
 
 ## Table: the toolbar {#table-toolbar}
 
-![]({{ '/img/table-workspace.png' | relative_url }})
+![]({{ '/img/table-workspace-en.png' | relative_url }})
 
 The [Table]({{ '/en/client/table/' | relative_url }}) window carries a toolbar
 above the grid:
@@ -452,7 +452,7 @@ device has its own rule table, and one rule binds one SCADA object to one
 information-channel address in the remote system. The mechanism is described
 on the [Architecture]({{ '/en/architecture/' | relative_url }}) page.
 
-![]({{ '/img/client-retransmission.png' | relative_url }})
+![]({{ '/img/client-retransmission-en.png' | relative_url }})
 
 ### Opening the table
 
@@ -518,7 +518,7 @@ delete-node permission.
 
 Selecting a rule fills the Inspector's Transmission rule section:
 
-![]({{ '/img/transmission-rule.png' | relative_url }})
+![]({{ '/img/transmission-rule-en.png' | relative_url }})
 
 The panel shows the source signal (with its TS/TI type tag), the destination
 device, the protocol and the address (IOA); the address is editable behind
@@ -537,7 +537,7 @@ Table changes take effect without restarting the client.
 
 ## Schematic display {#display}
 
-![]({{ '/img/substation-display.png' | relative_url }})
+![]({{ '/img/substation-display-en.png' | relative_url }})
 
 A Vidicon display window (`.vds` files) carries a toolbar (a connection pill,
 zoom / fit / 100% / export); the schematic takes the rest of the window. The
@@ -562,7 +562,7 @@ what is shown and what limits it is described under
 
 ## Inspector {#inspector}
 
-![]({{ '/img/inspector-panel.png' | relative_url }})
+![]({{ '/img/inspector-panel-en.png' | relative_url }})
 
 The Inspector panel (on the right) reflects the active window's current
 selection:
@@ -614,7 +614,7 @@ The Inspector closes from the button in its header. Bring it back with
 *Window › Inspector* or **Ctrl+I** (**⌘I** on macOS); the same keys close an
 open Inspector (Client 2.6.12 and later).
 
-![]({{ '/img/inspector-event.png' | relative_url }})
+![]({{ '/img/inspector-event-en.png' | relative_url }})
 
 Selecting a row in the [event journal]({{ '/en/client/events/' | relative_url }})
 shows the event card in the Inspector: the source and its address, the
@@ -656,7 +656,7 @@ view's series.
 
 ### Faceplate {#inspector-faceplate}
 
-![]({{ '/img/inspector-faceplate.png' | relative_url }})
+![]({{ '/img/inspector-faceplate-en.png' | relative_url }})
 
 When a faceplate has been prepared for the selected object's type — a small
 Designer schematic drawn for an object of that type — a **Faceplate**
@@ -702,7 +702,7 @@ Its explorer lists the administrative windows: Users, Roles, Password policy,
 Audit log, Databases, Formats, Simulated Signals. A window missing from the installation, or one this session may not open,
 is not offered.
 
-![The Administration explorer]({{ '/img/administration-explorer.png' | relative_url }})
+![The Administration explorer]({{ '/img/administration-explorer-en.png' | relative_url }})
 
 *The Administration mode's explorer, for an administrator holding the configure
 right.*
@@ -796,7 +796,7 @@ objects write into it, Written values, Write queue, Write latency (µs), and how
 long event and value cleanup take. A growing write queue means the database is
 not keeping up with the incoming data.
 
-![The Databases window]({{ '/img/admin-historical-dbs.png' | relative_url }})
+![The Databases window]({{ '/img/admin-historical-dbs-en.png' | relative_url }})
 
 *The Databases window with three archives; the first columns are in view, the rest are to the right.*
 
@@ -812,7 +812,7 @@ are captioned with — and "Colour 0" and "Colour 1" — the colours they are dr
 in. A colour is chosen from the client's palette by name, not entered as RGB
 components; the colour names are shown in the interface language.
 
-![The Formats window]({{ '/img/admin-formats.png' | relative_url }})
+![The Formats window]({{ '/img/admin-formats-en.png' | relative_url }})
 
 *The Formats window: the labels and colours of each format's two states.*
 
@@ -828,7 +828,7 @@ Phase (ms) and an Update interval (ms) saying how often a new value is
 produced. Simulated signals are used for commissioning and training: they let
 displays, graphs and alarms be exercised before any equipment is connected.
 
-![The Simulated signals window]({{ '/img/admin-simulation.png' | relative_url }})
+![The Simulated signals window]({{ '/img/admin-simulation-en.png' | relative_url }})
 
 *The Simulated signals window: each signal's waveform, period, phase and update interval.*
 
@@ -844,7 +844,7 @@ publishes, including the service branches that the Objects and Devices panes do
 not carry. The tree starts at the root folder's contents — no separate root row
 is drawn.
 
-![The Nodes mode]({{ '/img/object-tree.png' | relative_url }})
+![The Nodes mode]({{ '/img/object-tree-en.png' | relative_url }})
 
 *The Nodes mode: the tree starts at the «Объекты» (Objects) and «Типы» (Types)
 branches, under the «Фильтр» (Filter) field.*

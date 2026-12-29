@@ -173,7 +173,7 @@ value either.
   are in state 0;
 * `!(TS.1 = TS.2)` — true when the two TS objects differ.
 
-![]({{ '/img/ti-formula.png' | relative_url }})
+![]({{ '/img/ti-formula-en.png' | relative_url }})
 
 `TIT.637`, `TIT.638` and `TIT.639` are the designations the Server assigned
 to these TIT objects when they were created.

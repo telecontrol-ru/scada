@@ -14,7 +14,7 @@ permalink: /en/client/device-watch/
 The device watch window shows the data exchange with the selected device in
 real time.
 
-![]({{ '/img/device-watch.png' | relative_url }})
+![]({{ '/img/device-watch-en.png' | relative_url }})
 
 To open the window, select a device in the Hardware panel and choose `Watch`
 from its context menu (right mouse button) or from the **Item** menu.
@@ -60,7 +60,7 @@ selected one.
 
 ## Filter
 
-![Filter bar]({{ '/img/watch-filter-bar.png' | relative_url }})
+![Filter bar]({{ '/img/watch-filter-bar-en.png' | relative_url }})
 
 *The filter bar above the table*
 
@@ -87,7 +87,7 @@ sequence numbers and the message text.</dd>
 
 ## Frame decode
 
-![Frame decode pane]({{ '/img/frame-decode-pane.png' | relative_url }})
+![Frame decode pane]({{ '/img/frame-decode-pane-en.png' | relative_url }})
 
 *The decode pane for an IEC 60870-5-104 frame*
 
