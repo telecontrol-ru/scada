@@ -48,8 +48,9 @@ feeder currents with a limit line and a table in the centre, "Inspector" on the
 right, events at the bottom.*
 
 * **The activity bar** on the left switches the side pane: "Objects", "Devices",
-  "Files" and, for an administrator, "Nodes" and "Administration". Your pages are
-  below them, and "Settings" is at the bottom.
+  "Files", for an engineer and an administrator "Engineering" (object types and
+  configuration tables), and for an administrator "Nodes" and "Administration".
+  Your pages are below them, and "Settings" is at the bottom.
 * **The top line** shows the tabs of the open windows, the command search button
   (*Ctrl+K*, or *⌘K* on macOS) and the number of unacknowledged alarms by
   severity. On a page split into parts, the tabs stand over each part, and the
@@ -163,26 +164,30 @@ the entered one.
   IEC 60870-5-104 frames.
 * Changing limits, object parameters and retransmission rules, given the rights.
 * For an administrator: viewing users, roles and the password policy, setting a
-  user's password, the audit log, configuration export and import, and object
-  types.
+  user's password, the audit log, configuration export and import.
+* For an engineer and an administrator: object types.
 
 ### Object types {#object-types}
 
 If your site has many pieces of the same equipment, such as pumps or machines,
 describe it once as a type and create as many objects from it as you need. Each
 object is an ordinary group with ordinary tags: they have history, alarms and
-access rights like any others. An administrator opens the window with *Ctrl+K*,
-then “Object types…”.
+access rights like any others. An engineer or an administrator changes types in
+the "Engineering" mode of the activity bar, which shows them as a tree.
 
-1. Press “New type” and name it, for example “Pump”.
-2. Press “Add tag” and set its name, its kind (analog or discrete) and its
-   settings: the device channel, limits, engineering units and others. Add
-   every tag of the type this way.
-3. Press “Create objects” and give the name pattern, the count, the device, the
-   first address and the address step.
+1. Press “+” beside the “Object types” heading and name the type, for example
+   “Pump”. The tab “Type: Pump” opens.
+2. In “Structure”, enter the name of a variable, for example “Current”, and press
+   “Add variable”. On the right, set its kind (analog or discrete), its source,
+   engineering units, limits and other settings. Every object of the type gets a
+   tag from each variable.
+3. Press “Check and apply”, read what will change, and press “Apply”.
+4. In the "Objects" pane, open the menu of a group and choose “Create by type…”.
+   Give the type, the name, the count, the device, the first address and the
+   address step: the window shows which objects will be created.
 
-The name and the settings of a tag may hold placeholders. Each object gets its
-own value for them:
+The source can also be a formula. It and the other settings may hold
+placeholders. Each object gets its own value for them:
 
 | Placeholder | What replaces it |
 |---|---|
@@ -196,18 +201,23 @@ whose first address is 100 reads register 102.
 When a type changes, its objects change with it:
 
 * A setting you changed by hand on an object's tag stays as it is. Before you
-  apply the change, the window shows which settings stay.
-* A tag added to the type appears in all of its objects. A tag removed from the
-  type stays in the objects as an ordinary tag, with its history.
-* “Return to type” sets everything the type names on the object's tags again and
-  recreates deleted tags. Changes made to those settings by hand are lost.
+  apply the change, the table shows which settings stay.
+* A variable added to the type gives a new tag to all of its objects. If you
+  remove a variable from the type, the tags made from it stay as ordinary tags,
+  with their history.
 * After a type is deleted, its objects stay as ordinary groups with ordinary
   tags.
 
-The Server checks every change first. Press “Check”, read how much will be
-created, changed and deleted, and only then press “Apply”.
-If somebody else changes the type in the meantime, the window reads the lists
-again and asks you to repeat your change.
+“Objects” lists the objects of the type and the changes made to them by hand. You
+can return one such change to the type, or the whole object, which also brings
+back deleted tags. An object can be unlinked from its type: it stays an ordinary
+group and no longer changes with the type.
+
+Your changes to a type collect in the tab until you apply them. “Check and apply”
+shows a table: the object, the tag, the setting, what it is now and what it will
+be. Nothing changes on the Server before you press “Apply”. If somebody else
+changes the configuration in the meantime, the tab keeps your changes and asks
+you to check them again.
 
 You cannot yet put one type inside another, make a type from an existing group,
 or move an object to another type.
