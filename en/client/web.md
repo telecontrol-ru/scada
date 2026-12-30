@@ -80,8 +80,9 @@ feeder currents with a limit line and a table in the centre, "Inspector" on the
 right, events at the bottom.*
 
 * **The activity bar** on the left switches the side pane: "Objects", "Devices",
-  "Files", for an engineer and an administrator "Engineering" (object types and
-  configuration tables), and for an administrator "Nodes" and "Administration".
+  "Windows", for an engineer and an administrator "Files" and "Engineering"
+  (object types and configuration tables), and for an administrator "Nodes" and
+  "Administration".
   Your pages are below them, and "Settings" is at the bottom.
 * **The top line** shows the tabs of the open windows, the command search button
   (*Ctrl+K*, or *⌘K* on macOS) and the number of unacknowledged alarms by
@@ -118,6 +119,9 @@ The icon in the tree tells what a row is: a folder is a group, a cube is an obje
 made from a type or a device, a wave is a measured tag, an open contact is a state
 tag and a label is any other tag. In the "Devices" pane the state of the
 connection stands to the right of the name: point at the mark to read it in words.
+
+The "Windows" pane gathers what can be opened: the displays, the reports and the
+windows saved to the favorites in the Client. A click on a report downloads it.
 
 To open an object, select it in the tree and right-click for the menu: "Graph",
 "Table", "Data", "Summary". Two more commands add the object to the graph or
@@ -156,7 +160,7 @@ more, choose a group. To keep several types on a page, open another window with
 the "New tiles window" command. A new object appears in the window by itself,
 within a minute or two.
 
-Open a display from the "Files" side pane, under "Displays". Clicking an element
+Open a display from the "Windows" side pane, under "Displays". Clicking an element
 shows its tag in "Inspector", and right-clicking it opens the menu the tag has in
 "Objects".
 
@@ -214,9 +218,9 @@ in.
 
 ### Favorites {#favorites}
 
-The "Objects" and "Files" side panes have a switch at the top, "All" /
-"Favorites". "All" shows the tree. "Favorites" shows only what you saved: objects
-in "Objects", files and displays in "Files".
+The "Objects", "Windows" and "Files" side panes have a switch at the top, "All" /
+"Favorites". "All" shows everything. "Favorites" shows only what you saved: objects
+in "Objects"; displays, reports and other files in "Windows" and "Files".
 
 - **To add an object,** press the star beside its name in "Inspector", or choose
   "Add favorite" in its menu in the tree. The star of a favorite is yellow;
@@ -229,9 +233,9 @@ in "Objects", files and displays in "Files".
   a graph or a summary, and can be saved to a CSV file.
 
 Favorites and lists are shared with the Client, where the lists are called
-"Portfolio". Windows saved to the favorites in the Client are in "Files", in the
-"Windows" group. Deleting a folder in "Objects" or "Files" deletes only the
-entries you see there.
+"Portfolio". Windows saved to the favorites in the Client are in "Windows", in the
+"Saved windows" group. Deleting a favorites folder deletes only the entries you see
+in that pane.
 
 ![]({{ '/img/web-client-display-en.png' | relative_url }})
 
@@ -349,6 +353,19 @@ the entered one.
 ### Windows about devices {#devices}
 
 The Devices pane shows the links and the devices with the state of their connection.
+
+An engineer and an administrator add new ones here: press "+" at the top of the pane,
+choose what to add and type its name.
+
+* **A link**, IEC 60870-5-104, IEC 60870-5-101 or MODBUS, and **an IEC 61850 device**
+  are added at the root.
+* **An IEC 60870 or a MODBUS device** is added to a link: select the link in the tree
+  first.
+
+A new link or device is disabled. Set the address, the port and the other parameters in
+the Properties window, which opens from the right-click menu, and clear "Disabled"
+there. If you may not add devices, the web client says
+why.
 
 * **Device Watch** shows the exchange with one device as it happens. Right-click the
   device and choose Watch. Click an IEC 60870-5-104 frame to see it decoded. The tab
