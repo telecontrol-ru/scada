@@ -232,11 +232,16 @@ Clicking a row of the events pane shows the object of that event in "Inspector".
 If the event is about no object, for example one of the Server itself,
 "Inspector" says so. Only the button acknowledges an event.
 
+The buttons in the header of the pane choose which events it shows: "All", "Active"
+(the cause of the alarm is still there), "Unacknowledged" or "This window's events",
+those about the objects of the open window. Critical events have the brightest red.
+
 To hide a column of the events pane or bring it back, right-click its headers. The
 "Message" column and the "Acknowledge" button are always there.
 
 "Acknowledge" in a row of the events pane acknowledges one event; "Acknowledge
-all" acknowledges all of them, after asking. The event is acknowledged on the
+all" acknowledges all of them, or with "Active" or "This window's events" chosen all
+that are shown. For more than one it asks first. The event is acknowledged on the
 Server, for every workstation.
 
 ### Alarm tone {#alarm-sound}
