@@ -92,6 +92,30 @@ shows its tag in "Inspector". Clicking a row of the graph's legend shows
 its line there, where you can change its color and look. To hide a column of the
 legend or bring it back, right-click its headings. The tag's name is always there.
 
+### Tiles {#tiles}
+
+The "Tiles" window shows every object of one type side by side, for example every
+pump. Open it through the command search (*Ctrl+K*, *⌘K* on macOS): "Tiles". Then
+choose the object type. An engineer creates the types, see
+[Object types](#object-types).
+
+A tile has the name of the object, its state and its first six values. "Show all
+values" at the bottom of the window opens the rest. Clicking a tile shows the
+object in "Inspector".
+
+| State | What it means |
+|---|---|
+| Alarm and its severity | The object or one of its tags has an alarm that still lasts or is not acknowledged. The tile is filled with the color of the severity |
+| No reliable data | None of the values of the object can be relied on |
+| Some values are unreliable | Some values are bad or uncertain, perhaps ones the tile does not show |
+| No alarms | There are no alarms and every value is good |
+
+Another type, and the group whose objects you need, are chosen with the buttons at
+the right of the line of tabs. One window shows at most 100 objects; if there are
+more, choose a group. To keep several types on a page, open another window with
+the "New tiles window" command. A new object appears in the window by itself,
+within a minute or two.
+
 Open a display from the "Files" side pane, under "Displays".
 
 ### A value and its quality {#quality}
