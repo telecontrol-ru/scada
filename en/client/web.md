@@ -154,7 +154,9 @@ more, choose a group. To keep several types on a page, open another window with
 the "New tiles window" command. A new object appears in the window by itself,
 within a minute or two.
 
-Open a display from the "Files" side pane, under "Displays".
+Open a display from the "Files" side pane, under "Displays". Clicking an element
+shows its tag in "Inspector", and right-clicking it opens the menu the tag has in
+"Objects".
 
 ### A value and its quality {#quality}
 
