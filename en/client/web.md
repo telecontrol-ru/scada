@@ -87,8 +87,9 @@ right, events at the bottom.*
 
 * **The activity bar** on the left switches the side pane: "Objects", "Devices",
   "Windows", for an engineer and an administrator "Files" and "Engineering"
-  (object types and configuration tables), and for an administrator "Nodes" and
-  "Administration".
+  (object types and configuration tables), and for an administrator
+  "Administration" (users, roles, passwords, the audit log and "Nodes", the whole
+  address space of the Server).
   Your pages are below them, and "Settings" is at the bottom: it opens over the
   windows and takes no tab.
 * **The top line** shows the tabs of the open windows, the command search button
