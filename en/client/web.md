@@ -60,7 +60,7 @@ right, events at the bottom.*
   search open one more. Swipe left or right on the touchpad, or turn the mouse
   wheel with Shift held, to move a graph through time. To return to the present,
   use "Now" in the graph's right-click menu, or choose a period in the "Range"
-  list. The graph and the statistics below it keep themselves up to date.
+  list. The graph and the legend with its values keep themselves up to date.
 * **"Inspector"** appears on the right when an object is selected: its value, its
   alarms and the "Control…", "Manual input…" and "Limits…" commands.
 * **The events pane** is below the windows.
@@ -75,7 +75,7 @@ To open an object, select it in the tree and right-click for the menu: "Graph",
 table that is already open. An object can also be dragged onto a graph or a
 table: from the tree, from the favorites or from a list. If it has several
 tags in it, all of them are added, up to 100 at a time. Clicking a row of a table
-shows its tag in "Inspector". Clicking a row of the legend under the graph shows
+shows its tag in "Inspector". Clicking a row of the graph's legend shows
 its line there, where you can change its color and look.
 
 Open a display from the "Files" side pane, under "Displays".
@@ -95,9 +95,31 @@ its unit if it has one, and a quality mark.
 Point at the mark to read it in words. Sheets mark the quality in another way:
 "#BAD" before a bad value and "~" before an uncertain one.
 
-The "Quality" column of a table can be hidden: right-click the table and clear
-"Quality column". The same command brings it back. The mark beside the value
-stays. The choice is kept for each table window.
+### Table {#table}
+
+Rows can be typed into a table one after another. Click "Add a row" at the bottom
+of the table, type a line and press *Enter*: the row is added and the caret stays
+in a new empty line. *Esc* ends the typing.
+
+| What to type | What is added |
+|---|---|
+| The name of an object, or a part of it | The object from the list under the line. The arrow keys choose another. If the object has several tags in it, all of them are added, up to 100 |
+| An expression, such as `{Current A} + {Current B}` | A row with the computed value. Put a name with spaces in braces |
+| A hyphen, such as `- Pumps` | A separator titled "Pumps". A hyphen alone is a separator without a title |
+
+A hyphen may be a minus as well. If the name of a tag follows it without a space,
+the list under the line offers both, "Expression" and "Separator", the expression
+first. To be sure of an expression, start the line with "=".
+
+Only the web client shows separators. The Client has an empty row in their place,
+and saving the table there loses their titles.
+
+To hide a column or bring it back, right-click the headers and clear or set its
+mark. The "Name" column is always there, and the quality mark stays beside the
+value even with the "Quality" column hidden. The choice is kept for each table
+window.
+
+A time of today is shown without the date. Point at a time to see the full date.
 
 ### Favorites {#favorites}
 
@@ -125,6 +147,10 @@ entries you see there.
 *A substation display with current values.*
 
 ## Alarms and events {#alarms}
+
+Clicking a row of the events pane shows the object of that event in "Inspector".
+If the event is about no object, for example one of the Server itself,
+"Inspector" says so. Only the button acknowledges an event.
 
 "Acknowledge" in a row of the events pane acknowledges one event; "Acknowledge
 all" acknowledges all of them, after asking. The event is acknowledged on the
