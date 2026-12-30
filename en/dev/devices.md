@@ -228,6 +228,14 @@ with addresses it does not have. Default: 4.</dd>
 responding, polling of that device can be suspended for a while so the
 other devices can still be queried on time. Default: 30000.</dd>
 
+<dt>Probe period, ms</dt>
+<dd>How often a suspended device is sent a short request for one address, to
+notice sooner that it is back. The request is not repeated, its answer is not
+waited for long, and it is sent when it does not hold up the other devices of
+the line, so on a busy line the probes may come less often. Once the device
+answers, the suspension ends. MODBUS TCP only. 0 (the
+default) sends no such requests.</dd>
+
 <dt>Transmission retry attempts</dt>
 <dd>The maximum number of repeated requests when the device does not
 respond; after that, communication loss is reported. Default: 3.</dd>
