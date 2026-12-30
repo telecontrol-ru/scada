@@ -393,8 +393,9 @@ why.
   device and choose Watch. Click an IEC 60870-5-104 frame to see it decoded. The tab
   remembers its device: open the page again, and it shows the same one. Tags and
   folders do not have this command.
-* **Retransmission** shows which tags a link sends and at which addresses. The tree
-  shows only the link itself: right-click it and choose "Retransmission table". Everybody
+* **Retransmission** shows which tags the Server sends to an IEC 60870 or a MODBUS
+  device and at which addresses. The tree shows only the device itself: right-click it and
+  choose "Retransmission table". A link does not have this command. Everybody
   can see the table, and an administrator changes it. To set the other parameters of a
   rule, such as the value format of a MODBUS one, select it and press "Rule properties…"
   in "Inspector".
