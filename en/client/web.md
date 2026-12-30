@@ -89,7 +89,8 @@ table that is already open. An object can also be dragged onto a graph or a
 table: from the tree, from the favorites or from a list. If it has several
 tags in it, all of them are added, up to 100 at a time. Clicking a row of a table
 shows its tag in "Inspector". Clicking a row of the graph's legend shows
-its line there, where you can change its color and look.
+its line there, where you can change its color and look. To hide a column of the
+legend or bring it back, right-click its headings. The tag's name is always there.
 
 Open a display from the "Files" side pane, under "Displays".
 
