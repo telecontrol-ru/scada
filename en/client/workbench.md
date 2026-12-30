@@ -218,7 +218,7 @@ on the Server is described under
 | Appearance | Language, Colour scheme, Style |
 | Events & alarms | Sound Alarm on Event, Speech, Show Events on Arrival, Hide Events on Acknowledge, Flash Main Window on Event — see [Alarm annunciation]({{ '/en/client/alarms/' | relative_url }}) |
 | Control | Control Confirmation, Control Success Message — see [Control]({{ '/en/client/' | relative_url }}#control) |
-| Workspace | Status Bar |
+| Workspace | Status Bar, Always Show the Inspector |
 | Displays | Show Modus topology; the Open Displays Folder action |
 
 *Language* also decides the decimal separator: from Client 2.6.12 the
@@ -610,7 +610,15 @@ Clicking a shape with no object behind it, or empty space on the schematic,
 clears the selection; see
 [Working with a schematic]({{ '/en/client/display/' | relative_url }}#working).
 
-The Inspector closes from the button in its header. Bring it back with
+From Client 2.6.13 the Inspector appears once something it can describe is
+selected: a signal, a device, an event or a row in the open window. With nothing
+selected, or with a folder selected, it is hidden and the workspace has its
+space. Clicking the empty part of the tree clears the selection. To keep the
+Inspector on screen at all times, turn on *Settings → Settings... → Workspace →
+Always Show the Inspector*.
+
+The Inspector closes from the button in its header, and one closed by hand does
+not come back by itself. Bring it back with
 *Window › Inspector* or **Ctrl+I** (**⌘I** on macOS); the same keys close an
 open Inspector (Client 2.6.12 and later).
 
