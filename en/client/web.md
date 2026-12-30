@@ -88,11 +88,13 @@ right, events at the bottom.*
   "Windows", for an engineer and an administrator "Files" and "Engineering"
   (object types and configuration tables), and for an administrator "Nodes" and
   "Administration".
-  Your pages are below them, and "Settings" is at the bottom.
+  Your pages are below them, and "Settings" is at the bottom: it opens over the
+  windows and takes no tab.
 * **The top line** shows the tabs of the open windows, the command search button
   (*Ctrl+K*, or *⌘K* on macOS) and the number of unacknowledged alarms by
   severity. On a page split into parts, the tabs stand over each part, and the
-  top line names the page, the window and the selected object.
+  top line names the page, the window and the selected object. "+" beside the tabs
+  lists every window you may open and opens the one you choose beside them.
 * **In the centre** are the windows: graph, table, display and others. A page can
   hold several graphs and tables: "New Graph" and "New Table" in the command
   search open one more. Swipe left or right on the touchpad, or turn the mouse
@@ -126,7 +128,13 @@ tag and a label is any other tag. In the "Devices" pane the state of the
 connection stands to the right of the name: point at the mark to read it in words.
 
 The "Windows" pane gathers what can be opened: the displays, the reports and the
-windows saved to the favorites in the Client. A click on a report downloads it.
+windows saved to the favorites in the Client.
+
+One click opens a report in a temporary tab and a double click in a tab of its own, as
+with [a display](#display). The web client shows text, CSV tables, HTML and PDF.
+Nothing in an HTML report runs or is loaded from the network, so pictures it links to
+are not shown. A report in another format, such as DOCX or XLSX, can be downloaded: with
+the button in the line of tabs or with "Download" in the right-click menu.
 
 To open an object, select it in the tree and right-click for the menu: "Graph",
 "Table", "Data", "Summary". Two more commands add the object to the graph or
@@ -165,6 +173,8 @@ more, choose a group. To keep several types on a page, open another window with
 the "New tiles window" command. A new object appears in the window by itself,
 within a minute or two.
 
+### Displays {#display}
+
 Open a display from the "Windows" side pane, under "Displays". Clicking an element
 shows its tag in "Inspector", and right-clicking it opens the menu the tag has in
 "Objects".
@@ -178,7 +188,8 @@ brings its tab forward.
 ### A value and its quality {#quality}
 
 The tree, "Inspector", tables and events show a value in the same way: the number,
-its unit if it has one, and a quality mark.
+its unit and a quality mark. The unit is grey and smaller. A tag that has no unit set
+shows the bare number.
 
 | Mark | What it means |
 |---|---|
@@ -255,6 +266,10 @@ If the event is about no object, for example one of the Server itself,
 The buttons in the header of the pane choose which events it shows: "All", "Active"
 (the cause of the alarm is still there), "Unacknowledged" or "This window's events",
 those about the objects of the open window. Critical events have the brightest red.
+
+The date stands over the events of each day, and a row holds only the time with its
+milliseconds. Point at the time to see the full date. The event journal and the audit
+log are laid out in the same way.
 
 To hide a column of the events pane or bring it back, right-click its headers. The
 "Message" column and the "Acknowledge" button are always there.
@@ -378,6 +393,11 @@ why.
   device and choose Watch. Click an IEC 60870-5-104 frame to see it decoded. The tab
   remembers its device: open the page again, and it shows the same one. Tags and
   folders do not have this command.
+* **Retransmission** shows which tags a link sends and at which addresses. The tree
+  shows only the link itself: right-click it and choose "Retransmission table". Everybody
+  can see the table, and an administrator changes it. To set the other parameters of a
+  rule, such as the value format of a MODBUS one, select it and press "Rule properties…"
+  in "Inspector".
 * **Device metrics** is a table of all devices: how many messages were received and how
   many times the connection was made again. Open it with the Device metrics command in
   the command search.
