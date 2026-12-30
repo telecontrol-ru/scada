@@ -95,7 +95,7 @@ To set another user's password, choose `Set Password...` (*Задать паро
 from the user context menu. The command is available only with the Configure right and
 only when a user is selected; the Users window, too, opens only with that
 right. Your own account requires the current password; someone else's (an
-administrator reset) does not. A new password must have at least 15 characters;
+administrator reset) does not. A new password must have at least 5 characters;
 shorter ones set earlier work until they are changed. The server sets what a password must satisfy —
 see [Password policy]({{ '/en/client/workbench/#password-policy' | relative_url }}).
 
