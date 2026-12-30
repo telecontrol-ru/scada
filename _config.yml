@@ -1,6 +1,10 @@
 title: "Телеконтроль"
 description: "Оперативный информационно-управляющий комплекс"
 lang: ru
+# Where the manual is published: the canonical links and the link previews name
+# it. The domain itself is set in the repository's Pages settings; the old
+# address, telecontrol-ru.github.io/scada, redirects here.
+url: "https://docs.objectscada.com"
 # The English pages' frame: their title, description, footer and "back to
 # top" text (used by _includes/head.html, footer_custom.html, title.html and
 # components/footer.html). `lang` and `description` reach them through the
