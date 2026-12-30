@@ -53,8 +53,9 @@ For the same reason, do not turn on automatic sign-in on a computer that several
 people use.
 
 After several wrong passwords in a row, signing in is closed for 15 minutes, and
-for longer if it happens again. If you forgot your password, ask your
-administrator.
+for longer if it happens again. If somebody on another network is guessing your
+password, you can still sign in from a browser you have used lately. If you forgot your
+password, ask your administrator.
 
 ### Signing in with an external account {#external-sign-in}
 
