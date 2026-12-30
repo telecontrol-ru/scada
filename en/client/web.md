@@ -59,8 +59,8 @@ right, events at the bottom.*
   hold several graphs and tables: "New Graph" and "New Table" in the command
   search open one more. Swipe left or right on the touchpad, or turn the mouse
   wheel with Shift held, to move a graph through time. To return to the present,
-  use "Now" in the graph's right-click menu, or choose a period in the "Range"
-  list. The graph and the legend with its values keep themselves up to date.
+  use "Now" in the graph's right-click menu, or choose a period with the
+  clock button. The graph and the legend with its values keep themselves up to date.
 * **"Inspector"** appears on the right when an object is selected: its value, its
   alarms and the "Control…", "Manual input…" and "Limits…" commands. The source
   time stands by the value, without the date if it is today's. The "Graph",
@@ -73,9 +73,13 @@ narrow strip; click the strip to unfold it. The strip of the events shows how ma
 events there are and how many are unacknowledged, and "Acknowledge all" works on it
 too.
 
-The range, the interval and the aggregate of "Summary" are chosen with the buttons at
-the right of the line of tabs. "Export CSV" is there too, under the button with three
-dots. The "Data" window keeps itself up to date; with a "Custom" range it shows the
+The buttons of a window stand at the right of the line of tabs and belong to the window
+that is open; on a phone they are above its contents. Point at an icon to read what it
+does and what is chosen now. The clock button chooses the period of a graph, of
+"Summary", of "Data" and of the journals; for a "Custom" one, its start and end appear
+below the line of tabs. The magnifier opens a search through the rows of the window. A
+filter whose icon is blue hides some of the rows. What is needed less often, such as
+"Export CSV", "Print" and "Clear", is under the button with three dots. The "Data" window keeps itself up to date; with a "Custom" range it shows the
 values of that range only.
 
 The icon in the tree tells what a row is: a folder is a group, a cube is an object
@@ -223,8 +227,9 @@ computer's volume.
 > button is enough; after an automatic sign-in without a click the tone may stay
 > silent.
 
-For past events, use the event journal: its history mode, the period, the
-severity, the source and search. "CSV" saves what is shown.
+For past events, use the event journal: choose "Historical" with the "Events" button in
+the line of tabs, then the period, the severity and the source; the search is beside
+them. "Export CSV" under the button with three dots saves what is shown.
 
 ![]({{ '/img/web-client-events-en.png' | relative_url }})
 
