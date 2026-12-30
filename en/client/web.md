@@ -62,8 +62,21 @@ right, events at the bottom.*
   use "Now" in the graph's right-click menu, or choose a period in the "Range"
   list. The graph and the legend with its values keep themselves up to date.
 * **"Inspector"** appears on the right when an object is selected: its value, its
-  alarms and the "Control…", "Manual input…" and "Limits…" commands.
+  alarms and the "Control…", "Manual input…" and "Limits…" commands. The source
+  time stands by the value, without the date if it is today's. The "Graph",
+  "Table" and "Summary" buttons open the object in those windows; the other
+  windows are under the button with three dots.
 * **The events pane** is below the windows.
+
+The arrow in the heading of "Inspector" and of the events pane folds it into a
+narrow strip; click the strip to unfold it. The strip of the events shows how many
+events there are and how many are unacknowledged, and "Acknowledge all" works on it
+too.
+
+The range, the interval and the aggregate of "Summary" are chosen with the buttons at
+the right of the line of tabs. "Export CSV" is there too, under the button with three
+dots. The "Data" window keeps itself up to date; with a "Custom" range it shows the
+values of that range only.
 
 The icon in the tree tells what a row is: a folder is a group, a cube is an object
 made from a type or a device, a wave is a measured tag, an open contact is a state
@@ -121,6 +134,10 @@ window.
 
 A time of today is shown without the date. Point at a time to see the full date.
 
+For an administrator, "Element Properties" in the menu of a row opens the
+"Configuration" window with the parameters of every element of the group the tag is
+in.
+
 ### Favorites {#favorites}
 
 The "Objects" and "Files" side panes have a switch at the top, "All" /
@@ -151,6 +168,9 @@ entries you see there.
 Clicking a row of the events pane shows the object of that event in "Inspector".
 If the event is about no object, for example one of the Server itself,
 "Inspector" says so. Only the button acknowledges an event.
+
+To hide a column of the events pane or bring it back, right-click its headers. The
+"Message" column and the "Acknowledge" button are always there.
 
 "Acknowledge" in a row of the events pane acknowledges one event; "Acknowledge
 all" acknowledges all of them, after asking. The event is acknowledged on the
