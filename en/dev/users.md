@@ -33,23 +33,50 @@ To delete a user, choose `Delete` from the user context menu.
 
 To stop a user signing in without deleting the account, choose
 `Disable Account` from the user context menu; `Enable Account` lets it sign
-in again. The Status column shows which. A disabled user's session that is
-already open is not closed. A disabled user who tries to sign in gets the
+in again. The Status column shows which. The Server closes a disabled user's
+open sessions. A disabled user who tries to sign in gets the
 same refusal as for a wrong password — "Wrong user name or password" — so it
 does not show that the account is disabled.
 
 ### Cutting a user off at once {#cut-off}
 
-Neither disabling an account nor removing its roles closes a session that is
-already open: disabling only refuses the next sign-in, and a role change takes
-effect at the next sign-in. To stop a user working at once:
+* **Disable the account** — the Server closes all of the user's sessions, and
+  they cannot sign in again, with a password or with an external account. The
+  roles and the profile are kept.
+* Or **delete the user** — the sessions are closed too, and the account's roles
+  and profile go with it, so a user created again with the same name starts with
+  no roles.
 
-* **delete the user** — the server closes all of their sessions at once; the
-  account's roles and profile go with it, so a user created again with the
-  same name starts with no roles;
-* or disable the account and **ask Telecontrol to restart the Server's
-  `scada-proxy` process**: the restart closes every user's session, and the
-  disabled user cannot sign in again.
+Taking a role away closes the user's sessions as well, but they can sign in again
+with the rights they have left. An added role takes effect at the next sign-in.
+
+Changing a password closes the user's sessions in the web client, except the one
+in which they changed it themselves. It does not close an open session of the
+Client.
+
+### Signing in with an external account {#external-accounts}
+
+People can sign in to the
+[web client]({{ '/en/client/web/' | relative_url }}#external-sign-in) with an
+account of a provider such as Google. Telecontrol connects the provider to your
+service; you can ask about it at mail@telecontrol.ru. The Client cannot be signed
+in to this way.
+
+Only a person whose account you have linked to a SCADA user gets in. No user is
+created by itself, and the e-mail address is not checked: it can pass to another
+person.
+
+1. Create the SCADA user and assign its roles, if there is none yet.
+2. Ask the person to press "Sign in with …" on the web client's sign-in page and
+   to send you the provider and the account ID shown there. Make sure that they
+   sent the values themselves: whoever signs in with that account gets this
+   user's rights.
+3. In the web client, open "Users", select the user and enter both values under
+   "External accounts". Press "Link".
+
+One external account can be linked to one user only. "Unlink" closes the sessions
+opened with it. The SCADA password still works: to keep the person out
+altogether, disable the user.
 
 To assign roles to a user, choose `Roles...` from the user context menu (see
 [Assigning roles](#assign-roles)).
@@ -68,12 +95,13 @@ To set another user's password, choose `Set Password...` (*Задать паро
 from the user context menu. The command is available only with the Configure right and
 only when a user is selected; the Users window, too, opens only with that
 right. Your own account requires the current password; someone else's (an
-administrator reset) does not. The server sets what a password must satisfy —
+administrator reset) does not. A new password must have at least 15 characters;
+shorter ones set earlier work until they are changed. The server sets what a password must satisfy —
 see [Password policy]({{ '/en/client/workbench/#password-policy' | relative_url }}).
 
 ![Password policy window]({{ '/img/password-policy-en.png' | relative_url }})
 
-*The Password policy window: this installation allows 8 to 64 characters, requires an upper-case letter, a lower-case letter and a digit, and adds its own rule in words.*
+*The Password policy window. The values in the picture are an example: 8 to 64 characters with an upper-case letter, a lower-case letter and a digit, and a rule in words.*
 
 A user without the Configure right — a Dispatcher (level 2) or a Manager
 (level 0), for example — changes their own password with *Change Password...*.
@@ -160,8 +188,8 @@ records every change in the [audit log]({{ '/en/client/workbench/#audit-log' | r
 
 *The window opened by `Roles...`: both roles are checked for the user «Администратор» (Administrator).*
 
-The change takes effect at the user's next sign-in: a session already open
-keeps its previous rights (to end it at once, see [above](#cut-off)).
+An added role takes effect at the user's next sign-in. When a role is taken
+away, the Server closes the user's open sessions (see [above](#cut-off)).
 
 Roles follow the account: when a user is renamed the server moves its roles
 to the new name, and when a user is deleted it removes them — an account

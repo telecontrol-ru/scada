@@ -33,11 +33,43 @@ mail@telecontrol.ru.
 3. Enter the user name and password of the account you use in the Client, and
    sign in.
 
-Do not turn on automatic sign-in on a computer that several people use: anyone
-who opens that browser will be signed in to your account with your rights.
+Reloading the page or opening another tab of the same browser does not ask you to
+sign in. You sign in again if you closed the browser, if the page was closed for
+12 hours, or if 30 days have passed since you signed in. The last applies to a
+page that is always open too: at a workstation where it is open round the clock,
+sign in again at the shift handover.
 
-When you finish, press your name in the status bar at the bottom and choose
-"Sign out".
+{: .warning }
+> **Closing the tab does not sign you out.** When you finish, press your name in
+> the status bar at the bottom and choose "Sign out". Otherwise the next person
+> to open this browser works in your account, with your rights.
+
+For the same reason, do not turn on automatic sign-in on a computer that several
+people use.
+
+After several wrong passwords in a row, signing in is closed for 15 minutes, and
+for longer if it happens again. If you forgot your password, ask your
+administrator.
+
+### Signing in with an external account {#external-sign-in}
+
+If the sign-in page has a button "Sign in with Google", or with another provider,
+you can sign in without a SCADA password. Your rights are those of your SCADA
+user, and the journal records your actions under that user.
+
+First the administrator has to link your account at the provider to the SCADA
+user:
+
+1. Press the button and sign in at the provider. The sign-in page then says that
+   the account is not linked, and shows two values: the provider and the account
+   ID.
+2. Give both values to the administrator
+   ([what the administrator does]({{ '/en/dev/users/' | relative_url }}#external-accounts)).
+3. Once the account is linked, press the button again.
+
+If the provider is out of reach, sign in with your SCADA user name and password.
+There is no button if your service is not set up for this; you can ask about it
+at mail@telecontrol.ru.
 
 ## The workspace {#workspace}
 
@@ -294,7 +326,8 @@ the entered one.
   counters.
 * Changing limits, object parameters and retransmission rules, given the rights.
 * For an administrator: viewing users, roles and the password policy, setting a
-  user's password, the audit log, configuration export and import.
+  user's password, [linking external
+  accounts]({{ '/en/dev/users/' | relative_url }}#external-accounts), the audit log, configuration export and import.
 * For an engineer and an administrator: object types.
 
 ### Windows about devices {#devices}
