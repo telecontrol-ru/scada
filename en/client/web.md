@@ -57,7 +57,9 @@ right, events at the bottom.*
   top line names the page, the window and the selected object.
 * **In the centre** are the windows: graph, table, display and others. A page can
   hold several graphs and tables: "New Graph" and "New Table" in the command
-  search open one more.
+  search open one more. Swipe left or right on the touchpad, or turn the mouse
+  wheel with Shift held, to move a graph through time; "Refresh" returns it to
+  the chosen period.
 * **"Inspector"** appears on the right when an object is selected: its value, its
   alarms and the "Control…", "Manual input…" and "Limits…" commands.
 * **The events pane** is below the windows.
