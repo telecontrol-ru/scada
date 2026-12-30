@@ -75,14 +75,34 @@ its line there, where you can change its color and look.
 
 Open a display from the "Files" side pane, under "Displays".
 
+### A value and its quality {#quality}
+
+The tree, "Inspector", tables and events show a value in the same way: the number,
+its unit if it has one, and a quality mark.
+
+| Mark | What it means |
+|---|---|
+| Green circle | Good |
+| Half-filled circle | Uncertain |
+| Empty circle with "?" | Bad |
+| Dashed circle | No value received yet |
+
+Point at the mark to read it in words. Sheets mark the quality in another way:
+"#BAD" before a bad value and "~" before an uncertain one.
+
+The "Quality" column of a table can be hidden: right-click the table and clear
+"Quality column". The same command brings it back. The mark beside the value
+stays. The choice is kept for each table window.
+
 ### Favorites {#favorites}
 
 The "Objects" and "Files" side panes have a switch at the top, "All" /
 "Favorites". "All" shows the tree. "Favorites" shows only what you saved: objects
 in "Objects", files and displays in "Files".
 
-- **To add an object,** choose "More", then "Add favorite" in its menu in the
-  tree.
+- **To add an object,** press the star beside its name in "Inspector", or choose
+  "Add favorite" in its menu in the tree. The star of a favorite is yellow;
+  pressing it again removes the object from every favorites folder.
 - **To add a file or a display,** right-click it and choose "Add favorite". The
   same menu has "Remove favorite".
 - **To gather objects into a list,** switch "Objects" to "Favorites", press "New
@@ -173,8 +193,8 @@ unlocking need the "Control" right.
    reports the next one.
 4. Press "Write".
 
-The entered value reads "Good, entered by hand" in the quality columns and in
-"Inspector". The mark goes with the next value from the device. Displays, sheets,
+The entered value reads "Good, entered by hand" in the quality columns and
+"entered by hand" in "Inspector". The mark goes with the next value from the device. Displays, sheets,
 the summary and archived data do not show it.
 
 While the object is locked, "Inspector" says "The object is locked: values from
