@@ -28,10 +28,15 @@ mail@telecontrol.ru.
 ## Signing in {#sign-in}
 
 1. Open the address you were given in a browser.
-2. Leave "Telecontrol cloud server" selected as the server. The demo emulator
-   shows sample data and does not connect to your site.
-3. Enter the user name and password of the account you use in the Client, and
-   sign in.
+2. Clear "Sign in anonymously", enter the user name and password of the account
+   you use in the Client, and sign in.
+
+"Open the demo emulator" shows sample data and does not connect to your site.
+
+An engineer or an administrator chooses another Server: "Settings", "Other
+server…". If the Server does not answer, everybody has the choice on the sign-in
+page itself. No engineer's rights are needed to return to your own Server from the
+demo emulator or from another Server: the sign-in window has "Change server…".
 
 Reloading the page or opening another tab of the same browser does not ask you to
 sign in. You sign in again if you closed the browser, if the page was closed for
