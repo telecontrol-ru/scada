@@ -419,6 +419,12 @@ why.
   can see the table, and an administrator changes it. To set the other parameters of a
   rule, such as the value format of a MODBUS one, select it and press "Rule properties…"
   in "Inspector".
+* **Analog signal formats** (in "Engineering") is the shared list of formats: a name and
+  a number of decimal places. To show a tag by one, choose it in the tag's Properties,
+  in the "Shared format" field. Change the number in the list, and every tag with that
+  format shows its values the new way. A format that a tag still uses cannot be
+  deleted. An engineer sees the list, and an administrator
+  changes it.
 * **Device metrics** is a table of all devices: how many messages were received and how
   many times the connection was made again. Open it with the Device metrics command in
   the command search.

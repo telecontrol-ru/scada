@@ -512,7 +512,14 @@ or 800 or higher to show as alarms.</dd>
   effect. Examples: <code>0.####</code> — up to four decimals (10.5 is shown
   with one decimal place, 10 with none); <code>0.00</code> — always two
   (10 is shown as 10.00); <code>0</code> — a whole number. The pattern always
-  uses a point, whatever decimal separator the screen shows.</dd>
+  uses a point, whatever decimal separator the screen shows. It has no effect
+  while the object has a shared format.</dd>
+  <dt>Shared format</dt>
+  <dd>A format from the list that all analog signals share. It has a name and a
+  number of decimal places: with two, 10 is shown as 10.00. Changing the number
+  changes how every object that uses the format is shown. The engineering units
+  always come from the object itself. An administrator keeps the list in the web
+  client: "Engineering", "Analog signal formats".</dd>
   </dl>
 </dd>
 
