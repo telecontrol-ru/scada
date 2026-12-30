@@ -99,8 +99,10 @@ pump. Open it through the command search (*Ctrl+K*, *⌘K* on macOS): "Tiles". T
 choose the object type. An engineer creates the types, see
 [Object types](#object-types).
 
-A tile has the name of the object, its state and its first six values. "Show all
-values" at the bottom of the window opens the rest. Clicking a tile shows the
+A tile has the name of the object, its state and its first six values. Choose
+which values it shows with the "Values on a tile" button at the right of the line of
+tabs; the choice is kept with this window. "Show all values" at the bottom of the
+window opens the rest. Clicking a tile shows the
 object in "Inspector".
 
 | State | What it means |
