@@ -369,10 +369,28 @@ the entered one.
 * [Windows about devices](#devices): connection states, the exchange with a device,
   counters.
 * Changing limits, object parameters and retransmission rules, given the rights.
-* For an administrator: viewing users, roles and the password policy, setting a
-  user's password, [linking external
+* For an administrator: [managing users](#users) and their roles, the password
+  policy, [linking external
   accounts]({{ '/en/dev/users/' | relative_url }}#external-accounts), the audit log, configuration export and import.
 * For an engineer and an administrator: object types.
+
+### Managing users {#users}
+
+An administrator opens "Users" and does here what the Client does.
+
+* **Add a user**: press "Add user" at the top of the window, enter the name, the
+  password twice and, if needed, a description. A new user has no roles: assign
+  them.
+* **Roles, disabling, deleting**: select the user. The commands are in the Inspector
+  and in the context menu of the row: "Set password…", "Roles…", "Disable account"
+  or "Enable account", "Delete".
+
+The built-in account `root` has all rights without roles. It cannot be disabled or
+deleted, so "Set password…" is its only command. The Server does not let a service
+account be deleted or changed either.
+
+What happens to the user's open sessions is described in [Cutting a user off at
+once]({{ '/en/dev/users/' | relative_url }}#cut-off).
 
 ### Windows about devices {#devices}
 
@@ -493,5 +511,3 @@ This work still needs the Client:
 * Creating discrete objects, communication links and IEC 61850 devices; choosing
   the input and control channel; setting up the transport.
 * Copying, pasting, moving and deleting objects in the tree.
-* Enabling and disabling accounts, and [assigning
-  roles]({{ '/en/dev/users/' | relative_url }}#assign-roles).
