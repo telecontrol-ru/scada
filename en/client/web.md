@@ -100,8 +100,8 @@ right, events at the bottom.*
   use "Now" in the graph's right-click menu, or choose a period with the
   clock button. The graph and the legend with its values keep themselves up to date.
 * **"Inspector"** appears on the right when an object is selected: its value, its
-  alarms and the "Control…", "Manual input…" and "Limits…" commands. The source
-  time stands by the value, without the date if it is today's. The "Graph",
+  alarms and the "Control…", "Manual input…" and, for a tag that has limits,
+  "Limits…" commands. The source time stands by the value, without the date if it is today's. The "Graph",
   "Table" and "Summary" buttons open the object in those windows; the other
   windows are under the button with three dots.
 * **The events pane** is below the windows.
@@ -294,10 +294,11 @@ them. "Export CSV" under the button with three dots saves what is shown.
 
 ## Control {#control}
 
-1. Select the object and press "Control…" in "Inspector". If it cannot be
-   controlled, the reason is given there.
-2. Enter the new value. For a discrete object choose "ON" (1) or "OFF" (0): the
-   state names set in the project are not shown in this list yet.
+1. Select the object and press "Control…" in "Inspector" or in the right-click
+   menu of its table row. If it cannot be controlled, the reason is given there.
+2. Enter the new value. A discrete object has two large buttons instead of the
+   field, with the state names set in the project, or "ON" (1) and "OFF" (0) where
+   there are none. The present state is marked "now"; nothing is chosen in advance.
 3. Review the command: the object's full path, the current value, the command,
    the operator, the time and the stage. The command is sent to physical
    equipment and cannot be undone remotely.
@@ -326,8 +327,9 @@ and "Send command" sends the command.
 value in the system; no command is sent to the equipment. Manual input and
 unlocking need the "Control" right.
 
-1. Select the object and press "Manual input…" in "Inspector".
-2. Enter the value. For a discrete object choose "ON" (1) or "OFF" (0).
+1. Select the object and press "Manual input…" in "Inspector" or in the right-click
+   menu of its table row.
+2. Enter the value. For a discrete object press the button of the state you need.
 3. To keep values from the device from replacing it, tick "Ignore values from the
    device (lock)". Without the lock the entered value stays until the device
    reports the next one.
