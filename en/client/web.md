@@ -127,6 +127,8 @@ tags in it, all of them are added, up to 100 at a time. Clicking a row of a tabl
 shows its tag in "Inspector". Clicking a row of the graph's legend shows
 its line there, where you can change its color and look. To hide a column of the
 legend or bring it back, right-click its headings. The tag's name is always there.
+The "Last" column is hidden at first: it has the last value of the period shown,
+which differs from the current one when the graph is moved into the past.
 
 ### Tiles {#tiles}
 
@@ -157,6 +159,12 @@ within a minute or two.
 Open a display from the "Files" side pane, under "Displays". Clicking an element
 shows its tag in "Inspector", and right-clicking it opens the menu the tag has in
 "Objects".
+
+One click on a display's name opens it in a temporary tab: the next display opened
+that way takes its place. The name of such a tab is in italics. To keep a display in
+a tab of its own, double-click its name or the tab. That way several displays can be
+open at once. A display that is open already is not opened again: the web client
+brings its tab forward.
 
 ### A value and its quality {#quality}
 
@@ -195,7 +203,8 @@ and saving the table there loses their titles.
 To hide a column or bring it back, right-click the headers and clear or set its
 mark. The "Name" column is always there, and the quality mark stays beside the
 value even with the "Quality" column hidden. The choice is kept for each table
-window.
+window. Of the time columns only "Source Timestamp" is shown at first; "Server
+Timestamp" and "Change Time" are turned on the same way.
 
 A time of today is shown without the date. Point at a time to see the full date.
 
@@ -419,7 +428,7 @@ This work still needs the Client:
   selected events at once.
 * The alarm's state in words ("active", "acknowledged"), and grouping of repeats
   in an alarm flood.
-* Two displays at once, zooming Vidicon and Modus displays, and following links
+* Zooming Vidicon and Modus displays, and following links
   between displays.
 * Interrogating a device and synchronising its clock.
 
