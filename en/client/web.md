@@ -70,7 +70,8 @@ To open an object, select it in the tree and right-click for the menu: "Graph",
 table that is already open. An object can also be dragged onto a graph or a
 table: from the tree, from the favorites or from a list. If it has several
 tags in it, all of them are added, up to 100 at a time. Clicking a row of a table
-shows its tag in "Inspector".
+shows its tag in "Inspector". Clicking a row of the legend under the graph shows
+its line there, where you can change its color and look.
 
 Open a display from the "Files" side pane, under "Displays".
 
