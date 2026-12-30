@@ -11,8 +11,8 @@ permalink: /en/client/web/
 * TOC
 {:toc}
 
-The web client is a workstation that opens in a browser and needs no
-installation. It works with the same Server, the same accounts and the same
+The web client, ObjectSCADA, is a workstation that opens in a browser and needs
+no installation. It works with the same Server, the same accounts and the same
 rights as the desktop Client (below, the Client).
 
 Not every service includes the web client. If yours does, we send its address
