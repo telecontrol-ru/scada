@@ -290,12 +290,26 @@ the entered one.
 * Graphs, tables, sheets, summaries and archived data, with export to CSV.
 * Vidicon and Modus displays with live values; they need no separate display
   module.
-* The hardware tree with connection states, and device watch with decoding of
-  IEC 60870-5-104 frames.
+* [Windows about devices](#devices): connection states, the exchange with a device,
+  counters.
 * Changing limits, object parameters and retransmission rules, given the rights.
 * For an administrator: viewing users, roles and the password policy, setting a
   user's password, the audit log, configuration export and import.
 * For an engineer and an administrator: object types.
+
+### Windows about devices {#devices}
+
+The Devices pane shows the links and the devices with the state of their connection.
+
+* **Device Watch** shows the exchange with one device as it happens. Right-click the
+  device and choose Watch. Click an IEC 60870-5-104 frame to see it decoded. The tab
+  remembers its device: open the page again, and it shows the same one. Tags and
+  folders do not have this command.
+* **Device metrics** is a table of all devices: how many messages were received and how
+  many times the connection was made again. Open it with the Device metrics command in
+  the command search.
+* **Protocol debugger** shows the web client's requests to the Server and the replies. It
+  helps to find faults and is open only to an engineer and an administrator.
 
 ### Object types {#object-types}
 
