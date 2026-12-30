@@ -181,12 +181,10 @@ For project engineering details, see [Development]({{ '/en/development/' | relat
 A Server with the demo project instead of an empty one is started by
 arrangement with Telecontrol. The demo project has 41 analog and 52 discrete
 objects, emulated signals, two archives, demo schematics in the server files,
-and the users "Клиент 1" … "Клиент 10" and `guest`, **with no passwords
-set**.
+and the users "Клиент 1" … "Клиент 10" and `guest`.
 
-Signing in without a password is not possible, so nobody can sign in as these
-users until an administrator sets their passwords. Set passwords for the users
-you need and delete the rest (see
+These users can sign in after an administrator sets their passwords. Set
+passwords for the users you need and delete the rest (see
 [User configuration]({{ '/en/dev/users/' | relative_url }})). The `root` user
 in the demo project's user list can never sign in; do not change or delete
 it.
