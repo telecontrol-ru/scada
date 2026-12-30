@@ -58,15 +58,19 @@ right, events at the bottom.*
 * **In the centre** are the windows: graph, table, display and others. A page can
   hold several graphs and tables: "New Graph" and "New Table" in the command
   search open one more. Swipe left or right on the touchpad, or turn the mouse
-  wheel with Shift held, to move a graph through time; "Refresh" returns it to
-  the chosen period.
+  wheel with Shift held, to move a graph through time. To return to the present,
+  use "Now" in the graph's right-click menu, or choose a period in the "Range"
+  list. The graph and the statistics below it keep themselves up to date.
 * **"Inspector"** appears on the right when an object is selected: its value, its
   alarms and the "Control…", "Manual input…" and "Limits…" commands.
 * **The events pane** is below the windows.
 
 To open an object, select it in the tree and right-click for the menu: "Graph",
 "Table", "Data", "Summary". Two more commands add the object to the graph or
-table that is already open.
+table that is already open. An object can also be dragged onto a graph or a
+table: from the tree, from the favourites or from a portfolio. If it has several
+tags in it, all of them are added, up to 100 at a time. Clicking a row of a table
+shows its tag in "Inspector".
 
 Open a display from the "Files" side pane, under "Displays".
 
