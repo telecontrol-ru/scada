@@ -65,6 +65,11 @@ right, events at the bottom.*
   alarms and the "Control…", "Manual input…" and "Limits…" commands.
 * **The events pane** is below the windows.
 
+The icon in the tree tells what a row is: a folder is a group, a cube is an object
+made from a type or a device, a wave is a measured tag, an open contact is a state
+tag and a label is any other tag. In the "Devices" pane the state of the
+connection stands to the right of the name: point at the mark to read it in words.
+
 To open an object, select it in the tree and right-click for the menu: "Graph",
 "Table", "Data", "Summary". Two more commands add the object to the graph or
 table that is already open. An object can also be dragged onto a graph or a
