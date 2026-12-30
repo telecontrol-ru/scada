@@ -68,11 +68,31 @@ right, events at the bottom.*
 To open an object, select it in the tree and right-click for the menu: "Graph",
 "Table", "Data", "Summary". Two more commands add the object to the graph or
 table that is already open. An object can also be dragged onto a graph or a
-table: from the tree, from the favourites or from a portfolio. If it has several
+table: from the tree, from the favorites or from a list. If it has several
 tags in it, all of them are added, up to 100 at a time. Clicking a row of a table
 shows its tag in "Inspector".
 
 Open a display from the "Files" side pane, under "Displays".
+
+### Favorites {#favorites}
+
+The "Objects" and "Files" side panes have a switch at the top, "All" /
+"Favorites". "All" shows the tree. "Favorites" shows only what you saved: objects
+in "Objects", files and displays in "Files".
+
+- **To add an object,** choose "More", then "Add favorite" in its menu in the
+  tree.
+- **To add a file or a display,** right-click it and choose "Add favorite". The
+  same menu has "Remove favorite".
+- **To gather objects into a list,** switch "Objects" to "Favorites", press "New
+  list…", then choose "Add items" in the menu of the list. "Open list" in the
+  same menu shows it as a table with current values; from there the list opens in
+  a graph or a summary, and can be saved to a CSV file.
+
+Favorites and lists are shared with the Client, where the lists are called
+"Portfolio". Windows saved to the favorites in the Client are in "Files", in the
+"Windows" group. Deleting a folder in "Objects" or "Files" deletes only the
+entries you see there.
 
 ![]({{ '/img/web-client-display-en.png' | relative_url }})
 
