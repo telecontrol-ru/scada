@@ -52,8 +52,6 @@ place it.
 - **From the selection**: select shapes and choose
   *Shape — Create Master from Selection*; the Designer asks for a name, and
   the new master appears in the *Document* library.
-- **By dragging**: drag a selected shape with `Ctrl` held into the *Document*
-  library of the Stencils panel — the same thing.
 - **Editing**: double-click a master (or *Edit Master* in its context menu) to
   open it in a tab of its own. Edit the shapes as on any schematic and close
   the tab — the changes go into the master, and every instance on the
