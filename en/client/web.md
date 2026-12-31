@@ -139,7 +139,21 @@ the button in the line of tabs or with "Download" in the right-click menu.
 
 To open an object, select it in the tree and right-click for the menu: "Graph",
 "Table", "Data", "Summary". Two more commands add the object to the graph or
-table that is already open. An object can also be dragged onto a graph or a
+table that is already open.
+
+Double-click a tag to open it on the graph, and a group or an object to open a table of
+all its tags. "Group Table" in the menu of a tag opens such a table for the group the
+tag is in. When the open table already has other rows, a group gets a new table, while a
+tag is added to the open one.
+
+To select several rows of the tree, click them with *Ctrl* (*Cmd* on a Mac), or with
+*Shift* for a range. The right-click menu and dragging then act on all of them.
+
+While a graph or a table is open, the check box to the left of a tag's name shows
+whether the tag is in that window. Select it to add the tag and clear it to remove the
+tag. An empty box appears when the pointer is over the row.
+
+An object can also be dragged onto a graph or a
 table: from the tree, from the favorites or from a list. If it has several
 tags in it, all of them are added, up to 100 at a time. Clicking a row of a table
 shows its tag in "Inspector". Clicking a row of the graph's legend shows
