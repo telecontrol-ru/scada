@@ -5,32 +5,11 @@ parent: Development
 permalink: /en/dev/displays/
 ---
 
-# Electronic schematics and element parameters
+# Electronic schematics
 {:.no_toc}
 
 * TOC
 {:toc}
-
-## Element properties
-
-The `Element Properties` command is opened from the context menu for a
-selected object group:
-
-![]({{ '/img/menu-parameters-elements-en.png' | relative_url }})
-
-The table-based editing mode simplifies work with many objects. Objects
-appear in rows and their parameters appear in columns:
-
-![]({{ '/img/menu-parameters-elements-copy-en.png' | relative_url }})
-
-Cells can be filled by dragging the selection from the lower-right
-corner, similarly to Microsoft Excel. If a cell value ends in a number,
-the number is incremented or decremented automatically during the fill
-operation. Hold `Ctrl` while dragging to disable the automatic number
-change.
-
-The table context menu also provides `Copy` and `Paste` operations for
-objects.
 
 ## Modus schematics
 

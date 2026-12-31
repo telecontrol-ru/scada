@@ -14,7 +14,7 @@ permalink: /en/dev/properties/
 The Properties window shows and changes the parameters of one configuration
 element: a data item, a group, a direction, a device, an archive, a format. To
 change a parameter of many objects at once, open the
-*Element Properties* table.
+[Element Properties]({{ '/en/dev/element-properties/' | relative_url }}) table.
 
 ![The Properties window]({{ '/img/ti-parameters-en.png' | relative_url }})
 

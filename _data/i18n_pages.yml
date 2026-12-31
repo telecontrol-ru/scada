@@ -112,6 +112,9 @@
 - ru: /dev/properties/
   en: /en/dev/properties/
 
+- ru: /dev/element-properties/
+  en: /en/dev/element-properties/
+
 - ru: /dev/history/
   en: /en/dev/history/
 

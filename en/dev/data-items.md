@@ -249,7 +249,7 @@ window:
 > | Output («Вывод») | Channel (control) («Канал (управление)») | Control channel |
 >
 > The same fields can also be set in the group's
-> <a href="{{ '/en/development/' | relative_url }}">Element Properties</a>
+> <a href="{{ '/en/dev/element-properties/' | relative_url }}">Element Properties</a>
 > table, in the columns of the same names. Client 2.6.8 has no such sections
 > on the Channels tab and sets these fields only in the Element
 > Properties table.

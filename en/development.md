@@ -23,9 +23,7 @@ The commands below are available only with the Configure right.
 <dd>Opens a window that shows and changes the parameters of the selected element. The Apply button writes the changes. See <a href="{{ '/en/dev/properties/' | relative_url }}">The Properties window</a>.</dd>
 
 <dt>Element Properties</dt>
-<dd>Opens a table of the parameters of all elements inside the selected group or direction.</dd>
-
-![]({{ '/img/ti-element-parameters-en.png' | relative_url }})
+<dd>Opens a table of the parameters of all elements inside the selected group or direction. Each change is written at once. See <a href="{{ '/en/dev/element-properties/' | relative_url }}">The Element Properties table</a>.</dd>
 
 <dt>Delete</dt>
 <dd>Removes the selected object, several selected objects, or a device from the system.</dd>
@@ -46,7 +44,7 @@ See [Equipment]({{ '/en/dev/devices/' | relative_url }}).
 
 See [Data items]({{ '/en/dev/data-items/' | relative_url }}).
 
-## Electronic schematics and element parameters
+## Electronic schematics
 
 See [Displays]({{ '/en/dev/displays/' | relative_url }}).
 

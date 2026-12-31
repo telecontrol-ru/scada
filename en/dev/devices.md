@@ -970,7 +970,7 @@ to a tag by hand, with the tag's address in a channel field:
 
 1. Create a TS or TIT object
    (see [Data items]({{ '/en/dev/data-items/' | relative_url }})).
-2. Open the [Element Properties]({{ '/en/development/' | relative_url }})
+2. Open the [Element Properties]({{ '/en/dev/element-properties/' | relative_url }})
    table of its group. In the Устройство (Device) column choose «&lt;Нет&gt;»
    (&lt;None&gt;), and in the Канал (Channel) column enter the tag's address in
    braces:
