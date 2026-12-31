@@ -91,6 +91,8 @@ or magenta. A shape with object handles turned off shows none, and handles
 locked by protection or a layer show as small white diamonds and do not
 drag.
 
+![Two selected shapes: the first has lime handles, the second aqua ones]({{ '/img/designer-handles.png' | relative_url }}){: width="320"}
+
 ## Moving and resizing {#moving}
 
 - Drag the selection to move it.
@@ -140,6 +142,8 @@ By any angle — turn on **Rotate Mode** (`Shift+R`):
 - the handles follow the rotated shape;
 - width, height and position do not change — only the angle;
 - with `Shift` held the angle moves in 15° steps.
+
+![A shape in the rotate mode: round corner handles, the pin in the middle]({{ '/img/designer-rotate-handles.png' | relative_url }}){: width="160"}
 
 Shapes drawn in the Designer have their pin in the middle; an imported shape
 may have it elsewhere and then rotates around it. Pick *Select* (`V`) to go
