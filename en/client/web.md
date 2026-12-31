@@ -112,7 +112,8 @@ right, events at the bottom.*
   under the value says which. When several objects are selected in the tree, "Inspector"
   lists them with their values. The "Graph",
   "Table" and "Summary" buttons open the object in those windows; the other
-  windows are under the button with three dots.
+  windows are under the button with three dots. Drag the left edge of "Inspector" to
+  change its width; the width is remembered.
 * **The events pane** is below the windows.
 * **The status bar** is at the very bottom: the connection to the Server and how long its
   last answer took, the name and the role of the user, the number of unacknowledged
