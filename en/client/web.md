@@ -93,6 +93,7 @@ right, events at the bottom.*
   windows and takes no tab.
 * **The top line** shows the tabs of the open windows, the search button
   (*Ctrl+K*, or *⌘K* on macOS) and the number of unacknowledged alarms by
+  severity. Click a number to open the events pane with the events of that
   severity. On a page split into parts, the tabs stand over each part, and the
   top line names the page, the window and the selected object. "+" beside the tabs
   lists every window you may open and opens the one you choose beside them.
@@ -163,7 +164,9 @@ To select several rows of the tree, click them with *Ctrl* (*Cmd* on a Mac), or 
 
 While a graph, a table or a summary is open, the check box to the left of a tag's name shows
 whether the tag is in that window. Select it to add the tag and clear it to remove the
-tag. An empty box appears when the pointer is over the row.
+tag. An empty box appears when the pointer is over the row. While a "Tiles" window is
+open, objects have boxes too: an object or a tag whose box is selected has a tile of its
+own there.
 
 An object can also be dragged onto a graph or a
 table: from the tree, from the favorites or from a list. If it has several
@@ -196,7 +199,9 @@ group also shows the tags of the groups inside it, with the name of the group be
 the name of the tag. The tile of a single tag has its value. Choose which values are
 shown with the "Values on a tile" button: objects of one [type](#object-types) share
 the choice, any other object has its own. "Show all values" at the bottom of the window
-opens the rest. Clicking a tile shows the object in "Inspector".
+opens the rest. Clicking a tile shows the object in "Inspector", and the right button
+opens the same menu as in the tree. To change the order, drag a tile onto the place of
+another one.
 
 | State | What it means |
 |---|---|
@@ -205,8 +210,8 @@ opens the rest. Clicking a tile shows the object in "Inspector".
 | Some values are unreliable | Some values are bad or uncertain, perhaps ones the tile does not show |
 | No alarms | There are no alarms and every value is good |
 
-The "×" button removes a tile; the object itself does not change. The set of tiles and
-the chosen values are kept with the window. One window can have at most 100 tiles, and
+The "×" button removes a tile; the object itself does not change. The tiles,
+their order and the chosen values are kept with the window. One window can have at most 100 tiles, and
 one object at most 500 tags; from a large group, add the groups inside it. To keep
 several sets on a page, open another window with the "New tiles window" command.
 
@@ -378,6 +383,11 @@ events have the brightest red.
 "Severity from" hides the events of the pane below a severity, from 1 to 1000. It is kept
 in the profile, shared with the Client, and the status bar reminds you of it. Alarm
 counts, sounds and the event journal are not affected.
+
+Clicking a number of alarms in the top line opens the pane, leaves the events of that
+severity in it and selects the newest one that is not acknowledged. The click itself
+acknowledges nothing. A filter such as "Severity: high ×" then stands in place of
+"Severity from". Press it to bring the other events back; folding the pane removes it too.
 
 When more than ten events are not acknowledged, repeats are folded: the events of one
 object with one message take one row, with their number before the message, for example
