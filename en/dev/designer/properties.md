@@ -148,9 +148,29 @@ With nothing selected the section lists the page's formulas.
 **Hint** — the description, value format and time format of the shape's
 runtime hint.
 
-**Actions** and **Events** — the shape's context-menu commands and its event
-handlers (mouse down, load and others), as the schematic stores them. They are
-shown here, not edited; the sections appear when the shape has any.
+**Actions**{: #actions} — the commands the Client adds to the shape's context
+menu. *Add command* adds a row and *Remove* removes the selected one. A row has
+a *Menu item*, an *In the Client* mark (without it the Client does not show the
+command) and a *Formula*. The Client runs two kinds of commands:
+
+| Formula | What it does |
+|---|---|
+| `OPENWRITEMANWIN(GETF("Tag.State.Raw"))` | opens manual input for the object of the tag `State` |
+| `OPENDOCUMENT("T1.vds")` | opens another schematic |
+
+The Client does not show a command with any other formula. A warning sign beside a
+formula means that it has an error; the tooltip says where. An underscore at
+the start of the name (`_Schematic T1`) separates the command from those before
+it with a line. A name that starts with `=` is a formula.
+
+**Events**{: #events} — the same formulas for a click on the shape. The Client
+answers *Mouse down*, *Mouse up* and *Double-click*; the other events, shown
+dimmed, are kept in the schematic for Vidicon. To remove a handler, empty its
+formula. If the master has a handler of its own, that one is in force again; to
+turn it off for one shape, enter `0`.
+
+What comes from the master is dimmed; changing it gives the shape a value of its
+own, and *Remove* brings the command of the master back.
 
 Tags, the hint, actions and events belong to one shape: with several shapes
 selected those sections are absent.
