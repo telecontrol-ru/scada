@@ -21,9 +21,8 @@ mail@telecontrol.ru.
 
 {: .warning }
 > **The web client cannot yet do everything the Client can.** Before using it at
-> an operator's workstation, read [Limitations](#limits). In particular, a
-> minimised browser window or a background tab draws no attention to a new alarm
-> other than by sound, and the sound [has to be turned on](#alarm-sound) first.
+> an operator's workstation, read [Limitations](#limits). In particular, the
+> alarm tone and the system notifications [have to be turned on](#alarm-sound) first.
 
 ## Signing in {#sign-in}
 
@@ -307,6 +306,22 @@ computer's volume.
 > button is enough; after an automatic sign-in without a click the tone may stay
 > silent.
 
+### An alarm while the page is in the background {#alarm-background}
+
+If an alarm arrives while another tab is open or the browser window is minimised,
+the tab's title blinks and shows the number of new alarms. It goes back to normal
+when you return to the page.
+
+"Settings" has two more ways. Both are off to begin with, and the choice is kept on
+this computer only:
+
+- **"System Notification of New Alarms"** — a notification of the operating system
+  with the most severe of the new alarms. The browser asks for permission. The
+  notification is silent unless the alarm tone is on. Notifications are not
+  available on a phone, or at an address without https.
+- **"Speak on Alarm"** — one sentence aloud when an unacknowledged critical alarm
+  appears, or when there are too many alarms.
+
 For past events, use the event journal: choose "Historical" with the "Events" button in
 the line of tabs, then the period, the severity and the source; the search is beside
 them. "Export CSV" under the button with three dots saves what is shown.
@@ -498,9 +513,7 @@ This work still needs the Client:
 
 **Operator**
 
-* Drawing attention to an alarm while the browser window is minimised or another
-  tab is open: the tab title does not flash and there is no notification. Keep
-  the web client's tab open and visible.
+
 * Acknowledging from the journal, or several selected events at once.
 * The alarm's state in words ("active", "acknowledged"), and grouping of repeats
   in an alarm flood.
