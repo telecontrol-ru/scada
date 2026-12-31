@@ -91,7 +91,7 @@ right, events at the bottom.*
   address space of the Server).
   Your pages are below them, and "Settings" is at the bottom: it opens over the
   windows and takes no tab.
-* **The top line** shows the tabs of the open windows, the command search button
+* **The top line** shows the tabs of the open windows, the search button
   (*Ctrl+K*, or *⌘K* on macOS) and the number of unacknowledged alarms by
   severity. On a page split into parts, the tabs stand over each part, and the
   top line names the page, the window and the selected object. "+" beside the tabs
@@ -108,6 +108,16 @@ right, events at the bottom.*
   "Table" and "Summary" buttons open the object in those windows; the other
   windows are under the button with three dots.
 * **The events pane** is below the windows.
+* **The status bar** is at the very bottom: the connection to the Server and how long its
+  last answer took, the name and the role of the user, the number of unacknowledged
+  events. When the Server is connected but silent for more than three seconds, the bar
+  says "The server does not answer" and for how many seconds, and a record appears in the
+  events pane: the data on the screen may be out of date. Hide the bar in "Settings" or
+  with the "Status bar" command; it then appears only when something is wrong.
+
+The search (*Ctrl+K*, *⌘K* on macOS) finds commands, windows, and the tags and objects of
+the whole Server: a part of the name is enough, and the place of the tag is written on
+the right. A tag opens in a graph or in a table, an object in the tree.
 
 The arrow in the heading of "Inspector" and of the events pane folds it into a
 narrow strip; click the strip to unfold it. The strip of the events shows how many
