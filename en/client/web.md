@@ -281,6 +281,12 @@ all" acknowledges all of them, or with "Active" or "This window's events" chosen
 that are shown. For more than one it asks first. The event is acknowledged on the
 Server, for every workstation.
 
+The alarms of one object can also be acknowledged where the object is shown:
+"Acknowledge alarms" is in the right-click menu of an object in the tree, on a display
+and in a table row, and also in the command palette. The menu has it only while the
+object has unacknowledged alarms. On a group it does not acknowledge the alarms of the
+objects inside.
+
 ### Alarm tone {#alarm-sound}
 
 The web client can sound a tone while there are unacknowledged critical alarms.
@@ -495,8 +501,7 @@ This work still needs the Client:
 * Drawing attention to an alarm while the browser window is minimised or another
   tab is open: the tab title does not flash and there is no notification. Keep
   the web client's tab open and visible.
-* Acknowledging from a display, from a table, from the journal, or several
-  selected events at once.
+* Acknowledging from the journal, or several selected events at once.
 * The alarm's state in words ("active", "acknowledged"), and grouping of repeats
   in an alarm flood.
 * Zooming Vidicon and Modus displays, and following links
