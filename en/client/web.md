@@ -105,7 +105,10 @@ right, events at the bottom.*
   clock button. The graph and the legend with its values keep themselves up to date.
 * **"Inspector"** appears on the right when an object is selected: its value, its
   alarms and the "Control…", "Manual input…" and, for a tag that has limits,
-  "Limits…" commands. The source time stands by the value, without the date if it is today's. The "Graph",
+  "Limits…" commands. The source time stands by the value, without the date if it is today's.
+  The limits of a tag are listed below, and when the value is beyond one of them, the line
+  under the value says which. When several objects are selected in the tree, "Inspector"
+  lists them with their values. The "Graph",
   "Table" and "Summary" buttons open the object in those windows; the other
   windows are under the button with three dots.
 * **The events pane** is below the windows.
