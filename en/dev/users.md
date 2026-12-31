@@ -257,7 +257,8 @@ listed is available to it.
   settings. Any user can acknowledge the Client's own messages.
 * ***Create -> File* and *Create -> Folder* in the files panel are shown to
   everyone.** Without the Configure right the Server refuses them.
-* **A window on a page saved under wider rights does not open**; the page's
+* **A window on a page saved under wider rights does not open** (except the
+  Transmission Table, which a saved page still opens); the page's
   other windows open as usual.
 
 The Server checks the right as well, so another program cannot get round the

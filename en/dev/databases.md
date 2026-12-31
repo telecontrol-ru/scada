@@ -33,7 +33,7 @@ archive is changed or deleted are described in
 |:---|:---|:---:|
 | Browse Name, Name | The name is what you choose in an object's properties | yes |
 | Depth, days | How many days data is kept; the Server deletes anything older | yes |
-| Measurement count | How many objects write values to this archive | no |
+| Measurement count | How many objects write values or events to this archive | no |
 | Measurements written | How many values have been written since the archive last started on the Server; the count begins again from zero after a restart | no |
 | Measurement write queue | How many values are waiting to be written; normally 0 | no |
 
@@ -48,10 +48,11 @@ A change in a cell is written at once.
 
 ## What writes to an archive {#writers}
 
-* **Data items** with this archive chosen in the Value archive field. Their number
-  is the Measurement count.
+* **Data items** with this archive chosen in the Value archive field.
 * **Directions and devices** with it chosen in the Event archive field. They write
-  events, not values, and are not part of the Measurement count.
+  events, not values.
+
+The Measurement count includes both.
 
 The window does not list these objects. To see where each object of a group writes,
 open the [Element Properties]({{ '/en/dev/element-properties/' | relative_url }})
@@ -64,5 +65,5 @@ many objects at once there too.
 |:---|:---|
 | Measurements written grows | The archive is writing values |
 | Measurement count is 0 | The archive is not assigned to any object |
-| There are objects, but the written count does not grow | The objects' values are not changing or not arriving: check the link to the devices |
+| There are objects, but the written count does not grow | The values are not changing or not arriving: check the link to the devices. Or only directions and devices write to the archive |
 | The last columns are empty | The archive is unavailable; for a hosted Server, contact Telecontrol |

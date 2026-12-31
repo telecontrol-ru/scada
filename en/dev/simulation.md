@@ -91,7 +91,7 @@ without the flag it has no effect.
 
 The Simulation column of the
 [Element Properties]({{ '/en/dev/element-properties/' | relative_url }}) table shows
-which objects of a group are simulated. In the
+each object's own flag. It does not reflect the flags of groups, so check those too. In the
 [Data]({{ '/en/client/data/' | relative_url }}) window the Quality column says
 "Simulated" for simulated values. Simulated values written to an archive stay there
 beside the real ones.

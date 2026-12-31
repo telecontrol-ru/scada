@@ -30,20 +30,22 @@ links give the details of each step.
    example `Seti320.sde`.
 5. **Save the file** as *sde* or *xsde*. Give every schematic a different name, and
    keep schematics that link to each other in one folder.
-6. **Check it on your own workstation.** Copy the files to the displays folder, sign
+6. **Check it on your own workstation.** Keep your working files elsewhere and put
+   copies in the displays folder: if the Server already has a file of that name, the
+   Client replaces the copy with the Server's when it opens it. Copy the files, sign
    in to the Client again and open the schematic from the **Display** menu. Compare
    every bound shape with a [table]({{ '/en/client/table/' | relative_url }}): the
    same values and positions, a click selects the right object, a double-click opens
    the right schematic. If there is no equipment yet, switch
    [simulation]({{ '/en/dev/simulation/' | relative_url }}) on for the objects.
 7. **Upload the schematics to the Server:** *More -> Files*, then *Create -> File*
-   (see [Files]({{ '/en/client/files/' | relative_url }}#edit)). Put them at the root,
-   not in folders: then the Client refreshes a schematic from the Server each time it
-   is opened, and links by file name find the right schematic.
+   (see [Files]({{ '/en/client/files/' | relative_url }}#edit)). Put schematics
+   that link to each other by file name in one folder, or all of them at the root.
 8. **Open each schematic once on every workstation** from the Files panel. After that
    it appears in the **Display** menu, and an object's *Display* command can find it.
 
-**To change a schematic**, edit the file in the graphical editor, delete the old file
+**To change a schematic**, edit your working file in the graphical editor — not the copy
+in the displays folder, which the Client replaces when it opens it — delete the old file
 on the Server and upload the new one under the same name. On workstations the
 schematic has to be closed and opened again.
 
@@ -152,7 +154,8 @@ unacknowledged events). Give the file name of a Modus schematic (`.sde` or
 `Seti320.sde` or `../Substations/T_1.sde`. The file must be inside the
 workstation's schematics folder — copied there or delivered by the Server
 (see above); the Client does not open a link leading outside that folder.
-Hyperlinks have not yet been tried on working sites' schematics in version
+For a full path (on Windows, one with a drive letter) the Client looks for a
+file of that name in the schematic's own folder. Hyperlinks have not yet been tried on working sites' schematics in version
 2.6: check the jumps on your own site's schematics.
 
 The Client draws a breaker's position with the fill colours that the

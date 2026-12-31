@@ -59,14 +59,13 @@ The Client asks the Server for the file every time you open a schematic. A
 schematic that is already open does not change, even when its file on the Server
 is replaced. Close it and open it again.
 
-Reopen a schematic that is **in a folder** on the Server from the Files panel:
-the **Display** menu and saved pages look for the file at the root only, and for
-such a schematic they show the earlier copy.
+The Server's folders are repeated on the workstation, so files of the same name in
+different folders do not get in each other's way. Such schematics are easy to
+confuse in the **Display** menu, so different names are still better.
 
-> **Warning.** The Server's folders are not repeated on the workstation: all
-> files are saved into one folder. If two Server folders hold files of the same
-> name, the second schematic downloaded replaces the copy of the first. Give
-> every schematic a different name.
+Earlier versions of the Client saved all files into one folder. If it still holds a copy
+of a schematic that is in a folder on the Server, delete that copy: it is no longer
+updated.
 
 ## Adding, renaming and deleting files {#edit}
 
