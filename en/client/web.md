@@ -276,6 +276,17 @@ A drag never replaces what a cell holds. If there are not enough empty cells,
 nothing changes on the sheet, and a line above it says why. To empty a cell,
 double-click it, delete the contents and press *Enter*.
 
+### Data {#data}
+
+The "Data" window shows the stored values of the tag selected in the tree; the tab has
+its name. The day is written once, over the values of that day, and each value has only
+its time. Point at a time to see the full date.
+
+At first there are the source timestamp and the value with its quality mark. The
+"Quality" and "Server Timestamp" columns are hidden. Show or hide a column with a right
+click on the heading of the table, or with "Columns" under the three-dot button; the
+choice is kept with the window. "Export CSV" writes every column, with dates.
+
 ### Favorites {#favorites}
 
 The "Objects", "Windows" and "Files" side panes have a switch at the top, "All" /
