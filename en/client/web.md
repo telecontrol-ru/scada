@@ -652,6 +652,36 @@ why.
 * **Protocol debugger** shows the web client's requests to the Server and the replies. It
   helps to find faults and is open only to an engineer and an administrator.
 
+### Creating and deleting objects {#edit-objects}
+
+An engineer and an administrator change the set of objects in the tree itself.
+
+**Create one object.** Right-click a group and choose "Create…". Say what to create and
+name it. A group takes a group, a discrete or an analog signal; the folders of formats,
+simulated signals and history databases take objects of their own; an IEC 61850 device
+takes a report control block. If nothing can be created in the object you chose, the web
+client takes the nearest group above it. The new object appears selected in the tree, and
+an administrator gets its "Parameters" at once.
+
+**Create signals from device data**, for example "the device is online". In the same
+window press "From device data…", choose the device or the link and tick its variables.
+Each becomes a signal of the group with its source already set.
+
+**Bind an IEC 61850 channel.** Drag a variable or a control object from the tree of the
+device:
+
+* to a group: the group gets a signal bound to the channel;
+* to a signal: a variable becomes its source, a control object its control channel.
+
+Objects and devices are in different panes: move over the "Objects" button at the left
+edge without letting go of the mouse, and the pane changes. The web client asks before it
+changes anything.
+
+**Delete.** Select one object or several and press Delete, or choose "Delete…" in the
+right-click menu. A group is deleted with everything inside. This cannot be undone.
+
+The tree shows by itself what other users created or deleted.
+
 ### Object types {#object-types}
 
 If your site has many pieces of the same equipment, such as pumps or machines,
