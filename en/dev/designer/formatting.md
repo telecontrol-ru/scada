@@ -39,8 +39,8 @@ submenu.
 
 | Dialog | What it sets |
 |---|---|
-| **Line...** | weight, colour, pattern (the same six as on the bar), and the begin and end arrows — seven kinds each |
-| **Fill...** | fill and background colours, pattern, gradient, picture, foreground and background transparency |
+| **Line...** | weight, colour, pattern (solid, four kinds of dashes, or no line), transparency, and the begin and end arrows: open and filled, each in three widths |
+| **Fill...** | the pattern — solid, a hatch, a grid or a gradient — and the foreground and background colours, each with its transparency |
 | **Text...** | font, size, style, alignment and colour of the text |
 | **Behavior...** | object type (1-D or 2-D), handles and alignment box, printing, resize mode, group behaviour, double-click action |
 | **Protection...** | locks: width, height, move in X and Y, rotate, delete, select, text edit, format; keep aspect ratio |
@@ -69,14 +69,22 @@ On the *Object* tab:
   selection order (group only, group first, members first) and the display.
 
 On the *Action* tab — the **double-click action**: the default (inherited
-from the style), editing the text, or a formula of your own.
+from the style), none, editing the text, opening the property sheet, a help
+topic, or a formula of your own.
 
 ## Styles {#styles}
 
 A style is a named set of formatting. Assign it to the selected shapes with
-the *Style* list on the *Format* bar. Styles cascade: a value set in the shape
+the list of styles in the header of the *Shape* tab of the
+[Properties panel]({{ '/en/dev/designer/properties/' | relative_url }}#shape-tab). Styles cascade: a value set in the shape
 itself wins over the style, and the style over its parent style. A style assigned
 to a group is given to every shape inside it as well.
+
+*Format — Styles...* manages the document's list of styles: *Add* and *Delete*
+create and remove a style, and the fields on the right set the name and the
+parent of the selected one. A style cannot take itself, or a style that
+inherits from it, as its parent. Shapes of a deleted style are left without
+one. The changes take effect on *OK* and are undone in one step.
 
 ## Layers {#layers}
 

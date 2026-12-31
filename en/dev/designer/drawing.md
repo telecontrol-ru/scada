@@ -161,13 +161,28 @@ back to normal selection.
 **Double-click** a shape to edit its text; `Esc` or a click outside the shape
 finishes.
 
+## Finding and replacing text {#find-replace}
+
+*Edit — Find & Replace...* (`Ctrl+F`) looks for text in the properties of the
+open schematic's shapes. The window can stay open while you work on the
+schematic.
+
+- *Find Next* selects the next matching shape and brings it to the centre of
+  the window; after the last one the search goes on from the start.
+- *Replace* changes the text in the selected shape and goes on to the next.
+- *Replace All* changes the text in the whole schematic as one undo step and
+  says how many occurrences were replaced.
+
+Letter case matters. Shapes inside groups are not searched.
+
 ## Undo and redo {#undo}
 
 `Ctrl+Z` / `Ctrl+Y`. Each schematic has its own history. Everything is
 undoable: drawing, moving and resizing (a drag is one step), editing text,
 deleting,
 grouping, order, pasting and dropping stencils, applying formatting dialogs
-and buttons, rotating, flipping and aligning. The *Edit* menu names the step
+and buttons, rotating, flipping and aligning, guides, replacing text, layers,
+styles and the document properties. The *Edit* menu names the step
 it will undo or redo, e.g. *Undo Move*; so do the toolbar buttons' tooltips.
 
 ## Context menu {#context-menu}
