@@ -37,6 +37,10 @@ server…". If the Server does not answer, everybody has the choice on the sign-
 page itself. No engineer's rights are needed to return to your own Server from the
 demo emulator or from another Server: the sign-in window has "Change server…".
 
+To watch several Servers, open each in a browser tab of its own. A tab remembers its
+Server over a reload, and a new tab opens the one chosen last. Trees and alarms of
+different Servers are not brought together in one tab.
+
 Reloading the page or opening another tab of the same browser does not ask you to
 sign in. You sign in again if you closed the browser, if the page was closed for
 12 hours, or if 30 days have passed since you signed in. The last applies to a
@@ -57,6 +61,10 @@ After several wrong passwords in a row, signing in is closed for 15 minutes, and
 for longer if it happens again. If somebody on another network is guessing your
 password, you can still sign in from a browser you have used lately. If you forgot your
 password, ask your administrator.
+
+If an account may have one session only and has it open elsewhere, you cannot sign
+in. Sign out there: press your name in the status bar and choose "Sign out", or
+close the Qt client.
 
 ### Signing in with an external account {#external-sign-in}
 
