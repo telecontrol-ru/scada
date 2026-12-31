@@ -774,6 +774,13 @@ Objects and devices are in different panes: move over the "Objects" button at th
 edge without letting go of the mouse, and the pane changes. The web client asks before it
 changes anything.
 
+**Copy.** Select objects and choose "Copy" in the right-click menu or press Ctrl+C (⌘C on a
+Mac). Then select a group and choose "Paste…" or press Ctrl+V. The copy gets the
+parameters the object had when it was copied, and everything inside it. If the group has
+that name already, a number is added to it. The source of a signal stays the same: if the
+copy needs another, change it in "Parameters". A link or a device is pasted disabled, so
+that one address is not polled twice. The limits are carried over only if you may control.
+
 **Delete.** Select one object or several and press Delete, or choose "Delete…" in the
 right-click menu. A group is deleted with everything inside. This cannot be undone.
 
@@ -880,4 +887,4 @@ This work still needs the Client:
 
 **Engineer and administrator**
 
-* Copying, pasting and moving objects in the tree.
+* Moving an object to another group in the tree.
