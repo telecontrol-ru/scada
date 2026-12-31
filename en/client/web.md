@@ -312,20 +312,42 @@ in that pane.
 
 ## Alarms and events {#alarms}
 
-Clicking a row of the events pane shows the object of that event in "Inspector".
-If the event is about no object, for example one of the Server itself,
-"Inspector" says so. Only the button acknowledges an event.
+Clicking a row of the events pane or of the event journal shows the event and its object
+in "Inspector": the message, the severity, when the event was raised and received by the
+Server, who acknowledged it and when. If the event is about no object, for example one of
+the Server itself, only the event is shown. Only the button acknowledges it, in the row or
+in "Inspector".
 
 The buttons in the header of the pane choose which events it shows: "All", "Active"
 (the cause of the alarm is still there), "Unacknowledged" or "This window's events",
-those about the objects of the open window. Critical events have the brightest red.
+those about the objects of the open window. The choice is kept with the page. Critical
+events have the brightest red.
+
+"Severity from" hides the events of the pane below a severity, from 1 to 1000. It is kept
+in the profile, shared with the Client, and the status bar reminds you of it. Alarm
+counts, sounds and the event journal are not affected.
+
+When more than ten events are not acknowledged, repeats are folded: the events of one
+object with one message take one row, with their number before the message, for example
+"×7". The time in the row is that of the last one, and "Acknowledge" acknowledges them all.
+Once fewer are left, each event has its own row again. The event journal does the same.
+
+The web client adds records of its own to the list: that it connected, lost the connection
+or disconnected, and how commands ended or why they were refused. They are not alarms and
+are not sent to the Server, so other workstations do not see them. "Remove" in the row
+takes one off the list, and "Remove client records" in the "⋯" menu of the pane takes all.
+The same menu has "Export CSV" and "Print", which take every event the pane shows, unfolded.
 
 The date stands over the events of each day, and a row holds only the time with its
 milliseconds. Point at the time to see the full date. The event journal and the audit
 log are laid out in the same way.
 
-To hide a column of the events pane or bring it back, right-click its headers. The
-"Message" column and the "Acknowledge" button are always there.
+Click the header of a column to sort the events by it, and again for the reverse order.
+When they are not sorted by time, a row shows the full date. Drag the right edge of a
+header to set the width. Right-click a header for a menu that moves the column, hides
+columns or brings them back; "Restore the usual columns" undoes all of it. The "Message"
+column and the "Acknowledge" button are always there. The event journal and the audit log
+are set up in the same way, and the layout of each table is kept in the profile.
 
 "Acknowledge" in a row of the events pane acknowledges one event; "Acknowledge
 all" acknowledges all of them, or with "Active" or "This window's events" chosen all
