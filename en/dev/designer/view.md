@@ -65,6 +65,9 @@ Guides are drawn as blue dashed lines; the one being dragged turns orange.
   divisions follow the zoom, so at some zoom levels one is much coarser than
   the other; with both on, an edge snaps to whichever is nearer.
 - *View — Snap to Guides* — to guides.
+- *View — Snap to Other Shapes* — to the edges and centres of other shapes
+  while moving (see
+  [Moving]({{ '/en/dev/designer/drawing/' | relative_url }}#moving)).
 
 Shapes always snap to connection points within reach, even when the points
 themselves are hidden.
@@ -112,6 +115,7 @@ a data source, the window says so.
 | Snap to Grid | snap shape edges to the grid |
 | Snap to Guides | snap to guides |
 | Snap to Ruler Subdivisions | snap to the ruler's divisions (off by default) |
+| Snap to Other Shapes | line a moved shape up with the other shapes (on by default) |
 | Toolbars | show or hide each toolbar |
 | Preview (`F5`) | show the schematic with the Server's or typed-in values, as the Client will draw it ([Preview](#preview)) |
 

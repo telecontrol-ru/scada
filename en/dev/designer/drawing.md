@@ -90,10 +90,15 @@ drag.
 - Drag the selection to move it.
 - With `Shift` held the move keeps to one axis — whichever the pointer has
   travelled further along; you can press and release `Shift` mid-drag.
+- When an edge or the centre of the moved shape comes near an edge or the
+  centre of another shape, it snaps to it, and a magenta line shows what it is
+  lined up with. A shape also settles at equal distances from its neighbours;
+  the equal gaps are marked. *View — Snap to Other Shapes* turns this off.
 - Dragging with `Ctrl` copies the selection: the originals stay put and the
   copies follow the pointer, all in one undo step. *Edit — Duplicate*
   (`Ctrl+D`) puts a copy next to the original.
-- Drag a corner or side handle to resize; with `Shift` to keep proportions.
+- Drag a corner or side handle to resize; with `Shift` a corner handle keeps
+  the proportions.
 
 Exact position, size and angle are set in
 [Position and size]({{ '/en/dev/designer/properties/' | relative_url }}#transform)

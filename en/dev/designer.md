@@ -100,11 +100,17 @@ The choices are remembered per Windows user.
 | *File — Export...* | — |
 | *File — Publish to Server...* | — |
 
+Started without a file, the Designer shows the **start page**: the *New
+Drawing* and *Open...* buttons and the list of recent files — click one to
+open it. The same page appears when the last schematic is closed. While there
+are no recent files, the Designer starts with a new empty schematic.
+
 A schematic is stored in the binary *vds* format. The print preview lets you
 change the page orientation, zoom and printer before printing.
 
 *Export...* saves the schematic's page as a picture for documentation or
-mail: *PNG* is a bitmap the size of the page (the schematic at 100%), *PDF* a
+mail: *PNG* is a bitmap the size of the page (the schematic at 100%), or two
+or four times as large for print and high-resolution screens; *PDF* is a
 document whose lines and text stay vector and stay sharp when enlarged. The
 schematic is exported the way it prints: shapes on non-printing layers are
 left out.
