@@ -24,6 +24,11 @@ lists the available schematics.
 > установлен.») — in that case contact Telecontrol (see
 > [When a schematic is not shown](#not-shown)).
 
+Preparing a Modus schematic, binding it to objects and getting it to workstations is
+described in
+[A Modus schematic from drawing to workstation]({{ '/en/dev/displays/' | relative_url }}#workflow),
+and where schematic files come from in [Files]({{ '/en/client/files/' | relative_url }}).
+
 ## Live values on a Modus schematic {#live-values}
 
 Some of what follows (hatching, "?", voltage colours, value boards) is drawn

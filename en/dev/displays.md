@@ -11,6 +11,59 @@ permalink: /en/dev/displays/
 * TOC
 {:toc}
 
+## A Modus schematic from drawing to workstation {#workflow}
+
+The steps below lead from an empty sheet to a schematic an operator works with. The
+links give the details of each step.
+
+1. **Prepare the objects.** Create the discrete and analog objects that will be on
+   the schematic and give each an alias — the Alias field in its properties, for
+   example `Q1` for a breaker and `P1` for a power (see
+   [Binding objects](#binding)).
+2. **Draw the schematic** in the Modus graphical editor and give it a
+   [title](#title): the Client's menu lists the schematic by it.
+3. **Bind the shapes.** Select a shape, press F11 and type the alias in the
+   `ключ_привязки` property: `Q1` for the breaker (a shape with the *положение*
+   property), `P1` for the text field (a shape with the *текст* property).
+4. **Link the schematics.** For a shape whose double-click should open another
+   schematic, set the *гиперссылка* property to that schematic's file name, for
+   example `Seti320.sde`.
+5. **Save the file** as *sde* or *xsde*. Give every schematic a different name, and
+   keep schematics that link to each other in one folder.
+6. **Check it on your own workstation.** Copy the files to the displays folder, sign
+   in to the Client again and open the schematic from the **Display** menu. Compare
+   every bound shape with a [table]({{ '/en/client/table/' | relative_url }}): the
+   same values and positions, a click selects the right object, a double-click opens
+   the right schematic. If there is no equipment yet, switch
+   [simulation]({{ '/en/dev/simulation/' | relative_url }}) on for the objects.
+7. **Upload the schematics to the Server:** *More -> Files*, then *Create -> File*
+   (see [Files]({{ '/en/client/files/' | relative_url }}#edit)). Put them at the root,
+   not in folders: then the Client refreshes a schematic from the Server each time it
+   is opened, and links by file name find the right schematic.
+8. **Open each schematic once on every workstation** from the Files panel. After that
+   it appears in the **Display** menu, and an object's *Display* command can find it.
+
+**To change a schematic**, edit the file in the graphical editor, delete the old file
+on the Server and upload the new one under the same name. On workstations the
+schematic has to be closed and opened again.
+
+### When something does not work {#troubleshooting}
+
+| What you see | What to check |
+|:---|:---|
+| A message instead of the schematic | [When a schematic is not shown]({{ '/en/client/display/' | relative_url }}#not-shown) |
+| The schematic is not in the **Display** menu | It has not been opened on this workstation yet: open it from the Files panel |
+| An old schematic opens | [Getting the new version of a schematic]({{ '/en/client/files/' | relative_url }}#refresh) |
+| A shape does not change and a click does not select it | Whether `ключ_привязки` is set; whether the shape is part of a group |
+| A shape is selected but does not change | Only *положение*, *текст* and *значение_базовое* are shown; other properties do not change |
+| A text field shows "?" | Whether the alias is misspelt and whether the object has a value. Enter the same expression as a row in a table: it shows the value, or that there is none |
+| A switching device is hatched | The value is unreliable or there is no link to the device |
+| A double-click does not open the other schematic | Whether the object has unacknowledged events: a double-click then acknowledges them. Whether the file name is right and the schematic is where the link points |
+| "Display for item "…" was not found." | The schematic has not been opened on this workstation yet, or the object is not bound to it |
+
+What the colours, hatching and blinking mean is described in
+[Live values on a Modus schematic]({{ '/en/client/display/' | relative_url }}#live-values).
+
 ## Modus schematics
 
 Displays — files with the `sde` and `xsde` extensions — are **created and
@@ -123,7 +176,7 @@ To bind several properties, separate them with `;`, for example:
 
 ![]({{ '/img/modus-f11-breaker.png' | relative_url }})
 
-### Display name in the menu
+### Display name in the menu {#title}
 
 The Client's `Display` main menu lists a display by its title. The title is
 stored in the `sde` or `xsde` file in the Modus graphical editor, through
