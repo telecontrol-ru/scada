@@ -102,6 +102,10 @@ drag.
   centre of another shape, it snaps to it, and a magenta line shows what it is
   lined up with. A shape also settles at equal distances from its neighbours;
   the equal gaps are marked. *View — Snap to Other Shapes* turns this off.
+- With nothing to line up with, the shape snaps to the nearest guide or, with
+  no guide near, puts its nearer edge on the grid. To move a shape freely,
+  turn the [snapping]({{ '/en/dev/designer/view/' | relative_url }}#grid) off
+  in the *View* menu.
 - Dragging with `Ctrl` copies the selection: the originals stay put and the
   copies follow the pointer, all in one undo step. *Edit — Duplicate*
   (`Ctrl+D`) puts a copy next to the original.
@@ -110,9 +114,12 @@ drag.
 - A corner or side being resized and a line end being dragged snap to another
   shape: to its vertex first or, with no vertex near, to its outline. So do
   the points placed by the drawing tools. The *Connection Point* tool snaps to
-  the outline of the shape you click only. A shape inside a group does not snap
-  when resized, nor does the end of a line inside a group. The same command,
-  *View — Snap to Other Shapes*, turns this off.
+  the outline of the shape you click only. The same command,
+  *View — Snap to Other Shapes*, turns this off. With no other shape near, a
+  corner or side lands on a guide or the grid; a slanting side of a turned
+  shape does not.
+- A shape inside a group snaps to nothing when moved or resized, and the end
+  of a line inside a group does not snap to other shapes.
 
 Exact position, size and angle are set in
 [Position and size]({{ '/en/dev/designer/properties/' | relative_url }}#transform)

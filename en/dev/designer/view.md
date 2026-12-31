@@ -58,20 +58,25 @@ Guides are drawn as blue dashed lines; the one being dragged turns orange.
 
 - *View — Grid* or the *Grid* button in the status bar — show or hide the
   grid.
-- *View — Snap to Grid* or the *Snap* button in the status bar — snap shape
-  edges to grid points.
+- *View — Snap to Grid* or the *Snap* button in the status bar — snap to
+  the grid the points being drawn, line ends, and the edges of shapes being
+  moved or resized.
 - *View — Snap to Ruler Subdivisions* snaps to the ruler's divisions instead
   of the grid. The grid step is fixed by the document while the ruler's
   divisions follow the zoom, so at some zoom levels one is much coarser than
   the other; with both on, an edge snaps to whichever is nearer.
-- *View — Snap to Guides* — to guides.
+- *View — Snap to Guides* — to guides within reach; while moving, the centre
+  of a shape snaps to them too.
 - *View — Snap to Other Shapes* — to the vertices and outlines of other
   shapes while drawing and resizing, to their edges and centres while moving
   (see
   [Moving]({{ '/en/dev/designer/drawing/' | relative_url }}#moving)).
 
-Shapes always snap to connection points within reach, even when the points
-themselves are hidden.
+When another shape is near, lining up with it comes before the guides, and a
+guide comes before the grid and the ruler's divisions.
+
+Line ends and points being drawn always snap to connection points within
+reach, even when the connection points themselves are hidden.
 
 Grid lines are never drawn closer than 8 pixels apart: zoomed out, every 2nd,
 5th, 10th, 20th… line is drawn, so the grid does not hide the schematic.
