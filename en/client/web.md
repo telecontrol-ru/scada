@@ -334,6 +334,7 @@ the work can go on from another computer. The line above the display says who sa
 draft and when. If somebody else has saved the draft meanwhile, the web client asks
 whose changes to keep. New displays that nobody has published yet are in the "Windows"
 pane under "Not published yet".
+Save the draft before you sign in under another name: unsaved changes are lost then.
 
 **Publishing.** "Publish" replaces the display for everyone. If the display was changed
 on the Server after the draft was started, the web client says so before publishing.
