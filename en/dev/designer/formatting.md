@@ -84,7 +84,9 @@ to a group is given to every shape inside it as well.
 create and remove a style, and the fields on the right set the name and the
 parent of the selected one. A style cannot take itself, or a style that
 inherits from it, as its parent. Shapes of a deleted style are left without
-one. The changes take effect on *OK* and are undone in one step.
+one. The changes take effect on *OK* and are undone in one step. The command is
+not available on the tab of a master being edited: styles belong to the
+schematic.
 
 ## Layers {#layers}
 
