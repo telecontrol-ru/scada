@@ -301,6 +301,55 @@ a tab of its own, double-click its name or the tab. That way several displays ca
 open at once. A display that is open already is not opened again: the web client
 brings its tab forward.
 
+### Editing displays {#display-editor}
+
+An engineer and an administrator can change a Vidicon display (a *vds* file) in the
+web client itself. Press "Edit display" in the tab strip above the open display, or
+choose the command in the display's menu in the "Windows" pane. The display opens in a
+tab of its own, "Edit: …". The "+" button at the top of the "Windows" pane, "New
+display…", makes a new one; the same command in a folder's menu makes it in that folder.
+
+If these commands are missing, the Server does not keep drafts of displays yet: contact
+Telecontrol.
+
+**Editing.** A click selects a shape, another click on a group selects the shape inside
+it, and a click with `Shift` or a frame selects several. Drag the selection to move it,
+and its handles to resize it. Dragging with `Ctrl` (`⌘` on macOS) makes a copy. Order,
+alignment, grouping, rotation and flipping are in the right-click menu. To rotate with
+the mouse, choose "Rotate with the handles" there.
+
+| Keys | Action |
+|---|---|
+| `Ctrl+Z` / `Ctrl+Y` | Undo / redo |
+| `Ctrl+X` / `Ctrl+C` / `Ctrl+V` | Cut / copy / paste, into another display too |
+| `Ctrl+A` / `Ctrl+D` / `Delete` | Select all / duplicate / delete |
+| `Ctrl+G` / `Ctrl+Shift+G` | Group / ungroup |
+| Arrows, with `Shift` | Move the selection; with `Shift`, further |
+| `Ctrl` + wheel | Zoom |
+| `Ctrl+S` | Save the draft |
+
+**The draft.** "Save draft" keeps the work on the Server, where operators do not see
+it: they still have the published display. A display has one draft for all engineers, so
+the work can go on from another computer. The line above the display says who saved the
+draft and when. If somebody else has saved the draft meanwhile, the web client asks
+whose changes to keep. New displays that nobody has published yet are in the "Windows"
+pane under "Not published yet".
+
+**Publishing.** "Publish" replaces the display for everyone. If the display was changed
+on the Server after the draft was started, the web client says so before publishing.
+
+{: .important }
+> A display an operator already has open does not change by itself: the new one appears
+> when they open it again. Tell the operators about important changes.
+
+"Discard changes…" deletes the draft for everyone, and the published display stays as
+it is.
+
+You cannot yet draw a new shape here, add a symbol from a library, bind a tag, or change
+a text, a colour or a formula: that is done in the
+[Designer]({{ '/en/dev/designer/' | relative_url }}). They share the file: a display
+saved in one editor opens in the other.
+
 ### A value and its quality {#quality}
 
 The tree, "Inspector", tables and events show a value in the same way: the number,
@@ -682,7 +731,7 @@ the entered one.
 * For an administrator: [managing users](#users) and their roles, the password
   policy, [linking external
   accounts]({{ '/en/dev/users/' | relative_url }}#external-accounts), the audit log, configuration export and import.
-* For an engineer and an administrator: object types.
+* For an engineer and an administrator: object types and [editing displays](#display-editor).
 
 ### Managing users {#users}
 
@@ -914,3 +963,5 @@ This work still needs the Client:
 **Engineer and administrator**
 
 * Moving an object to another group in the tree.
+* Drawing new shapes on a display, symbols from libraries, binding tags, text and
+  formatting: these need the Designer.
