@@ -60,8 +60,8 @@ with it.
 1. Turn on the *Connection Point* tool (`Shift+C`).
 2. Hover over a shape — over a shape that will take a point the pointer
    becomes a crosshair.
-3. Click to place a point (snapped to the grid, guides, shape outlines
-   and other points first).
+3. Click to place a point (snapped to the grid, guides, the outline of that
+   shape and other points first).
 4. Turn on *View — Connection Points* to see the points' blue crosses.
 
 Each placement is undone in one step. The drawing tools, the *Connection
@@ -102,8 +102,9 @@ drag.
   the proportions.
 - A corner or side being resized and a line end being dragged snap to another
   shape: to its vertex first or, with no vertex near, to its outline. So do
-  the points placed by the drawing tools and the *Connection Point* tool. A
-  shape inside a group does not snap when resized. The same command,
+  the points placed by the drawing tools. The *Connection Point* tool snaps to
+  the outline of the shape you click only. A shape inside a group does not snap
+  when resized, nor does the end of a line inside a group. The same command,
   *View — Snap to Other Shapes*, turns this off.
 
 Exact position, size and angle are set in
