@@ -75,7 +75,8 @@ from the style), editing the text, or a formula of your own.
 
 A style is a named set of formatting. Assign it to the selected shapes with
 the *Style* list on the *Format* bar. Styles cascade: a value set in the shape
-itself wins over the style, and the style over its parent style.
+itself wins over the style, and the style over its parent style. A style assigned
+to a group is given to every shape inside it as well.
 
 ## Layers {#layers}
 

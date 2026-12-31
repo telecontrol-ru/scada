@@ -78,6 +78,11 @@ a line end lands exactly on another shape's point.
 - **Shift+click** or a **rubber band** adds shapes to the selection.
 - `Ctrl+A` (*Edit — Select All*) selects every shape, `Delete` deletes the
   selected ones.
+- *Edit — Select Same Style* adds every shape of the page that has the same style
+  as a selected one. A group is taken whole, when all it holds has
+  that style.
+- These commands and the rubber band leave out the shapes of hidden and locked
+  layers.
 
 Selection handles: eight squares at the corners and side midpoints; a line
 has its begin, end and two intermediate handles. The first selected shape has
