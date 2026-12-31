@@ -89,7 +89,8 @@ clears them all.
 While the Designer is connected to a Server (*Tools — Connect to
 Server...*), the window shows the schematic with the Server's current
 values: the *Server* column shows each source's value, and the shapes take
-the look it gives them. A typed value replaces the Server's until it is
+the look it gives them. Numbers have as many decimal places as the tag's
+format sets. A typed value replaces the Server's until it is
 cleared — a way to check how the schematic will show an alarm without
 touching the plant. A source the Server does not have is marked "Not on the
 Server"; one it has but has had no value for yet — a signal whose device has
