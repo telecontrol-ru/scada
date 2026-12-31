@@ -151,10 +151,13 @@ runtime hint.
 **Actions**{: #actions} — the commands the Client adds to the shape's context
 menu. *Add command* adds a row and *Remove* removes the selected one. A row has
 a *Menu item*, an *In the Client* mark (without it the Client does not show the
-command) and a *Formula*. The Client runs two kinds of commands:
+command) and a *Formula*. The Client runs these commands:
 
 | Formula | What it does |
 |---|---|
+| `OPENWRITEWIN(GETF("Tag.State.Raw"))` | opens the control window for the object of the tag `State` |
+| `WRITEOPC(GETF("Tag.State.Raw"),1)` | opens the control window too; the value is not written, it is chosen in the window |
+| `ACKOPCEVENT(GETF("Tag.State.Raw"))` | acknowledges the alarms of the object of the tag `State` |
 | `OPENWRITEMANWIN(GETF("Tag.State.Raw"))` | opens manual input for the object of the tag `State` |
 | `OPENDOCUMENT("T1.vds")` | opens another schematic |
 
