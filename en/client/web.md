@@ -235,6 +235,9 @@ The last ten closed windows can be put back with all that was in them: "+" besid
 "Closed windows". The windows of a deleted page are there too. Reloading the page in the
 browser empties the list.
 
+When every window of a page is closed, buttons stand in their place: "Graph", "Table",
+"Summary", "Event Journal" and "Display", and below them the window closed last to reopen.
+
 Each page can be opened in a browser tab or window of its own, for example on another
 monitor: the title of the tab names the page and the Server. If the browser is closed with
 several pages open, the client offers to open them again the next time you sign in: one by
