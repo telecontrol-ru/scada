@@ -165,8 +165,11 @@ the *View* menu.
 | Cell list | every cell set on the selected shape; choose one to load its formula |
 | ✕ or `Esc` | discard the edit and restore the cell's formula |
 | ✓ or `Enter` | write the formula into the cell (undone with `Ctrl+Z`) |
-| `f(x)` | the function list; the chosen one is inserted as `NAME(<arg>)` |
+| `f(x)` | the functions in groups, as under [Functions](#functions); the chosen one is inserted as `NAME(<arg>)` |
 | Formula field | the formula text; `Ctrl+Space` opens the function list |
+
+The parts of a formula are coloured: functions, numbers, strings, tags and
+cell references. A misspelt function name keeps the colour of plain text.
 
 While editing a formula, `Shift`+click a cell in the Properties panel to
 insert a reference to it, e.g. `Pump1!XForm.Width`.
@@ -205,7 +208,7 @@ the formulas read the tag's value.
 
 ### Functions {#functions}
 
-**Core**: `If(cond, then, else)` — *then* if the condition is not 0,
+**Basic**: `If(cond, then, else)` — *then* if the condition is not 0,
 otherwise *else*; `Guard(x)` — returns *x* unchanged (protects it from being
 overwritten); `Min(a, b)`, `Max(a, b)`.
 
@@ -223,16 +226,31 @@ overwritten); `Min(a, b)`, `Max(a, b)`.
 **Hyperbolic**: `Sinh`, `Cosh`, `Tanh`, `Coth`, `Sech`, `Csch` and the inverse
 `Asinh`, `Acosh`, `Atanh`, `Acoth`, `Asech`, `Acsch`.
 
-**Colour**: `RGB(r, g, b)` — a colour from 0–255 components;
+**Color**: `RGB(r, g, b)` — a colour from 0–255 components;
 `GradC(ratio, c1, c2)` — a colour between *c1* and *c2* (ratio 0–1);
 `GradCR(value, c1, c2, low, high)` — a colour by where the value falls in the
 range.
 
-**String**: `Concat(s1, s2, …)`, `Length(s)`, `SubStr(s, pos, len)` (position
+**Text**: `Concat(s1, s2, …)`, `Length(s)`, `SubStr(s, pos, len)` (position
 from 1), `UpperCase(s)`, `LowerCase(s)`, `Pos(substr, s)` (from 1, 0 if not
 found), `Replace(s, old, new)`, `IntToStr(n)`, `StrToInt(s)` and
 `StrToFloat(s)` (0 on error), `Format(fmt, …)` in printf style (`%d`, `%f`,
-`%e`, `%g`, `%s`).
+`%e`, `%g`, `%s`), `Str(x)` — any value as text, `RealToStr(x)` — a number as
+text, `FmtStr(fmt, x)` — one value by a format, e.g. `FmtStr("%.1f kV", 10.52)`
+→ `10.5 kV`.
+
+**Tag** — what is known about a tag's value; the argument is the tag itself,
+e.g. `Quality(Tag.State.Raw)`: `Value` — the value, `Quality` — the quality as
+an OPC code (192 is good), `IsGood` — 1 if the quality is good, otherwise 0,
+`TimeStamp` — the value's time, `Desc` — the description, `EU` — the
+engineering units, `Address` — the address, `GetOPCProp(tag, code)` — the same
+by OPC property code: 2 value, 3 quality, 4 time, 100 units, 101 description.
+The Designer and the Client keep `ValueBool` and `TagChecked` but do not
+compute them.
+
+**Page and cell**: `GetF`, `Pnt`, `Par`, `TextWidth` and `TextHeight` occur in
+existing Vidicon schematics. The Designer keeps them but does not compute them:
+the cell keeps the value the schematic was saved with.
 
 ## Server tags {#server-tags}
 
