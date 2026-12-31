@@ -148,6 +148,16 @@ legend or bring it back, right-click its headings. The tag's name is always ther
 The "Last" column is hidden at first: it has the last value of the period shown,
 which differs from the current one when the graph is moved into the past.
 
+To see the minimum, the maximum and the average over a part of the graph, drag over it
+with the left mouse button held, or sideways with a finger on a phone. The range is
+shaded, and the legend shows the values of each tag for that time. The legend appears
+even when it is hidden. To clear the range, press the cross in the heading of the legend
+or Esc, or use the right-click menu. With the keyboard, select a range with
+the arrow keys while holding Shift.
+
+The value scale stands on the left. To move it to the right, right-click the graph and
+choose "Value axis", then "On the right". The window remembers it.
+
 ### Tiles {#tiles}
 
 The "Tiles" window shows every object of one type side by side, for example every
