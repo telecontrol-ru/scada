@@ -286,8 +286,8 @@ press "Acknowledge selected" in the header of the pane.
 
 In the event journal events are acknowledged in the same way while "Session" is chosen.
 Below the journal you see how many alarms are not acknowledged, and "Acknowledge all"
-acknowledges those the journal shows on all its pages. The ones its filters hide stay
-unacknowledged. In "Historical" mode an event cannot be acknowledged.
+acknowledges those the journal shows on all its pages. An alarm is acknowledged as a
+whole, with all its events. Alarms the filters hide stay unacknowledged. In "Historical" mode an event cannot be acknowledged.
 
 "Acknowledge all" is also in the command palette, whatever window is open.
 
