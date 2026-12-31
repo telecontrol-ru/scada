@@ -192,6 +192,12 @@ object in "Inspector".
 | Some values are unreliable | Some values are bad or uncertain, perhaps ones the tile does not show |
 | No alarms | There are no alarms and every value is good |
 
+To put the tiles together yourself, choose "My own set" instead of a type and drag
+objects from the "Objects" tree. They may be of different types, but each must have
+one: there is no tile for a single tag or a plain group. The values are chosen for
+each type separately. The "×" button removes a tile; the object itself does not
+change. The set is kept with the window.
+
 Another type, and the group whose objects you need, are chosen with the buttons at
 the right of the line of tabs. One window shows at most 100 objects; if there are
 more, choose a group. To keep several types on a page, open another window with
