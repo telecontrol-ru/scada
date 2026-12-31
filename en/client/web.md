@@ -174,16 +174,17 @@ choose "Value axis", then "On the right". The window remembers it.
 
 ### Tiles {#tiles}
 
-The "Tiles" window shows every object of one type side by side, for example every
-pump. Open it through the command search (*Ctrl+K*, *⌘K* on macOS): "Tiles". Then
-choose the object type. An engineer creates the types, see
-[Object types](#object-types).
+The "Tiles" window shows side by side the objects and tags you added to it. Open it
+through the command search (*Ctrl+K*, *⌘K* on macOS): "Tiles". Then drag objects into
+it from the "Objects" tree, or select an object in the tree and press "+" ("Add the
+selected object") at the right of the line of tabs.
 
-A tile has the name of the object, its state and its first six values. Choose
-which values it shows with the "Values on a tile" button at the right of the line of
-tabs; the choice is kept with this window. "Show all values" at the bottom of the
-window opens the rest. Clicking a tile shows the
-object in "Inspector".
+The tile of an object has its name, its state and the first six values of its tags. A
+group also shows the tags of the groups inside it, with the name of the group before
+the name of the tag. The tile of a single tag has its value. Choose which values are
+shown with the "Values on a tile" button: objects of one [type](#object-types) share
+the choice, any other object has its own. "Show all values" at the bottom of the window
+opens the rest. Clicking a tile shows the object in "Inspector".
 
 | State | What it means |
 |---|---|
@@ -192,17 +193,14 @@ object in "Inspector".
 | Some values are unreliable | Some values are bad or uncertain, perhaps ones the tile does not show |
 | No alarms | There are no alarms and every value is good |
 
-To put the tiles together yourself, choose "My own set" instead of a type and drag
-objects from the "Objects" tree. They may be of different types, but each must have
-one: there is no tile for a single tag or a plain group. The values are chosen for
-each type separately. The "×" button removes a tile; the object itself does not
-change. The set is kept with the window.
+The "×" button removes a tile; the object itself does not change. The set of tiles and
+the chosen values are kept with the window. One window can have at most 100 tiles, and
+one object at most 500 tags; from a large group, add the groups inside it. To keep
+several sets on a page, open another window with the "New tiles window" command.
 
-Another type, and the group whose objects you need, are chosen with the buttons at
-the right of the line of tabs. One window shows at most 100 objects; if there are
-more, choose a group. To keep several types on a page, open another window with
-the "New tiles window" command. A new object appears in the window by itself,
-within a minute or two.
+The window used to show every object of a chosen type. A window saved then opens with
+the same objects. After its first change it keeps that set, and new objects of the type
+no longer appear in it by themselves.
 
 ### Displays {#display}
 
