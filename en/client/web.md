@@ -222,6 +222,12 @@ The tree, "Inspector", tables and events show a value in the same way: the numbe
 its unit and a quality mark. The unit is grey and smaller. A tag that has no unit set
 shows the bare number.
 
+A unit has two names, a Russian and an English one: “кВт” and “kW”. The web client
+shows the one that fits the language of the interface. An administrator enters them in
+the "Properties" window of the tag, in the fields "Engineering units (Russian)" and
+"Engineering units (English)". Without an English name, the Russian one is shown in both
+languages.
+
 | Mark | What it means |
 |---|---|
 | Green circle | Good |
@@ -590,7 +596,7 @@ the "Engineering" mode of the activity bar, which shows them as a tree.
    “Pump”. The tab “Type: Pump” opens.
 2. In “Structure”, enter the name of a variable, for example “Current”, and press
    “Add variable”. On the right, set its kind (analog or discrete), its source,
-   engineering units, limits and other settings. Every object of the type gets a
+   engineering units in two languages, limits and other settings. Every object of the type gets a
    tag from each variable.
 3. Press “Check and apply”, read what will change, and press “Apply”.
 4. In the "Objects" pane, open the menu of a group and choose “Create by type…”.
