@@ -939,14 +939,17 @@ device commands as well.
 
 ## Files panel
 
-The files panel provides access to Modus schematic files stored on the
-Server:
+The files panel provides access to Modus and Vidicon schematic files stored on
+the Server:
 
 ![]({{ '/img/files-en.png' | relative_url }})
 
 Files can be organized into folders. The context menu supports creating
 folders, uploading files, deleting entries, and renaming files or
 folders through the `Properties` command.
+
+More, including the copies kept on the workstation, is in
+[Files]({{ '/en/client/files/' | relative_url }}).
 
 ## Main views
 

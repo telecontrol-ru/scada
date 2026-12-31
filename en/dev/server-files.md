@@ -21,6 +21,10 @@ multiple nested folders (see below for creating one). Double-clicking a
 selected schematic file opens
 it in the Client.
 
+How the Client downloads files, where it keeps their copies, and how to replace,
+rename or delete a file is described in
+[Files]({{ '/en/client/files/' | relative_url }}).
+
 ## Uploading a display to the Server
 
 1. Open the `Files` window (`More -> Files`).
@@ -44,6 +48,7 @@ described above. A 2.5.7 Server's schematic files are carried over when the
 site moves to the hosted Server, which is arranged with Telecontrol (see
 [Server 2.5.7 and on-site installations]({{ '/en/server/' | relative_url }}#legacy)).
 
-With this arrangement, changing a schematic file once on the Server is
-enough for the updated version to become available to all Clients
-connected to that Server.
+A file has to be replaced only once, on the Server: Clients download it when they
+open the schematic. A schematic that is open at that moment has to be closed and
+opened again (see
+[Getting the new version of a schematic]({{ '/en/client/files/' | relative_url }}#refresh)).

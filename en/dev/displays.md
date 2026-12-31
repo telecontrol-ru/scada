@@ -56,10 +56,8 @@ A finished display can be placed in one of two ways:
 * copy the file to the displays folder on every client workstation: on
   Windows `%ProgramData%\Telecontrol\SCADA Client`, on macOS
   `~/Library/Application Support/Telecontrol/SCADA Client` (in the user's home
-  folder). The Client opens that folder with the main-menu command
-  `Settings -> Open Displays Folder` (Russian UI: «Настройки — Открыть папку
-  мнемосхем»), which is available while at least one window is open in the
-  Client;
+  folder). The Client's `Open Displays Folder` action (Russian UI: «Открыть папку
+  мнемосхем») opens it: `Settings -> Settings... -> Displays`;
 * upload the file once to the Server, which then serves it to every Client —
   see [Server files]({{ '/en/dev/server-files/' | relative_url }}).
 

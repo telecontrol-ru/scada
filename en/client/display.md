@@ -188,8 +188,8 @@ Inspector.
 From release 2.6.11 the Client also opens Vidicon schematics (`.vds`) when it
 is connected to another vendor's OPC UA server. Such a server has no SCADA
 Server file store, so the schematic is not uploaded to it but copied into the
-workstation's displays folder. The *Settings → Open Displays Folder* command
-opens that folder; on Windows it is `C:\ProgramData\Telecontrol\SCADA Client`,
+workstation's displays folder. The *Open Displays Folder* action (*Settings →
+Settings... → Displays*) opens that folder; on Windows it is `C:\ProgramData\Telecontrol\SCADA Client`,
 on macOS `~/Library/Application Support/Telecontrol/SCADA Client` in the user's
 home folder. Put the file directly in that folder, not in a subfolder. The
 schematic appears in the **Display** menu at the next sign-in to the Client.
