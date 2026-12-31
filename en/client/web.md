@@ -274,9 +274,15 @@ Any element can be framed, but one that is not bound to a tag has nothing to sho
 opens the menu the tag has in "Objects".
 
 On a Vidicon display the menu also has, at its top, the items the display itself
-gives the element: manual input and links to other displays. A link set for a click
-opens when the element is clicked. Control, acknowledgement and channel selection
-items of the display are not shown.
+gives the element: control, manual input, acknowledgement and links to other
+displays. They open the ordinary windows, with the same rights and checks. An action
+set for a click is done when the element is clicked. An item is unavailable when its
+tag is not found on the server, or the object has nothing to acknowledge.
+
+A display writes nothing to an object by itself. Where an item wrote a value at once
+in Vidicon, it opens the control window here, and the value is chosen in that window.
+Items that select a channel, write a tag's properties or write several values at once
+are not shown.
 
 One click on a display's name opens it in a temporary tab: the next display opened
 that way takes its place. The name of such a tab is in italics. To keep a display in

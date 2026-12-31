@@ -177,10 +177,18 @@ acknowledgement then apply to no object — not to the one selected before
 either.
 
 Right-clicking a shape of a Vidicon schematic opens a menu. At its top are the
-items the schematic itself gives the shape: *manual input* opens the object's
-ordinary manual input window, with the same rights and checks, and a link opens
-another schematic. Control, acknowledgement and channel selection items of the
-schematic are not shown. The menu items and links need the next build of the
+items the schematic itself gives the shape: control and manual input open the
+object's ordinary window, with the same rights and checks, acknowledgement
+acknowledges the object's alarms, and a link opens another schematic. A click on
+the shape does the same where the schematic sets it. An item is unavailable when
+its tag is not found on the server, or the object has nothing to acknowledge.
+
+A schematic writes nothing to an object by itself. Where an item wrote a value at
+once in Vidicon, it opens the control window here, and the value is chosen in that
+window. Items that select a channel, write a tag's properties or write several
+values at once are not shown.
+
+The menu items and links need the next build of the
 display module — see [A display module from an earlier build](#old-runtime). Modus
 schematics have no context menu in version 2.6.
 
