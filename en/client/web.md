@@ -209,8 +209,7 @@ shows the bare number.
 | Empty circle with "?" | Bad |
 | Dashed circle | No value received yet |
 
-Point at the mark to read it in words. Sheets mark the quality in another way:
-"#BAD" before a bad value and "~" before an uncertain one.
+Point at the mark to read it in words.
 
 ### Table {#table}
 
@@ -242,6 +241,20 @@ A time of today is shown without the date. Point at a time to see the full date.
 For an administrator, "Element Properties" in the menu of a row opens the
 "Configuration" window with the parameters of every element of the group the tag is
 in.
+
+### Sheet {#sheet}
+
+A sheet is a table of free cells, for a shift summary for example. Open it through
+the command search: "New Custom Table". Type text into a cell, or drag a tag to it
+from the "Objects" tree. A cell with a tag shows its current value and the quality
+mark.
+
+When you drag an object with several tags, its tags go down the column from that
+cell, up to 100. The rows that are missing are added.
+
+A drag never replaces what a cell holds. If there are not enough empty cells,
+nothing changes on the sheet, and a line above it says why. To empty a cell,
+double-click it, delete the contents and press *Enter*.
 
 ### Favorites {#favorites}
 
