@@ -626,7 +626,10 @@ why.
   the right edge, and a click on the stripe brings it back. The tab carries the name of
   the device. It remembers the device and whether the frame is folded: open the page
   again, and it is as you left it. Tags and
-  folders do not have this command.
+  folders do not have this command. The "For a period" mode reads the log of the device
+  from the archive in place of the current exchange. "Frame trace" asks the Server to
+  record the frames themselves while it is on; the status bar tells whose frames are
+  captured. The log can be saved to a file, exported to CSV and printed.
 * **Commands to a device**: "Poll device", "Synchronize clock", "Disable" and "Enable".
   They are in the right-click menu, in "Inspector" and in the command palette. The web
   client asks before it disables a device: the data of a disabled one is not updated, and
@@ -657,9 +660,12 @@ why.
   changes it.
 * **Device metrics** is a table of all devices: how many messages were received and how
   many times the connection was made again. Open it with the Device metrics command in
-  the command search.
+  the command search. "Metrics" in the right-click menu of a device, or "All metrics" in
+  "Inspector", shows every variable of that one device.
 * **Protocol debugger** shows the web client's requests to the Server and the replies. It
-  helps to find faults and is open only to an engineer and an administrator.
+  helps to find faults and is open only to an engineer and an administrator. Each request
+  tells whether it is done and how long it took. "Save trace" writes the messages shown
+  to a file.
 
 ### Creating and deleting objects {#edit-objects}
 
@@ -714,6 +720,11 @@ device, then the name of the signal in it. In place of a device you can give a f
 **The transport of a link** is how it reaches the device: TCP or UDP, as a client or a
 server, or a serial port. Give the address and the port; for a serial port, its name, speed
 and the other settings. "Default" leaves the choice to the Server.
+
+**The address map and the limits.** An IEC 60870 or a MODBUS device has the "Address map" tab
+in the "Parameters" window: which tag stands behind each address, and which addresses are
+taken twice. The "Limits" tab shows the limits of all the analog tags of a device or a
+group. Both are read-only.
 
 **The look of the table.** A click on a heading sorts the rows, the edge of a heading sets
 the width of the column, and the right-click menu moves and hides columns. The look is kept
@@ -796,6 +807,4 @@ This work still needs the Client:
 
 **Engineer and administrator**
 
-* Creating discrete objects, communication links and IEC 61850 devices; choosing
-  the input and control channel; setting up the transport.
-* Copying, pasting, moving and deleting objects in the tree.
+* Copying, pasting and moving objects in the tree.
