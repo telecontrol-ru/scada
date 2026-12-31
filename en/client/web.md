@@ -500,6 +500,12 @@ The date stands over the events of each day, and a row holds only the time with 
 milliseconds. Point at the time to see the full date. The event journal and the audit
 log are laid out in the same way.
 
+The "State" column says how the alarm stands now: "Active, unacknowledged", "Active,
+acknowledged", "Returned to normal, unacknowledged" (the cause is gone, but nobody has
+acknowledged the alarm) or "Returned to normal". All the events of one alarm show the same
+state. An event that belongs to no alarm says "Event". In the "Historical" mode of the
+event journal the column shows the state recorded with the event.
+
 Click the header of a column to sort the events by it, and again for the reverse order.
 When they are not sorted by time, a row shows the full date. Drag the right edge of a
 header to set the width. Right-click a header for a menu that moves the column, hides
