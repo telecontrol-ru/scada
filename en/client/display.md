@@ -152,8 +152,10 @@ What a click does depends on the kind of schematic.
   click on a shape bound to an object selects that object — its commands are
   in the **Item** menu, and the Inspector shows its value. A click with
   *Ctrl* held (*Cmd* ⌘ on macOS) adds the shape to the selection; the
-  Inspector then lists the selected objects with their values. A
-  double-click does nothing: acknowledge events in the event panel. To have
+  Inspector then lists the selected objects with their values. When the
+  schematic gives a shape a link, a click or a double-click on the shape opens
+  the schematic the link names. A double-click does not acknowledge events: do
+  that in the event panel. To have
   the event panel show only the schematic's objects' events, choose *This
   view's events* in it. From Client 2.6.12 there are no "Measurements" and
   "Recent events" panels under the schematic: the Inspector and that event
@@ -169,9 +171,15 @@ schematic, clears the selection: the **Item** menu commands, the Inspector and
 acknowledgement then apply to no object — not to the one selected before
 either.
 
-A schematic has no context menu in version 2.6: right-clicking a shape opens
-no menu. To command
-an object from a schematic, click the shape, then choose the command in the
+Right-clicking a shape of a Vidicon schematic opens a menu. At its top are the
+items the schematic itself gives the shape: *manual input* opens the object's
+ordinary manual input window, with the same rights and checks, and a link opens
+another schematic. Control, acknowledgement and channel selection items of the
+schematic are not shown. The menu items and links need the next build of the
+display module — see [A display module from an earlier build](#old-runtime). Modus
+schematics have no context menu in version 2.6.
+
+To command an object from a schematic, click the shape, then choose the command in the
 **Item** menu («Сигнал») or press *Control…* («Управление…») in the
 Inspector.
 

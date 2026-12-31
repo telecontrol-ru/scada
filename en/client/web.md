@@ -227,6 +227,11 @@ Any element can be framed, but one that is not bound to a tag has nothing to sho
 "Inspector". A click on an empty place drops the selection. Right-clicking an element
 opens the menu the tag has in "Objects".
 
+On a Vidicon display the menu also has, at its top, the items the display itself
+gives the element: manual input and links to other displays. A link set for a click
+opens when the element is clicked. Control, acknowledgement and channel selection
+items of the display are not shown.
+
 One click on a display's name opens it in a temporary tab: the next display opened
 that way takes its place. The name of such a tab is in italics. To keep a display in
 a tab of its own, double-click its name or the tab. That way several displays can be
@@ -711,7 +716,7 @@ This work still needs the Client:
 
 * The alarm's state in words ("active", "acknowledged").
 * Zooming Vidicon and Modus displays, and following links
-  between displays.
+  on Modus displays.
 
 **Manager**
 
