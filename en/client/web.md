@@ -553,9 +553,9 @@ why.
 * **Commands to a device**: "Poll device", "Synchronize clock", "Disable" and "Enable".
   They are in the right-click menu, in "Inspector" and in the command palette. The web
   client asks before it disables a device: the data of a disabled one is not updated, and
-  nothing can be controlled through it. On a phone every command asks. The status bar and
-  the "Events" pane tell how a command ended. You need the Control or the Configure
-  right.
+  nothing can be controlled through it. On a phone every command asks. The status bar tells
+  for half a minute how a command ended, and the "Events" pane for longer. A link can only
+  be disabled and enabled. You need the Control or the Configure right.
 * **Retransmission** shows which tags the Server sends to an IEC 60870 or a MODBUS
   device and at which addresses. The tree shows only the device itself: right-click it and
   choose "Retransmission table". A link does not have this command. The tab carries the
