@@ -801,19 +801,10 @@ stay in the event journal.
 
 ### Databases {#historical-db}
 
-The Databases window lists the history databases configured on the server and,
-for each, its state: Depth (days) — how long values are kept, Items — how many
-objects write into it, Written values, Write queue, Write latency (µs), and how
-long event and value cleanup take. A growing write queue means the database is
-not keeping up with the incoming data.
-
-![The Databases window]({{ '/img/admin-historical-dbs-en.png' | relative_url }})
-
-*The Databases window with three archives; the first columns are in view, the rest are to the right.*
-
-Object and device parameters point at these databases: an object's value
-archive and a device's event archive are chosen from this list. Telecontrol
-looks after storing the databases themselves on the hosted Server.
+The Databases window lists the Server's archives: how long each keeps its data, how
+many objects write to it and how many values have been written. The columns, and how
+to check that an archive works, are described in
+[The Databases window]({{ '/en/dev/databases/' | relative_url }}).
 
 ### Formats {#ts-formats}
 

@@ -52,7 +52,8 @@ See [Displays]({{ '/en/dev/displays/' | relative_url }}).
 
 ## Archiving
 
-See [Archiving]({{ '/en/dev/history/' | relative_url }}).
+See [Archiving]({{ '/en/dev/history/' | relative_url }}) and
+[The Databases window]({{ '/en/dev/databases/' | relative_url }}).
 
 ## Configuration export and import {#excel-cfg}
 

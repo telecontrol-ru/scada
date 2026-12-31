@@ -124,6 +124,9 @@
 - ru: /dev/history/
   en: /en/dev/history/
 
+- ru: /dev/databases/
+  en: /en/dev/databases/
+
 - ru: /dev/server-files/
   en: /en/dev/server-files/
 

@@ -52,7 +52,8 @@ permalink: /development/
 
 ## Архивирование
 
-Смотрите [Архивирование]({{ '/dev/history/' | relative_url }}).
+Смотрите [Архивирование]({{ '/dev/history/' | relative_url }}) и
+[Окно «Базы данных»]({{ '/dev/databases/' | relative_url }}).
 
 ## Экспорт и импорт конфигурации {#excel-cfg}
 

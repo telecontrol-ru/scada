@@ -37,7 +37,7 @@ archiving of its objects' values resumes by itself, usually within a minute;
 
 Archives are listed in the `More -> Databases` window (or the *Databases*
 section of the *Administration* mode). Each shows its retention depth and its
-write state — see [Databases]({{ '/en/client/workbench/' | relative_url }}#historical-db).
+write state — see [The Databases window]({{ '/en/dev/databases/' | relative_url }}).
 
 There is always a system archive, shown as «Системная база данных»: it keeps
 every Server event for 30 days, and cannot be changed or deleted.
