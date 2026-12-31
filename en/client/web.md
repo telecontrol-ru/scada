@@ -320,7 +320,8 @@ this computer only:
   notification is silent unless the alarm tone is on. Notifications are not
   available on a phone, or at an address without https.
 - **"Speak on Alarm"** — one sentence aloud when an unacknowledged critical alarm
-  appears, or when there are too many alarms.
+  appears, or when there are too many alarms. Like the tone, it is heard only
+  after the first click on the page.
 
 For past events, use the event journal: choose "Historical" with the "Events" button in
 the line of tabs, then the period, the severity and the source; the search is beside
