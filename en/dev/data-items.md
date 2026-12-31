@@ -49,7 +49,7 @@ Object configuration is edited through either `Properties` for a single
 object or `Element Properties` for an object group. In the Properties window
 changed values are written only by Apply; closing the window, switching the page
 or signing out with unapplied changes asks whether to apply them since Client 2.6.8, while Clients 2.6.0–2.6.4
-discarded them without asking (see [Properties]({{ '/en/development/' | relative_url }})).
+discarded them without asking (see [Properties]({{ '/en/dev/properties/' | relative_url }})).
 
 ![]({{ '/img/menu-parameters-en.png' | relative_url }})
 
@@ -234,10 +234,9 @@ window:
 ![]({{ '/img/ti-parameters-en.png' | relative_url }})
 
 {: .note }
-> The Properties window is split into tabs in Russian alphabetical order (on
-> a data item the first is Архивирование, Archiving, then Атрибуты,
-> Attributes). The device and channel fields are on the Каналы (Channels)
-> tab, grouped in sections, and are labelled differently from the names used
+> The Properties window is split into tabs in alphabetical order (on a data
+> item the first is Archiving, «Архивирование», then Attributes, «Атрибуты»).
+> The device and channel fields are on the Channels («Каналы») tab, grouped in sections, and are labelled differently from the names used
 > below:
 >
 > | Section in the window (Russian UI) | Field label in the window | Field in this manual |
@@ -252,7 +251,7 @@ window:
 > The same fields can also be set in the group's
 > <a href="{{ '/en/development/' | relative_url }}">Element Properties</a>
 > table, in the columns of the same names. Client 2.6.8 has no such sections
-> on the Каналы (Channels) tab and sets these fields only in the Element
+> on the Channels tab and sets these fields only in the Element
 > Properties table.
 
 The main parameter groups are:

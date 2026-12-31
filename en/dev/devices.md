@@ -51,7 +51,7 @@ model default for that property is Yes, so check it after creating. The
 
 To edit an element's parameters, open the element context menu and
 choose `Properties`. Changed values are written only by Apply (see
-[Properties]({{ '/en/development/' | relative_url }})); in the steps below,
+[Properties]({{ '/en/dev/properties/' | relative_url }})); in the steps below,
 "set in its properties" always means: change the fields and click Apply.
 
 ### Alarm on communication loss {#communication-alarm}
