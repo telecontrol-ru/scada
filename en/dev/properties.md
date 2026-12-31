@@ -43,7 +43,7 @@ parameters.
 | Filtering | Aperture and dead zone |
 | Limits | The limits of an analog object |
 | Misc | Parameters that belong to no other group |
-| Simulation | The Simulation flag and the Simulation signal |
+| Simulation | The Simulation flag and the Simulation signal ([Simulated signals]({{ '/en/dev/simulation/' | relative_url }})) |
 
 Each object parameter is described in
 [Data items]({{ '/en/dev/data-items/' | relative_url }}), and the parameters of

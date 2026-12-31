@@ -823,15 +823,10 @@ discrete object. The fields of a format and how to assign one are described in
 
 ### Simulated signals {#simulation-items}
 
-The Simulated signals window lists the signals the server generates itself,
-with no device involved. Each carries a Type — the waveform — a Period (ms), a
-Phase (ms) and an Update interval (ms) saying how often a new value is
-produced. Simulated signals are used for commissioning and training: they let
-displays, graphs and alarms be exercised before any equipment is connected.
-
-![The Simulated signals window]({{ '/img/admin-simulation-en.png' | relative_url }})
-
-*The Simulated signals window: each signal's waveform, period, phase and update interval.*
+The Simulated Signals window lists the signals the Server generates itself, with no
+device involved, for commissioning and training. The waveforms and how to switch
+simulation on are described in
+[Simulated signals]({{ '/en/dev/simulation/' | relative_url }}).
 
 ## Nodes {#nodes}
 

@@ -42,8 +42,9 @@ permalink: /development/
 
 ## Конфигурирование объектов данных
 
-Смотрите [Конфигурирование объектов данных]({{ '/dev/data-items/' | relative_url }})
-и [Форматы дискретных сигналов]({{ '/dev/formats/' | relative_url }}).
+Смотрите [Конфигурирование объектов данных]({{ '/dev/data-items/' | relative_url }}),
+[Форматы дискретных сигналов]({{ '/dev/formats/' | relative_url }}) и
+[Имитационные сигналы]({{ '/dev/simulation/' | relative_url }}).
 
 ## Электронные схемы
 

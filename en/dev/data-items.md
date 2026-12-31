@@ -535,8 +535,8 @@ effect.
 
 Signals are created in the Simulated signals window (<code>More -&gt; Simulated
 signals</code>) with <code>Create -&gt; Simulation signal</code>. A signal has a Type — the
-waveform (default: random; also ramp, step, sine or cosine) —
-Period, ms (60000), Phase, ms (0) and Update, ms (1000). See also
-<a href="{{ '/en/client/workbench/' | relative_url }}#simulation-items">Simulated signals</a>.</dd>
+waveform (default: random; also sawtooth, step, sine or cosine) —
+Period, ms (60000), Phase, ms (0) and Update, ms (1000). What each
+waveform does is described in <a href="{{ '/en/dev/simulation/' | relative_url }}">Simulated signals</a>.</dd>
 
 </dl>
