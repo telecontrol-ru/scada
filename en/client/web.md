@@ -280,6 +280,20 @@ all" acknowledges all of them, or with "Active" or "This window's events" chosen
 that are shown. For more than one it asks first. The event is acknowledged on the
 Server, for every workstation.
 
+To acknowledge several events, select their rows: a click with *Ctrl* (*⌘* on macOS)
+adds a row or takes it away, a click with *Shift* selects all the rows between. Then
+press "Acknowledge selected" in the header of the pane.
+
+In the event journal events are acknowledged in the same way while "Session" is chosen.
+Below the journal you see how many alarms are not acknowledged, and "Acknowledge all"
+acknowledges those the journal shows on all its pages. The ones its filters hide stay
+unacknowledged. In "Historical" mode an event cannot be acknowledged.
+
+"Acknowledge all" is also in the command palette, whatever window is open.
+
+If the account has neither the Control nor the Configure right, the commands are shown
+but not available, and the reason is given beside them.
+
 The alarms of one object can also be acknowledged where the object is shown:
 "Acknowledge alarms" is in the right-click menu of an object in the tree, on a display
 and in a table row, and also in the command palette. The menu has it only while the
@@ -519,7 +533,6 @@ This work still needs the Client:
 **Operator**
 
 
-* Acknowledging from the journal, or several selected events at once.
 * The alarm's state in words ("active", "acknowledged"), and grouping of repeats
   in an alarm flood.
 * Zooming Vidicon and Modus displays, and following links
