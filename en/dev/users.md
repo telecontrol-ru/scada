@@ -206,6 +206,65 @@ migrated from version 2.5, keep their rights: on its first start the server
 converts their former Permissions value, once, into membership of `Operator` and
 `ConfigureAdmin`. The `root` account keeps full rights regardless of roles.
 
+## Windows and commands by right {#permission-matrix}
+
+The tables describe the desktop Client. What the
+[web client]({{ '/en/client/web/' | relative_url }}) lets each user do is
+described on its page. Level 3 (Administrator) holds both rights, so everything
+listed is available to it.
+
+### Windows
+
+| Window | No rights (level 0) | Control (level 2) | Configure (level 1) |
+|:---|:---:|:---:|:---:|
+| Objects, Hardware, Files, Portfolio, Favorites | Yes | Yes | Yes |
+| Displays, graphs, tables, summaries, data | Yes | Yes | Yes |
+| Events, Event Journal | Yes | Yes | Yes |
+| Device watch and metrics | Yes | Yes | Yes |
+| Reports | view only | view only | Yes |
+| Properties, Element Properties, Transmission Table | No | No | Yes |
+| Nodes | No | No | Yes |
+| Administration: Users, Roles, Password policy, Audit log, Databases, Formats, Simulated Signals | No | No | Yes |
+
+### Commands
+
+| Command | No rights (level 0) | Control (level 2) | Configure (level 1) |
+|:---|:---:|:---:|:---:|
+| *Change Password...* (your own) | Yes | Yes | Yes |
+| *Acknowledge*, *Acknowledge All* | No | Yes | Yes |
+| *Control...*, *Manual Input...*, *Unlock*, *Limits...* | No | Yes | No |
+| *Enable*, *Disable* a device | No | Yes | Yes |
+| *Poll Device*, *Synchronize Clock*, the *Reconnect now* button | No | Yes | Yes |
+| *Run Now* (a report) | No | Yes | Yes |
+| *Save as Report...* (in a summary) | No | No | Yes |
+| *Create*, *Copy*, *Paste*, *Delete* objects and devices | No | No | Yes |
+| *Edit* a custom table | No | No | Yes |
+| *Export Configuration...*, *Import Configuration...* | No | No | Yes |
+| *Set Password...*, *Roles...*, *Enable Account*, *Disable Account* | No | No | Yes |
+| Switching off the *Control Confirmation* setting | No | No | Yes |
+
+### What a user without the right sees
+
+* **Windows and menu items are hidden.** The section rail has no Nodes,
+  Administration or Users button, and the *More* menu has no Nodes, Formats,
+  Simulated Signals, Users or Databases item and no configuration export or
+  import.
+* **Commands for the selected object are missing** from the context menu and the
+  *Item* menu. The Inspector gives the reason control is unavailable:
+  "Controlling requires the Control privilege".
+* **A few commands are shown but unavailable:** *Acknowledge* and *Acknowledge
+  All*, *Edit* in a custom table, and the *Control Confirmation* switch in the
+  settings. Any user can acknowledge the Client's own messages.
+* ***Create -> File* and *Create -> Folder* in the files panel are shown to
+  everyone.** Without the Configure right the Server refuses them.
+* **A window on a page saved under wider rights does not open**; the page's
+  other windows open as usual.
+
+The Server checks the right as well, so another program cannot get round the
+restriction. If a command you need for your work is missing, ask the
+administrator: they assign the [role](#assign-roles), and it takes effect at the
+next sign-in.
+
 ## Roles {#roles}
 
 The roles the server grants a session:

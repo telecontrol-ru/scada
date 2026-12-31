@@ -64,7 +64,7 @@ of the connection it is polled over ("Connection state", «Состояние
 соединения») and a "Reconnect now" («Переподключить сейчас») button, which
 drops and re-establishes the connection. The link is shared by every device
 on it, so reconnecting interrupts the exchange with all of them. The button is
-available to an account with the control right; with a version 2.5.7 Server
+available to an account with the Control or the Configure right; with a version 2.5.7 Server
 neither the link rows nor the button are shown. The "Link down" («Нет связи») banner at
 the top of the panel is about the device itself, and the line under it says
 where the break is: "link is up; the device does not answer" or "the link is
@@ -288,7 +288,9 @@ does not apply to the current selection.
 
 Commands that are unavailable outright (without the Control privilege, for
 example) are not listed in the menu at all; for a selected object the
-[Inspector](#inspector) shows that reason instead.
+[Inspector](#inspector) shows that reason instead. The right each window and
+command needs is listed in
+[Windows and commands by right]({{ '/en/dev/users/' | relative_url }}#permission-matrix).
 
 ## Signing in {#login}
 
@@ -708,7 +710,8 @@ all, rather than shown and disabled.
 
 Its explorer lists the administrative windows: Users, Roles, Password policy,
 Audit log, Databases, Formats, Simulated Signals. A window missing from the installation, or one this session may not open,
-is not offered.
+is not offered. What each right opens is listed in
+[Windows and commands by right]({{ '/en/dev/users/' | relative_url }}#permission-matrix).
 
 ![The Administration explorer]({{ '/img/administration-explorer-en.png' | relative_url }})
 

@@ -374,7 +374,9 @@ To allow automatic sign-in again, delete the value or the file.
 
 The commands for the selected object or device are in its context menu (right
 mouse button) and in the **Item** menu. A command that does not apply to
-the selection is greyed out, and hovering it shows why.
+the selection is greyed out, and hovering it shows why. Commands the account has
+no right to are not in the menu; see
+[Windows and commands by right]({{ '/en/dev/users/' | relative_url }}#permission-matrix).
 
 *Copy*, *Paste* and *Delete* also run from the keyboard: *Ctrl+C*, *Ctrl+V*
 and *Delete* (*⌘C* and *⌘V* on macOS). *Delete* asks for confirmation from the
