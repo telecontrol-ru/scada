@@ -51,6 +51,8 @@ sign in again at the shift handover.
 For the same reason, do not turn on automatic sign-in on a computer that several
 people use.
 
+"Cancel" stops a connection or a sign-in under way.
+
 After several wrong passwords in a row, signing in is closed for 15 minutes, and
 for longer if it happens again. If somebody on another network is guessing your
 password, you can still sign in from a browser you have used lately. If you forgot your
@@ -152,6 +154,20 @@ with [a display](#display). The web client shows text, CSV tables, HTML and PDF.
 Nothing in an HTML report runs or is loaded from the network, so pictures it links to
 are not shown. A report in another format, such as DOCX or XLSX, can be downloaded: with
 the button in the line of tabs or with "Download" in the right-click menu.
+
+### Files on the server {#files}
+
+In the "Files" pane an engineer and an administrator see the folders and files of the
+server. A report, a display and a saved window (a `.workplace` file of the desktop
+Client) open with a click; any other file is downloaded. A file that opens can be
+downloaded too, with "Download" in its menu.
+
+- **Create a folder** and **add a file** from this computer: with the buttons at the top of
+  the pane, or, inside a folder, with the commands of its menu. If there is a file of that
+  name already, the client asks whether to replace it. The size of a file is limited; when
+  it is larger than the server takes, the client names the limit.
+- **Rename** and **delete**: with the commands in the menu of the file or the folder. A
+  folder is deleted with everything in it and cannot be brought back.
 
 To open an object, select it in the tree and right-click for the menu: "Graph",
 "Table", "Data", "Summary". Two more commands add the object to the graph or
