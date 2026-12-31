@@ -83,7 +83,8 @@ The menu bar provides these main groups of commands:
 * **Help**: open online documentation or show client version. A client
   started with the command-line option `--debug` also has *Debugger* and
   *Debug Information* here; see
-  [Debugger]({{ '/en/client/debugger/' | relative_url }})
+  [Debugger]({{ '/en/client/debugger/' | relative_url }}) and
+  [Command-line options]({{ '/en/client/command-line/' | relative_url }})
 
 The settings screen groups the settings into categories:
 

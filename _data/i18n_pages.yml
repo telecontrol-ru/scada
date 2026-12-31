@@ -49,6 +49,9 @@
 - ru: /client/debugger/
   en: /en/client/debugger/
 
+- ru: /client/command-line/
+  en: /en/client/command-line/
+
 - ru: /client/export/
   en: /en/client/export/
 

@@ -21,7 +21,9 @@ that.
 
 The debugger exists only in a Client started with the command-line option
 `--debug` (for example, added after the program path in the Client
-shortcut's properties). In a normal start its menu items are absent.
+shortcut's properties). In a normal start its menu items are absent. Adding an
+option, and the other options, are described in
+[Command-line options]({{ '/en/client/command-line/' | relative_url }}).
 
 In a Client started with `--debug`, the **Help** menu gains two items:
 
