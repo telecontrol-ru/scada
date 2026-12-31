@@ -637,7 +637,13 @@ why.
   the tab remembers it. The table shows the tag, its current value with the quality mark,
   the address and the status: "Normal", "Duplicate address" when another rule takes
   the same address, or "Tag not found" when the Server has no such tag. Everybody
-  can see the table, and an administrator changes it. To set the other parameters of a
+  can see the table, and an administrator changes it. While the table is open, the tags in
+  the "Objects" tree have checkboxes: tick a tag and it gets a rule with the next free
+  address, untick it and the rules of the tag are deleted. To delete several rules, select
+  the rows with Ctrl or Shift and press Delete. Another way is to select tags in the tree
+  and choose "Create retransmission rules…" in the right-click menu: there you set the
+  device, the first address and the step, and the tags already sent to that device are left
+  out. To set the other parameters of a
   rule, such as the value format of a MODBUS one, select it and press "Rule properties…"
   in "Inspector".
 * **Analog signal formats** (in "Engineering") is the shared list of formats: a name and
@@ -662,6 +668,14 @@ simulated signals and history databases take objects of their own; an IEC 61850 
 takes a report control block. If nothing can be created in the object you chose, the web
 client takes the nearest group above it. The new object appears selected in the tree, and
 an administrator gets its "Parameters" at once.
+
+**Create a series of signals.** In the same window press "Series of signals…", or select a
+group and find "Multiple create…" with the command search. Give a name with a
+number in it, for example `Breaker {nn}`, the first number, the step and the count, at most
+1000. For the signals to have a source at once, choose an IEC 60870 or a MODBUS device and
+give the first address and the address step. The table shows every signal beforehand. Those
+whose name or NodeId is taken are left out. If some signals could not be created, the window
+stays open and says why: press "Create" again and only the missing ones are created.
 
 **Create signals from device data**, for example "the device is online". In the same
 window press "From device data…", choose the device or the link and tick its variables.
