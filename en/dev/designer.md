@@ -111,8 +111,10 @@ change the page orientation, zoom and printer before printing.
 *Export...* saves the schematic's page as a picture for documentation or
 mail: *PNG* is a bitmap the size of the page (the schematic at 100%), or two
 or four times as large for print and high-resolution screens; *PDF* is a
-document whose lines and text stay vector and stay sharp when enlarged. The
-schematic is exported the way it prints: shapes on non-printing layers are
+document whose lines and text stay vector and stay sharp when enlarged; *SVG*
+is a vector drawing too, for web pages and drawing programs. Text in an *SVG*
+stays text: where the computer that opens the file lacks the schematic's font,
+another one takes its place. The schematic is exported the way it prints: shapes on non-printing layers are
 left out.
 
 *Publish to Server...* puts the schematic in the Server's files, where
