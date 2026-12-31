@@ -437,7 +437,11 @@ why.
   folders do not have this command.
 * **Retransmission** shows which tags the Server sends to an IEC 60870 or a MODBUS
   device and at which addresses. The tree shows only the device itself: right-click it and
-  choose "Retransmission table". A link does not have this command. Everybody
+  choose "Retransmission table". A link does not have this command. The tab carries the
+  name of the device. To see the table of another one, select it in the Devices tree, and
+  the tab remembers it. The table shows the tag, its current value with the quality mark,
+  the address and the status: "Normal", "Duplicate address" when another rule takes
+  the same address, or "Tag not found" when the Server has no such tag. Everybody
   can see the table, and an administrator changes it. To set the other parameters of a
   rule, such as the value format of a MODBUS one, select it and press "Rule properties…"
   in "Inspector".
