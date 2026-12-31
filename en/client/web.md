@@ -545,6 +545,9 @@ and "Send command" sends the command.
   values it depends on. While the condition is not satisfied, or its data is not
   valid, the command cannot be sent. If the web client cannot check the condition
   itself, it says so, and the Server decides.
+* The web client notes a command that was done in the list of events. "Report a
+  successful command" in "Settings" turns these notes off. A command that failed is
+  always reported.
 
 ### Manual input and locking {#manual-input}
 
