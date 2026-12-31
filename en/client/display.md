@@ -159,8 +159,9 @@ What a click does depends on the kind of schematic.
   *Ctrl* held (*Cmd* ⌘ on macOS) adds the shape to the selection; the
   Inspector then lists the selected objects with their values. When the
   schematic gives a shape a link, a click or a double-click on the shape opens
-  the schematic the link names. A double-click does not acknowledge events: do
-  that in the event panel. To have
+  the schematic the link names. A double-click acknowledges the object's
+  alarms only where the schematic sets it; acknowledge other events in the event
+  panel. To have
   the event panel show only the schematic's objects' events, choose *This
   view's events* in it. From Client 2.6.12 there are no "Measurements" and
   "Recent events" panels under the schematic: the Inspector and that event
