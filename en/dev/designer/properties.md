@@ -281,6 +281,8 @@ references.
 
 1. *Tools — Connect to Server...*: the Server's address (`opc.tcp://…`), user
    and password. The address and user are remembered, the password is not.
+   You can go on working on the schematic while the Server answers; the panel
+   and the status bar show that the connection is being made.
 2. On the first connection the Designer shows the SHA-256 fingerprint of the
    Server's certificate. **Compare it with the fingerprint the Server's
    administrator publishes** before trusting the certificate. The password is
