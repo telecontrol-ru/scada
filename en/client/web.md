@@ -128,7 +128,9 @@ The buttons of a window stand at the right of the line of tabs and belong to the
 that is open; on a phone they are above its contents. Point at an icon to read what it
 does and what is chosen now. The clock button chooses the period of a graph, of
 "Summary", of "Data" and of the journals; for a "Custom" one, its start and end appear
-below the line of tabs. The funnel opens a search through the rows of the window. A
+below the line of tabs. "Summary", "Data" and the journals also have the current and the
+previous day, week and month, and for a "Custom" range the "Whole days" check box, with
+which only the dates are entered. The funnel opens a search through the rows of the window. A
 filter whose icon is blue hides some of the rows. What is needed less often, such as
 "Export CSV", "Print" and "Clear", is under the button with three dots. The "Data" window keeps itself up to date; with a "Custom" range it shows the
 values of that range only.
@@ -159,7 +161,7 @@ tag is added to the open one.
 To select several rows of the tree, click them with *Ctrl* (*Cmd* on a Mac), or with
 *Shift* for a range. The right-click menu and dragging then act on all of them.
 
-While a graph or a table is open, the check box to the left of a tag's name shows
+While a graph, a table or a summary is open, the check box to the left of a tag's name shows
 whether the tag is in that window. Select it to add the tag and clear it to remove the
 tag. An empty box appears when the pointer is over the row.
 
@@ -294,14 +296,46 @@ double-click it, delete the contents and press *Enter*.
 
 ### Data {#data}
 
-The "Data" window shows the stored values of the tag selected in the tree; the tab has
-its name. The day is written once, over the values of that day, and each value has only
+The "Data" window shows the stored values of a tag; the tab has its name. A window opened
+with "Data" in a tag's menu stays with that tag. One opened with the "+" button shows the
+tag selected in the tree. "Keep this tag when another is selected" under the three-dot
+button changes that. The window remembers its tag, its period and the order of its rows.
+
+The day is written once, over the values of that day, and each value has only
 its time. Point at a time to see the full date.
 
 At first there are the source timestamp and the value with its quality mark. The
 "Quality" and "Server Timestamp" columns are hidden. Show or hide a column with a right
 click on the heading of the table, or with "Columns" under the three-dot button; the
 choice is kept with the window. "Export CSV" writes every column, with dates.
+
+Click the "Source Timestamp" heading to put the newest or the oldest values first.
+
+The first 10,000 values are read at once. When the period has more, "Read the rest"
+appears above the table; the reading can be stopped. The window holds 500,000 values.
+"Export CSV" writes what has been read.
+
+To look closer at a part of the period, select its rows: click the first one, then the
+last one with *Shift*. "Open for this time" in the right-click menu opens that time in a
+new window: a graph, the data, a summary or the event journal.
+
+### Summary {#summary}
+
+In "Summary" each row is one interval, from a minute to a day, and each column is a tag.
+The buttons in the line of tabs choose the period, the interval and what is worked out:
+the average, the minimum, the maximum, the last value and more. "Consumption" is how much
+the reading of a counter grew in the interval.
+
+The button with an arrow up and an arrow down puts beside each tag its values a day
+earlier, a week earlier or in the previous period.
+
+Add a tag with "Summary" in the menu of the tree, by dragging it, or with the check box
+in the tree. Remove it with "Remove from the summary" in the menu of the column's
+heading. While a summary has no tags of its own, it shows those of the graph. The window
+remembers its tags and everything chosen in it.
+
+Rows are selected as in "Data", and open another window for that time in the same way. If
+columns are selected by a click on their headings, only their tags are opened.
 
 ### Favorites {#favorites}
 
@@ -656,20 +690,14 @@ This work still needs the Client:
 **Operator**
 
 
-* The alarm's state in words ("active", "acknowledged"), and grouping of repeats
-  in an alarm flood.
+* The alarm's state in words ("active", "acknowledged").
 * Zooming Vidicon and Modus displays, and following links
   between displays.
-* Interrogating a device and synchronising its clock.
 
 **Manager**
 
-* The [reports]({{ '/en/client/reports/' | relative_url }}) list, and comparison
-  with a past period.
+* The [reports]({{ '/en/client/reports/' | relative_url }}) list.
 * Export to Excel, and printing a graph or a summary with a preview.
-* One request reads at most 10,000 archived values, and the rest of the period is
-  dropped **without a warning**. For a long period choose shorter intervals or
-  use the Client.
 
 **Engineer and administrator**
 
