@@ -338,7 +338,7 @@ pane under "Not published yet".
 **Publishing.** "Publish" replaces the display for everyone. If the display was changed
 on the Server after the draft was started, the web client says so before publishing.
 
-{: .important }
+{: .warning }
 > A display an operator already has open does not change by itself: the new one appears
 > when they open it again. Tell the operators about important changes.
 
