@@ -224,7 +224,7 @@ shows the bare number.
 
 A unit has two names, a Russian and an English one: “кВт” and “kW”. The web client
 shows the one that fits the language of the interface. An administrator enters them in
-the "Properties" window of the tag, in the fields "Engineering units (Russian)" and
+the "Parameters" window, which "Properties" in the menu of the tag opens, in the fields "Engineering units (Russian)" and
 "Engineering units (English)". Without an English name, the Russian one is shown in both
 languages.
 
@@ -545,7 +545,7 @@ choose what to add and type its name.
   first.
 
 A new link or device is disabled. Set the address, the port and the other parameters in
-the Properties window, which opens from the right-click menu, and clear "Disabled"
+the "Parameters" window, which "Properties" in the right-click menu opens, and clear "Disabled"
 there. If you may not add devices, the web client says
 why.
 
@@ -573,7 +573,7 @@ why.
   rule, such as the value format of a MODBUS one, select it and press "Rule properties…"
   in "Inspector".
 * **Analog signal formats** (in "Engineering") is the shared list of formats: a name and
-  a number of decimal places. To show a tag by one, choose it in the tag's Properties,
+  a number of decimal places. To show a tag by one, choose it in the tag's "Parameters",
   in the "Shared format" field. Change the number in the list, and every tag with that
   format shows its values the new way. A format that a tag still uses cannot be
   deleted. An engineer sees the list, and an administrator
