@@ -42,7 +42,8 @@ See [Equipment]({{ '/en/dev/devices/' | relative_url }}).
 
 ## Data item configuration
 
-See [Data items]({{ '/en/dev/data-items/' | relative_url }}).
+See [Data items]({{ '/en/dev/data-items/' | relative_url }})
+and [Discrete signal formats]({{ '/en/dev/formats/' | relative_url }}).
 
 ## Electronic schematics
 

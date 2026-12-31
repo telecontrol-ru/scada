@@ -817,19 +817,9 @@ looks after storing the databases themselves on the hosted Server.
 
 ### Formats {#ts-formats}
 
-The Formats window defines how two-state (discrete) signals look on screen.
-Each format is a pair of states: "Label 0" and "Label 1" — the texts the states
-are captioned with — and "Colour 0" and "Colour 1" — the colours they are drawn
-in. A colour is chosen from the client's palette by name, not entered as RGB
-components; the colour names are shown in the interface language.
-
-![The Formats window]({{ '/img/admin-formats-en.png' | relative_url }})
-
-*The Formats window: the labels and colours of each format's two states.*
-
-A format is assigned to an object in its parameters (see
-[Data items]({{ '/en/dev/data-items/' | relative_url }})), so one edit to a
-format changes every object it is assigned to.
+The Formats window sets the words and the colour that show the two states of a
+discrete object. The fields of a format and how to assign one are described in
+[Discrete signal formats]({{ '/en/dev/formats/' | relative_url }}).
 
 ### Simulated signals {#simulation-items}
 

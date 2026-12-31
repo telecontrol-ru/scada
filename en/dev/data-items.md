@@ -409,7 +409,7 @@ stale. 0 (the default) disables the check.</dd>
 
 <dt>Parameters</dt>
 <dd>The display format of a discrete object. For discrete objects, selects the display format used in the UI.
-The available formats can be managed from <code>More -&gt; Formats</code>.</dd>
+The available formats can be managed from <code>More -&gt; Formats</code>. See <a href="{{ '/en/dev/formats/' | relative_url }}">Discrete signal formats</a>.</dd>
 
 <dt>Inversion</dt>
 <dd>Used only for discrete objects to invert the received state.</dd>
