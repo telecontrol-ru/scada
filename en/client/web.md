@@ -142,7 +142,7 @@ tag and a label is any other tag. In the "Devices" pane the state of the
 connection stands to the right of the name: point at the mark to read it in words.
 
 The "Windows" pane gathers what can be opened: the displays, the reports and the
-windows saved to the favorites in the Client.
+windows saved to the favorites.
 
 One click opens a report in a temporary tab and a double click in a tab of its own, as
 with [a display](#display). The web client shows text, CSV tables, HTML and PDF.
@@ -355,12 +355,21 @@ in "Objects"; displays, reports and other files in "Windows" and "Files".
   same menu has "Remove favorite".
 - **To gather objects into a list,** switch "Objects" to "Favorites", press "New
   list…", then choose "Add items" in the menu of the list. "Open list" in the
-  same menu shows it as a table with current values; from there the list opens in
-  a graph or a summary, and can be saved to a CSV file.
+  same menu shows it as a table with current values, which can be saved to a CSV
+  file. The menu of the list opens a graph, a table, the event journal or a summary
+  of all its items at once. The menu of an item has control, manual input,
+  acknowledging and every window to open it in.
+- **To save a window whole,** choose "Add window to favorites…" in the "⋯" menu of
+  its heading, and give it a name and a folder. The window is saved with all its tags
+  and settings, and opens with them. If the page already has the same window, the
+  client goes to that one.
+- **To add a web page,** open "Favorites by folder" and choose "Add web page…" in the
+  menu of a folder or an entry. The address starts with `http://` or `https://`; the
+  page opens in a new browser tab.
+- **To move an entry,** choose "Move to folder" in its menu.
 
 Favorites and lists are shared with the Client, where the lists are called
-"Portfolio". Windows saved to the favorites in the Client are in "Windows", in the
-"Saved windows" group. Deleting a favorites folder deletes only the entries you see
+"Portfolio". Saved windows are in "Windows", in the "Saved windows" group. Deleting a favorites folder deletes only the entries you see
 in that pane.
 
 ![]({{ '/img/web-client-display-en.png' | relative_url }})
