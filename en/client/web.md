@@ -119,7 +119,7 @@ The buttons of a window stand at the right of the line of tabs and belong to the
 that is open; on a phone they are above its contents. Point at an icon to read what it
 does and what is chosen now. The clock button chooses the period of a graph, of
 "Summary", of "Data" and of the journals; for a "Custom" one, its start and end appear
-below the line of tabs. The magnifier opens a search through the rows of the window. A
+below the line of tabs. The funnel opens a search through the rows of the window. A
 filter whose icon is blue hides some of the rows. What is needed less often, such as
 "Export CSV", "Print" and "Clear", is under the button with three dots. The "Data" window keeps itself up to date; with a "Custom" range it shows the
 values of that range only.
