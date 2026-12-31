@@ -682,6 +682,30 @@ right-click menu. A group is deleted with everything inside. This cannot be undo
 
 The tree shows by itself what other users created or deleted.
 
+### Object parameters {#parameters}
+
+An administrator changes the parameters of one object in the "Parameters" window, and those
+of all the items of a group in the "Configuration" table: right-click a group and choose
+"Element Properties". The "Parameters" window collects changes until you press "Apply". In
+the table a double click opens a cell, and it is written at once.
+
+**The source of a signal** is a device and a channel. Double-click the primary input, the
+backup input or the output (in the "Parameters" window, press "Change…") and choose the
+device, then the name of the signal in it. In place of a device you can give a formula, or
+"None".
+
+**The transport of a link** is how it reaches the device: TCP or UDP, as a client or a
+server, or a serial port. Give the address and the port; for a serial port, its name, speed
+and the other settings. "Default" leaves the choice to the Server.
+
+**The look of the table.** A click on a heading sorts the rows, the edge of a heading sets
+the width of the column, and the right-click menu moves and hides columns. The look is kept
+for your account, one for each kind of objects.
+
+**The history databases** are a table of the same kind. An administrator changes how long
+values are kept; the counts of items, written values and waiting tasks refresh by
+themselves every 5 seconds.
+
 ### Object types {#object-types}
 
 If your site has many pieces of the same equipment, such as pumps or machines,
