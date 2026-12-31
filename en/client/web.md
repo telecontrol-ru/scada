@@ -133,7 +133,7 @@ below the line of tabs. "Summary", "Data" and the journals also have the current
 previous day, week and month, and for a "Custom" range the "Whole days" check box, with
 which only the dates are entered. The funnel opens a search through the rows of the window. A
 filter whose icon is blue hides some of the rows. What is needed less often, such as
-"Export CSV", "Print" and "Clear", is under the button with three dots. The "Data" window keeps itself up to date; with a "Custom" range it shows the
+"Export…", "Print…" and "Clear", is under the button with three dots. The "Data" window keeps itself up to date; with a "Custom" range it shows the
 values of that range only.
 
 The icon in the tree tells what a row is: a folder is a group, a cube is an object
@@ -317,13 +317,13 @@ its time. Point at a time to see the full date.
 At first there are the source timestamp and the value with its quality mark. The
 "Quality" and "Server Timestamp" columns are hidden. Show or hide a column with a right
 click on the heading of the table, or with "Columns" under the three-dot button; the
-choice is kept with the window. "Export CSV" writes every column, with dates.
+choice is kept with the window. "Export…" and "Print…" take every column, with dates.
 
 Click the "Source Timestamp" heading to put the newest or the oldest values first.
 
 The first 10,000 values are read at once. When the period has more, "Read the rest"
 appears above the table; the reading can be stopped. The window holds 500,000 values.
-"Export CSV" writes what has been read.
+"Export…" and "Print…" take what has been read.
 
 To look closer at a part of the period, select its rows: click the first one, then the
 last one with *Shift*. "Open for this time" in the right-click menu opens that time in a
@@ -360,7 +360,7 @@ in "Objects"; displays, reports and other files in "Windows" and "Files".
   same menu has "Remove favorite".
 - **To gather objects into a list,** switch "Objects" to "Favorites", press "New
   list…", then choose "Add items" in the menu of the list. "Open list" in the
-  same menu shows it as a table with current values, which can be saved to a CSV
+  same menu shows it as a table with current values, which can be saved to a
   file. The menu of the list opens a graph, a table, the event journal or a summary
   of all its items at once. The menu of an item has control, manual input,
   acknowledging and every window to open it in.
@@ -380,6 +380,18 @@ in that pane.
 ![]({{ '/img/web-client-display-en.png' | relative_url }})
 
 *A substation display with current values.*
+
+### Export to Excel and CSV {#export}
+
+"Export…" writes a table, the graph, a journal or the summary to a file. Choose the format:
+
+- **Excel workbook, XLSX** — numbers and dates become numbers and dates in the cells; the
+  time is local;
+- **Text, CSV** — for other programs. You can choose the encoding, the character between the
+  columns and the quotes around text. The time is UTC; the "Table"
+  writes it as it shows it.
+
+The choice is kept in your profile. Open the saved file from the downloads of the browser.
 
 ## Alarms and events {#alarms}
 
@@ -412,7 +424,8 @@ The web client adds records of its own to the list: that it connected, lost the 
 or disconnected, and how commands ended or why they were refused. They are not alarms and
 are not sent to the Server, so other workstations do not see them. "Remove" in the row
 takes one off the list, and "Remove client records" in the "⋯" menu of the pane takes all.
-The same menu has "Export CSV" and "Print", which take every event the pane shows, unfolded.
+The same menu has "Export…" and "Print…", which take every event the pane shows. Repeats that are
+folded on the screen are written one by one, unless you clear "List repeated events one by one".
 
 The date stands over the events of each day, and a row holds only the time with its
 milliseconds. Point at the time to see the full date. The event journal and the audit
@@ -510,7 +523,7 @@ Under the button with three dots:
 
 - "Statistics…" — how many events there are of each severity and of each object, and how
   many of them are not acknowledged; "Copy" puts the tables on the clipboard;
-- "Export CSV" and "Print" — all the events that pass the filters, not only the open page
+- "Export…" and "Print…" — all the events that pass the filters, not only the open page
   of the journal.
 
 ![]({{ '/img/web-client-events-en.png' | relative_url }})
@@ -574,7 +587,7 @@ the entered one.
 
 ## What else is available {#features}
 
-* Graphs, tables, sheets, summaries and archived data, with export to CSV.
+* Graphs, tables, sheets, summaries and archived data, with export to Excel and CSV.
 * Vidicon and Modus displays with live values; they need no separate display
   module.
 * [Windows about devices](#devices): connection states, the exchange with a device,
@@ -629,7 +642,7 @@ why.
   folders do not have this command. The "For a period" mode reads the log of the device
   from the archive in place of the current exchange. "Frame trace" asks the Server to
   record the frames themselves while it is on; the status bar tells whose frames are
-  captured. The log can be saved to a file, exported to CSV and printed.
+  captured. The log can be saved to a file, exported to Excel or CSV and printed.
 * **Commands to a device**: "Poll device", "Synchronize clock", "Disable" and "Enable".
   They are in the right-click menu, in "Inspector" and in the command palette. The web
   client asks before it disables a device: the data of a disabled one is not updated, and
@@ -803,7 +816,7 @@ This work still needs the Client:
 **Manager**
 
 * The [reports]({{ '/en/client/reports/' | relative_url }}) list.
-* Export to Excel, and printing a graph or a summary with a preview.
+* Printing a graph with a heading.
 
 **Engineer and administrator**
 
