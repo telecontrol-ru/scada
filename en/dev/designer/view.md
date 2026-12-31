@@ -112,6 +112,7 @@ a data source, the window says so.
 | Snap to Grid | snap shape edges to the grid |
 | Snap to Guides | snap to guides |
 | Snap to Ruler Subdivisions | snap to the ruler's divisions (off by default) |
+| Toolbars | show or hide each toolbar |
 | Preview (`F5`) | show the schematic with the Server's or typed-in values, as the Client will draw it ([Preview](#preview)) |
 
 The same menu holds the zoom, the panels and the Formula bar, and the

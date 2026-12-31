@@ -60,8 +60,9 @@ From top to bottom:
 On the left are the vertical *Tools* bar with the drawing tools, and the
 *Stencils* and *Navigator* panels. On the right is the *Properties* panel
 with its *Shape*, *Data* and *Sheet* tabs. Panels stacked as tabs switch
-by the tabs above them; any panel, the Formula bar or a toolbar can be closed
-or reopened from the *View* menu. Panels and toolbars can be dragged to
+by the tabs above them; any panel or the Formula bar can be closed or
+reopened from the *View* menu, and a toolbar from *View — Toolbars*. Panels
+and toolbars can be dragged to
 another edge of the window; where you put them is remembered.
 
 At the bottom is the **status bar**:
