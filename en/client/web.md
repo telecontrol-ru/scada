@@ -187,6 +187,30 @@ the arrow keys while holding Shift.
 The value scale stands on the left. To move it to the right, right-click the graph and
 choose "Value axis", then "On the right". The window remembers it.
 
+### Pages and windows {#pages}
+
+A page is a set of windows and their places. The pages stand on the activity bar, and
+"+" below them makes a new one. The right-click menu of a page has:
+
+* "Rename…", "Duplicate", "Move up", "Move down" and "Delete page";
+* "Icon…": a picture the page shows in place of its number;
+* "Return to how it was…": the windows of the open page become what they were when you
+  opened it in this browser tab. The client asks first.
+
+The right-click menu of a window's tab has "Rename…", "Add window to favorites…", "Reopen
+closed" and "Close". The name of a window is seen in the Client too; leave it empty to get
+the usual title back.
+
+The last ten closed windows can be put back with all that was in them: "+" beside the tabs →
+"Closed windows". The windows of a deleted page are there too. Reloading the page in the
+browser empties the list.
+
+Each page can be opened in a browser tab or window of its own, for example on another
+monitor: the title of the tab names the page and the Server. If the browser is closed with
+several pages open, the client offers to open them again the next time you sign in: one by
+one, or with "Open all". The windows go to their former places if the browser lets them. If it
+does not open them all, allow pop-ups for the client's address.
+
 ### Tiles {#tiles}
 
 The "Tiles" window shows side by side the objects and tags you added to it. Open it
