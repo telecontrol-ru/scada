@@ -780,6 +780,7 @@ parameters the object had when it was copied, and everything inside it. If the g
 that name already, a number is added to it. The source of a signal stays the same: if the
 copy needs another, change it in "Parameters". A link or a device is pasted disabled, so
 that one address is not polled twice. The limits are carried over only if you may control.
+The alias stays with the original signal.
 
 **Delete.** Select one object or several and press Delete, or choose "Delete…" in the
 right-click menu. A group is deleted with everything inside. This cannot be undone.
