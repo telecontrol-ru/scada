@@ -391,6 +391,23 @@ remembers its tags and everything chosen in it.
 Rows are selected as in "Data", and open another window for that time in the same way. If
 columns are selected by a click on their headings, only their tags are opened.
 
+### Scheduled reports {#scheduled-reports}
+
+The Server builds reports for a day, a week or a month by itself. The "Scheduled reports"
+line in the "Windows" pane opens the list. It is shared: every user sees it. Its columns
+are explained in [Reports]({{ '/en/client/reports/' | relative_url }}#scheduled).
+
+The commands are in the right-click menu of a report's row:
+
+* "Show results" opens the newest result. Choose an earlier one with the clock button in
+  the line of tabs. The numbers were stored when the report was built and do not change.
+* "Run now" builds the report for the last complete period. You can go on working
+  meanwhile: the result opens by itself.
+
+An engineer or an administrator creates a report with "Create a report" and changes its
+settings in the table itself. It is easier to begin with a summary: set it up and choose
+"Save as report…" under the three dots. Columns with formulas are left out.
+
 ### Favorites {#favorites}
 
 The "Objects", "Windows" and "Files" side panes have a switch at the top, "All" /
@@ -859,7 +876,6 @@ This work still needs the Client:
 
 **Manager**
 
-* The [reports]({{ '/en/client/reports/' | relative_url }}) list.
 * Printing a graph with a heading.
 
 **Engineer and administrator**

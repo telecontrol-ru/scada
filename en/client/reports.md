@@ -332,5 +332,3 @@ reports.
   are opened in the Client.
 * Results are stored only as a table. The Server makes no PDF or Excel file;
   print or export the result from the Client.
-* The *Reports* list is in the desktop Client; the web client does not have it
-  yet.
