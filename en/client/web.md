@@ -205,8 +205,10 @@ no longer appear in it by themselves.
 ### Displays {#display}
 
 Open a display from the "Windows" side pane, under "Displays". Clicking an element
-shows its tag in "Inspector", and right-clicking it opens the menu the tag has in
-"Objects".
+frames it and shows its tag in "Inspector", and the element's name in the status bar.
+Any element can be framed, but one that is not bound to a tag has nothing to show in
+"Inspector". A click on an empty place drops the selection. Right-clicking an element
+opens the menu the tag has in "Objects".
 
 One click on a display's name opens it in a temporary tab: the next display opened
 that way takes its place. The name of such a tab is in italics. To keep a display in
@@ -542,8 +544,11 @@ there. If you may not add devices, the web client says
 why.
 
 * **Device Watch** shows the exchange with one device as it happens. Right-click the
-  device and choose Watch. Click an IEC 60870-5-104 frame to see it decoded. The tab
-  remembers its device: open the page again, and it shows the same one. Tags and
+  device and choose Watch. Click an IEC 60870-5-104 frame to see it decoded beside
+  the table. The arrow in the corner folds the decoded frame into the "Frame" stripe at
+  the right edge, and a click on the stripe brings it back. The tab carries the name of
+  the device. It remembers the device and whether the frame is folded: open the page
+  again, and it is as you left it. Tags and
   folders do not have this command.
 * **Retransmission** shows which tags the Server sends to an IEC 60870 or a MODBUS
   device and at which addresses. The tree shows only the device itself: right-click it and
