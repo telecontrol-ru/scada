@@ -98,7 +98,9 @@ right, events at the bottom.*
   severity. Click a number to open the events pane with the events of that
   severity. On a page split into parts, the tabs stand over each part, and the
   top line names the page, the window and the selected object. "+" beside the tabs
-  lists every window you may open and opens the one you choose beside them.
+  lists every window you may open and opens the one you choose beside them. At the foot of
+  that list you can open the selected object on a graph, in a table, a summary, data or
+  the event journal.
 * **In the centre** are the windows: graph, table, display and others. A page can
   hold several graphs and tables: "New Graph" and "New Table" in the command
   search open one more. Swipe left or right on the touchpad, or turn the mouse
