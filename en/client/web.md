@@ -393,7 +393,29 @@ this computer only:
 
 For past events, use the event journal: choose "Historical" with the "Events" button in
 the line of tabs, then the period, the severity and the source; the search is beside
-them. "Export CSV" under the button with three dots saves what is shown.
+them. Besides the last minutes, hours and days there are periods of the calendar: today,
+this week, this month, and the previous day, week and month. "Stop" or *Esc* ends a long
+reading of history; the events that have come stay.
+
+The journal can be limited to objects:
+
+- **"Area"** shows the events of one substation, or of another group of the top level,
+  with all that is in it; beside the name is the number of unacknowledged alarms;
+- **"Events"** in the menu of an object opens a journal of that object only;
+- a signal or a group can be dragged from the tree to the journal, and a signal can be
+  ticked in the tree.
+
+The chosen objects are listed above the table, and the cross removes one. "Unacknowledged
+only" leaves the events that wait to be acknowledged, and the severity "Other…" sets a
+threshold of your own from 0 to 1000. The period, the search, the objects and
+"Unacknowledged only" are kept with the page; the severity and the source are not.
+
+Under the button with three dots:
+
+- "Statistics…" — how many events there are of each severity and of each object, and how
+  many of them are not acknowledged; "Copy" puts the tables on the clipboard;
+- "Export CSV" and "Print" — all the events that pass the filters, not only the open page
+  of the journal.
 
 ![]({{ '/img/web-client-events-en.png' | relative_url }})
 
