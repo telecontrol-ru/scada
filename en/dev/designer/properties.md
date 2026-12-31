@@ -49,7 +49,7 @@ or style:
 |---|---|
 | Fill | Pattern, Colour, for a hatch a Second colour, Transparency |
 | Line | Weight, Colour, Pattern, Begin and End arrow, Rounding, Transparency |
-| Text | Font, Size, style (bold, italic, underline), Colour, horizontal and vertical alignment, margins from the edges of the shape, Background (it fills the whole text block) and its transparency. *Hide text fields* is there for a shape whose text comes from fields |
+| Text | Font, Size, style (bold, italic, underline), Colour, horizontal and vertical alignment, margins from the edges of the shape, Background (it fills the whole text block; *None* in the row's menu removes it) and its transparency. *Hide text fields* is there for a shape whose text comes from fields |
 | Behaviour | Layers — a button for each layer of the page: pressed means every selected shape is on that layer, a `◐` mark that only some are; a click puts all the selected shapes on the layer or takes them all off. Non-printing. Comment — a note for whoever edits the schematic; the Client does not show it. Double-click — Default, None, Edit text, Open sheet; a help topic or a formula of your own is set in the Behavior dialog, which *Help topic...* and *Custom formula...* open. Locks — buttons that lock width, height, horizontal and vertical move, rotation, deletion, text editing and formatting; for a group, Select and Display |
 
 The Text section appears only when the shape has text; the text itself is
