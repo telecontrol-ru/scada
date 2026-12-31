@@ -457,8 +457,8 @@ in that pane.
 - **Excel workbook, XLSX** — numbers and dates become numbers and dates in the cells; the
   time is local;
 - **Text, CSV** — for other programs. You can choose the encoding, the character between the
-  columns, the decimal mark and the quotes around text. The time is UTC; the "Table"
-  writes it as it shows it. Text that Excel would take for a formula has an apostrophe first.
+  columns, the decimal mark and the quotes around text. The time is UTC, as the
+  header of its column says; the "Table" writes it as it shows it. Text that Excel would take for a formula has an apostrophe first.
 
 The choice is kept in your profile. No more than 10,000 rows are printed. Open the saved file from the downloads of the browser.
 
