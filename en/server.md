@@ -228,9 +228,10 @@ number.
 If less than two weeks remain before expiry and you have not received a new
 file, tell us. **After
 expiry the gateway processes keep running but stop serving the cloud**: the
-gateway's objects become invalid in the Client, and `License
-expired` appears in the process log. The values come back by themselves a few
-seconds after the new file is installed.
+gateway's objects become invalid in the Client, their new values are not
+archived, and `License expired` appears in the process log. The values and the
+archiving come back by themselves a few seconds after the new file is
+installed. What happened in the meantime does not get into the archive.
 
 ## Third-party OPC UA servers {#third-party-opcua}
 
