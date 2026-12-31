@@ -219,8 +219,9 @@ Constants: `TRUE` (1), `FALSE` (0), `PI` (3.14159…).
 | a tag's property or modifier | `{Server\Pump.Speed}.Quality` |
 | another shape's cell | `Pump1!XForm.Width` |
 
-The Designer parses and keeps such references; the Client supplies live tag
-values when it shows the schematic. How to link a schematic element to a SCADA
+A text field whose formula is a single tag shows the tag's live value when the
+Client shows the schematic. Inside a longer formula an address is not read:
+link the element to the tag and use the tag's name. How to link a schematic element to a SCADA
 object is described in
 [Vidicon displays]({{ '/en/dev/displays/' | relative_url }}#vidicon): the
 object's address goes into the element's tag (section *Tag*, cell *Raw*), and
