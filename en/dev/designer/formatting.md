@@ -82,11 +82,15 @@ to a group is given to every shape inside it as well.
 
 *Format — Styles...* manages the document's list of styles: *Add* and *Delete*
 create and remove a style, and the fields on the right set the name and the
-parent of the selected one. A style cannot take itself, or a style that
-inherits from it, as its parent. Shapes of a deleted style are left without
-one. The changes take effect on *OK* and are undone in one step. The command is
-not available on the tab of a master being edited: styles belong to the
-schematic.
+parent of the selected one. The *Line*, *Fill* and *Text* buttons open its
+formatting. Those windows also show the values taken from the parent style; only
+the ones you change become the style's own, and the rest still come from the
+parent. Editing a style does not change values set in a shape itself.
+
+A style cannot take itself, or a style that inherits from it, as its parent.
+Shapes of a deleted style are left without one. The changes take effect on *OK*
+of the styles window and are undone in one step. The command is not available on
+the tab of a master being edited: styles belong to the schematic.
 
 ## Layers {#layers}
 
