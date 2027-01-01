@@ -105,6 +105,10 @@ Drawing* and *Open...* buttons and the list of recent files — click one to
 open it. The same page appears when the last schematic is closed. While there
 are no recent files, the Designer starts with a new empty schematic.
 
+*vds* and *vdc* files also open in the Designer by double-click: in Windows
+Explorer once it is installed from the *msi* package, in Finder on macOS when
+the program is in the Applications folder.
+
 A schematic is stored in the binary *vds* format. The print preview lets you
 change the page orientation, zoom and printer before printing.
 
