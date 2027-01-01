@@ -76,8 +76,12 @@ it changes the library, not the schematic.
 A style changed in a master's tab (*Format — Styles...*) becomes that master's
 own when the tab is closed: a copy, such as "Busbar (2)", is added to the
 schematic's styles, and the schematic's other shapes keep the old style and do
-not change. Styles and fonts added in the tab are carried into the schematic
-too. A style that no shape of the master has is not carried over.
+not change. An instance that has been given a style of its own keeps it too.
+Styles and fonts added in the tab are carried into the schematic. A style that
+no shape of the master has, and none of their styles inherits from, is not
+carried over. For a library's master the styles are added to the library, not to
+the schematic. An undo gives the master its old style back and leaves the copy
+in the list, where it can be deleted.
 
 ## Updating masters from a reference library {#synchronize}
 
