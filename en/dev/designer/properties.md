@@ -129,7 +129,12 @@ added to it. A group takes a path or a text field only if it shows content of
 its own.
 
 Formulas of the shape that name vertices by number, such as `Geometry1.X3`,
-still point at the same vertices after vertices are added or removed.
+still point at the same vertices after vertices are added or removed. A
+reference to a removed vertex is replaced by its value, and a path closed on
+its first vertex is closed on the new first one.
+
+Text fields are not added while a master is edited: shapes from a stencil show
+only the plain text.
 
 ### The Data tab {#data-tab}
 
