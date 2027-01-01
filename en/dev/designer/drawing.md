@@ -26,7 +26,7 @@ tool is active at a time.
 | Arc | Arc — a quarter of an ellipse | `A` |
 | Text | Text box | `X` |
 | Button | Button | `B` |
-| Polyline | Polyline | `P` |
+| Polyline | Polyline or polygon | `P` |
 | Rotate Mode | Corner handles rotate the shape instead of resizing it | `Shift+R` |
 | Connection Point | Points that line ends snap to | `Shift+C` |
 
@@ -48,8 +48,9 @@ to the new box.
 3. **Double-click** places the last vertex and finishes the polyline.
 4. `Esc` cancels the polyline at any time.
 
-The polyline is open and unfilled; it moves, resizes and formats like any
-other shape.
+To make a **polygon**, place at least three vertices and click the first one: a
+box appears round it when the pointer is near. A polygon is closed and filled,
+a polyline is neither. Both move, resize and format like any other shape.
 
 ### Connection points {#connection-points}
 
