@@ -168,12 +168,18 @@ open schematic's shapes. The window can stay open while you work on the
 schematic.
 
 - *Find Next* selects the next matching shape and brings it to the centre of
-  the window; after the last one the search goes on from the start.
-- *Replace* changes the text in the selected shape and goes on to the next.
+  the window; for text found inside a group it selects the whole group. After
+  the last one the search goes on from the start.
+- *Replace* changes the text in the selected shape, or in the part found inside
+  a group, and goes on to the next.
 - *Replace All* changes the text in the whole schematic as one undo step and
   says how many occurrences were replaced.
 
-Letter case matters. Shapes inside groups are not searched.
+Letter case matters. Where a formula gives the text, replacing changes the formula
+itself. The addresses of the tags that shapes are bound to are found and changed
+in the same way. Other formulas of numbers
+(size, position, outline) are not searched, nor is what a symbol takes from its
+stencil.
 
 ## Undo and redo {#undo}
 
