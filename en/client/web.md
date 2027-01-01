@@ -295,6 +295,31 @@ in Vidicon, it opens the control window here, and the value is chosen in that wi
 Items that select a channel, write a tag's properties or write several values at once
 are not shown.
 
+**Finding an object on a display.** Choose "Display" in a tag's right-click menu, or under
+the three dots in "Inspector". The web client opens the first display in the list that
+has the tag, frames its elements and shows the tag in "Inspector". The first search takes longer, as the web client
+reads the displays from the Server. If no display has the tag, or some displays could not
+be read, the status bar says so.
+
+**Several elements.** Click them with `Ctrl` held (`⌘` on a Mac): "Inspector" lists their
+objects with their values.
+
+**A double click on a Modus display** acknowledges the object's alarms that were shown
+when you clicked. With nothing to acknowledge, it opens the display the element links to.
+On an SVG display one click follows a link.
+
+**Zoom.** Turn the mouse wheel with `Ctrl` held (without it on an SVG display), or use the
+buttons in the tab strip. Drag an enlarged display with the mouse. Click a Vidicon or
+Modus display, and the keys `+`, `−`, `0` (fit to the window) and `1` (actual size) work
+too.
+
+**Picture.** "Save as an image…" under the three dots saves a Vidicon or Modus display to
+a PNG file.
+
+**Faceplate.** If a [faceplate]({{ '/en/client/workbench/' | relative_url }}#inspector-faceplate) has been
+prepared for the object's type, "Inspector" draws it below the object card with the
+object's current values. The web client and the Client use the same file.
+
 One click on a display's name opens it in a temporary tab: the next display opened
 that way takes its place. The name of such a tab is in italics. To keep a display in
 a tab of its own, double-click its name or the tab. That way several displays can be
@@ -983,8 +1008,6 @@ This work still needs the Client:
 
 
 * The alarm's state in words ("active", "acknowledged").
-* Zooming Vidicon and Modus displays, and following links
-  on Modus displays.
 
 **Manager**
 
