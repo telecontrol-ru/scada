@@ -90,8 +90,8 @@ vertical alignment of text is not set in a style, only in the shape.
 
 A style cannot take itself, or a style that inherits from it, as its parent.
 Shapes of a deleted style are left without one. The changes take effect on *OK*
-of the styles window and are undone in one step. The command is not available on
-the tab of a master being edited: styles belong to the schematic.
+of the styles window and are undone in one step. On the tab of a
+master being edited, a changed style becomes [the master's own]({{ '/en/dev/designer/stencils/' | relative_url }}#masters).
 
 ## Layers {#layers}
 

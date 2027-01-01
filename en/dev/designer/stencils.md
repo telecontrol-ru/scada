@@ -73,8 +73,11 @@ double-click; closing the tab writes the changes into the library and **saves
 the *vdc* file at once**. Such an edit is not in the schematic's undo history:
 it changes the library, not the schematic.
 
-Styles and fonts defined in a master's tab are not yet carried into the
-schematic; edit shapes there — geometry, position, line, fill and text.
+A style changed in a master's tab (*Format — Styles...*) becomes that master's
+own when the tab is closed: a copy, such as "Busbar (2)", is added to the
+schematic's styles, and the schematic's other shapes keep the old style and do
+not change. Styles and fonts added in the tab are carried into the schematic
+too. A style that no shape of the master has is not carried over.
 
 ## Updating masters from a reference library {#synchronize}
 
