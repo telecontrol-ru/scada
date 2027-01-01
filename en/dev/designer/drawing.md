@@ -175,11 +175,11 @@ schematic.
 - *Replace All* changes the text in the whole schematic as one undo step and
   says how many occurrences were replaced.
 
-Letter case matters. Where a formula gives the text, replacing changes the formula
-itself. The addresses of the tags that shapes are bound to are found and changed
-in the same way. Other formulas of numbers
-(size, position, outline) are not searched, nor is what a symbol takes from its
-stencil.
+Letter case matters. Where a formula gives the text, replacing changes the
+quoted words in it and leaves names and functions alone. The addresses of the
+tags that shapes are bound to are found and changed in the same way. Other
+formulas of numbers (size, position, outline) are not searched, nor is what a
+symbol takes from its stencil.
 
 ## Undo and redo {#undo}
 
