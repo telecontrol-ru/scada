@@ -108,6 +108,23 @@ The table's context menu holds *Copy Value* for the selected row and *Copy
 All Properties* of the shape as text (for a selected shape only), and the
 formula toggle. Clicking a row opens its cell in the Formula bar.
 
+The same menu adds and removes rows and sections of the selected shape; one
+`Ctrl+Z` undoes each:
+
+- *Add Row* — in a geometry section, adds a vertex after the selected row, at
+  the same point: then set its `X` and `Y`. Among connection points it adds a
+  point in the middle of the shape, in a text field an empty line of text.
+- *Add Section* — a *Path* (a line across the shape, whose vertices you then
+  edit), *Connection Points* or a *Text Field*. A text field is shown instead
+  of the shape's plain text and takes that text over.
+- *Remove Row* and *Remove Section* — for every section except the cells of
+  the object itself. Where the master or the style gives the value, that value
+  is in force after the removal.
+
+Tags and commands are added on the [Data tab](#data-tab), and custom
+properties in *Define Properties*: they get their names there. In a shape from
+a stencil, vertices are not added to the path of the master.
+
 ### The Data tab {#data-tab}
 
 ![The Data tab]({{ '/img/designer-data-en.png' | relative_url }}){: width="360"}
