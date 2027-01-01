@@ -399,6 +399,33 @@ Timestamp" and "Change Time" are turned on the same way.
 
 A time of today is shown without the date. Point at a time to see the full date.
 
+**Alarms.** While a tag has unacknowledged alarms, its value in the table blinks and has a
+frame in the colour of the severity. The "Event" column has the last message, and before it
+in brackets the number of alarms when there are several: "[2] Current above limit".
+Double-click the row to acknowledge its alarms. When there is nothing to acknowledge, a
+double click opens the tag on a graph. *Enter* does the same on the selected row. A cell of
+a sheet that holds a tag blinks in the same way.
+
+**States.** A state tag is named as its format says, "Closed" and "Open" for example. Beside
+the name is a square of the colour that the format gives this state.
+
+**Trend.** The "Trend" column draws how the value changed in the last hour. For a tag without
+an archive it has a faint straight line.
+
+**Several rows** are selected by a click with *Ctrl* (*Cmd* on a Mac), rows in a run with
+*Shift* or the arrow keys with *Shift*, all of them with *Ctrl+A*. A right click then opens a
+menu for all the selected rows: acknowledge the alarms, open on a graph, in the event journal
+or in a summary, copy, move, delete. *Delete* deletes the selected rows, *Ctrl* with the up or
+down arrow moves them, and *F2* edits one row. *Ctrl+C* copies the rows so that they can be
+pasted into Excel.
+
+The "Sort" submenu puts the rows in order by name or by channel: by the type of the tag first,
+then by the channel of the device it is read from. The rows between two separators are sorted
+on their own.
+
+To change the width of a column, drag the right edge of its heading. Double-click that edge to
+give all the columns their usual width again. The widths are kept for each table window.
+
 For an administrator, "Element Properties" in the menu of a row opens the
 "Configuration" window with the parameters of every element of the group the tag is
 in.
@@ -713,8 +740,10 @@ unlocking need the "Control" right.
 4. Press "Write".
 
 The entered value reads "Good, entered by hand" in the quality columns and
-"entered by hand" in "Inspector". The mark goes with the next value from the device. Displays, sheets,
-the summary and archived data do not show it.
+"entered by hand" in "Inspector". Beside the value itself, in tables, on
+sheets and in "Inspector", is the letter "M". A display has the same letter at the corner of the
+element, or a lock instead of it while the object is locked. The mark goes with the next value from
+the device.
 
 While the object is locked, "Inspector" says "The object is locked: values from
 the device are ignored." Another manual input does not release the lock. To
