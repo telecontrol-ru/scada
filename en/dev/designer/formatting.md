@@ -85,7 +85,8 @@ create and remove a style, and the fields on the right set the name and the
 parent of the selected one. The *Line*, *Fill* and *Text* buttons open its
 formatting. Those windows also show the values taken from the parent style; only
 the ones you change become the style's own, and the rest still come from the
-parent. Editing a style does not change values set in a shape itself.
+parent. Editing a style does not change values set in a shape itself. The
+vertical alignment of text is not set in a style, only in the shape.
 
 A style cannot take itself, or a style that inherits from it, as its parent.
 Shapes of a deleted style are left without one. The changes take effect on *OK*
