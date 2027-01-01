@@ -116,14 +116,20 @@ The same menu adds and removes rows and sections of the selected shape; one
   point in the middle of the shape, in a text field an empty line of text.
 - *Add Section* — a *Path* (a line across the shape, whose vertices you then
   edit), *Connection Points* or a *Text Field*. A text field is shown instead
-  of the shape's plain text and takes that text over.
+  of the shape's plain text and starts as a copy of it; when the field is
+  empty or removed, the plain text shows again.
 - *Remove Row* and *Remove Section* — for every section except the cells of
   the object itself. Where the master or the style gives the value, that value
   is in force after the removal.
 
 Tags and commands are added on the [Data tab](#data-tab), and custom
-properties in *Define Properties*: they get their names there. In a shape from
-a stencil, vertices are not added to the path of the master.
+properties in *Define Properties*: they get their names there. A shape from a
+stencil is drawn from its master, so paths, vertices and text fields are not
+added to it. A group takes a path or a text field only if it shows content of
+its own.
+
+Formulas of the shape that name vertices by number, such as `Geometry1.X3`,
+still point at the same vertices after vertices are added or removed.
 
 ### The Data tab {#data-tab}
 
